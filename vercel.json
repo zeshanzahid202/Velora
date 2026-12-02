@@ -2,8 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "echo Skipping root install for static vercel-deploy bundle",
-  "buildCommand": "echo Static vercel-deploy ready",
-  "outputDirectory": "vercel-deploy",
+  "buildCommand": "node -e \"const fs = require('node:fs'); if (!fs.statSync('vercel-deploy/index.html').size) throw new Error('Empty Vercel storefront index'); fs.mkdirSync('dist', { recursive: true }); for (const entry of ['index.html', 'assets', 'css', 'data', 'js']) fs.cpSync('vercel-deploy/' + entry, 'dist/' + entry, { recursive: true });\"",
+  "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
