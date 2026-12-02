@@ -1,0 +1,62 @@
+<!doctype html>
+<html class="no-js" lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    {{ page_title }}
+    {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
+    {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
+    {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+  </title>
+  {% if page_description %}
+    <meta name="description" content="{{ page_description | escape }}">
+  {% endif %}
+  <link rel="canonical" href="{{ canonical_url }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ivory: {{ settings.color_ivory }};
+      --ink: {{ settings.color_ink }};
+      --gold: {{ settings.color_gold }};
+      --gold-bright: {{ settings.color_gold_bright }};
+      --blush: {{ settings.color_blush }};
+      --champagne: {{ settings.color_champagne }};
+      --card: {{ settings.color_card }};
+      --font-display: "{{ settings.font_display }}", Georgia, serif;
+      --font-editorial: "{{ settings.font_editorial }}", Georgia, serif;
+      --font-sans: "{{ settings.font_sans }}", system-ui, sans-serif;
+    }
+  </style>
+
+  {{ 'velora-shopify.css' | asset_url | stylesheet_tag }}
+  {{ content_for_header }}
+</head>
+<body class="velora-body template-{{ template.name | handle }}">
+  <a class="velora-skip-link" href="#MainContent">{{ 'general.accessibility.skip_to_content' | t }}</a>
+
+  {% section 'announcement-marquee' %}
+  {% section 'header' %}
+
+  <main id="MainContent" role="main">
+    {{ content_for_layout }}
+  </main>
+
+  {% section 'mega-footer' %}
+  {% render 'size-guide-modal' %}
+
+  <script>
+    window.veloraShopify = {
+      cartAddUrl: {{ routes.cart_add_url | json }},
+      cartUrl: {{ routes.cart_url | json }},
+      cartChangeUrl: {{ routes.cart_change_url | json }},
+      freeShipThreshold: {{ settings.free_shipping_threshold | default: 150 | times: 100 }}
+    };
+  </script>
+  <script src="{{ 'velora-shopify.js' | asset_url }}" defer></script>
+</body>
+</html>

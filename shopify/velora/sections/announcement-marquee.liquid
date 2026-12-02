@@ -1,0 +1,21 @@
+<div class="velora-marquee" aria-label="Store announcements">
+  <div class="velora-marquee-track">
+    <span>{{ section.settings.text | escape }}</span>
+    <span aria-hidden="true">{{ section.settings.text | escape }}</span>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Announcement Marquee",
+  "settings": [
+    {
+      "type": "text",
+      "id": "text",
+      "label": "Announcement text",
+      "default": "Free shipping over $150 • Easy 30-day returns • Authenticity guaranteed • New drops every Friday"
+    }
+  ],
+  "presets": [{ "name": "Announcement Marquee" }]
+}
+{% endschema %}

@@ -1,0 +1,16 @@
+{
+  "current": {
+    "color_ivory": "#FAF7F2",
+    "color_ink": "#131109",
+    "color_gold": "#A9853F",
+    "color_gold_bright": "#C9A86A",
+    "color_blush": "#E8CFC4",
+    "color_champagne": "#E9DCC0",
+    "color_card": "#FFFFFF",
+    "font_display": "Marcellus",
+    "font_editorial": "Cormorant Garamond",
+    "font_sans": "Jost",
+    "free_shipping_threshold": 150,
+    "live_activity_enabled": true
+  }
+}

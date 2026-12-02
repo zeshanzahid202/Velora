@@ -1,0 +1,65 @@
+<header class="velora-header" id="veloraShopifyHeader">
+  <div class="velora-container velora-header-in">
+    <div class="velora-header-left">
+      <button type="button" class="velora-icon-btn velora-menu-toggle" id="veloraShopifyMenuBtn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h14"/></svg>
+      </button>
+      <a href="{{ routes.root_url }}" class="velora-wordmark">
+        <svg class="velora-wordmark-mark" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><polygon points="12 2 22 12 12 22 2 12"/><path d="M8 9l4 7 4-7"/></svg>
+        <span>VELORA</span>
+      </a>
+      <nav class="velora-nav" aria-label="Primary menu">
+        <ul class="velora-nav-list">
+          {% for link in linklists[section.settings.menu].links %}
+            <li class="velora-nav-item">
+              <a href="{{ link.url }}">{{ link.title | escape }}</a>
+              {% if link.links != blank %}
+                <div class="velora-mega-dropdown">
+                  <ul>
+                    {% for child in link.links %}
+                      <li><a href="{{ child.url }}">{{ child.title | escape }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+            </li>
+          {% else %}
+            <li><a href="{{ routes.all_products_collection_url }}">Shop</a></li>
+            <li><a href="/collections/women">Women</a></li>
+            <li><a href="/collections/men">Men</a></li>
+            <li><a href="/collections/perfume">Perfume</a></li>
+            <li><a href="/collections/watches">Watches</a></li>
+            <li><a href="/pages/lookbook">Lookbook</a></li>
+            <li><a href="/pages/atelier">Atelier</a></li>
+            <li><a href="/pages/help">Help</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
+
+    <div class="velora-header-actions">
+      <a href="{{ routes.search_url }}" class="velora-icon-btn" aria-label="{{ 'header.search' | t }}">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </a>
+      <a href="{{ routes.account_url }}" class="velora-icon-btn" aria-label="{{ 'header.account' | t }}">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+      </a>
+      <a href="/pages/wishlist" class="velora-icon-btn" aria-label="{{ 'header.wishlist' | t }}">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-9.2-9C1 8.5 3.3 5 6.8 5c2 0 3.7 1.1 5.2 2.8C13.5 6.1 15.2 5 17.2 5 20.7 5 23 8.5 21.2 12 19 16.5 12 21 12 21z"/></svg>
+      </a>
+      <a href="{{ routes.cart_url }}" class="velora-icon-btn" aria-label="{{ 'header.bag' | t }}">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+        <span class="velora-count-pill" id="veloraShopifyCartCount">{{ cart.item_count }}</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Primary Navigation Menu", "default": "main-menu" }
+  ]
+}
+{% endschema %}

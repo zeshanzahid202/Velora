@@ -1,0 +1,16 @@
+<section class="velora-section">
+  <div class="velora-container" style="max-width:520px">
+    <h1>Sign In</h1>
+    {% form 'customer_login', class: 'velora-box' %}
+      {{ form.errors | default_errors }}
+      <label>Email <input type="email" name="customer[email]" required></label>
+      <label>Password <input type="password" name="customer[password]" required></label>
+      <button type="submit" class="velora-btn velora-btn-primary">Sign In</button>
+      <p><a href="{{ routes.account_register_url }}" style="text-decoration:underline">Create an account</a></p>
+    {% endform %}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Customer Login", "settings": [] }
+{% endschema %}

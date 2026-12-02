@@ -1,0 +1,57 @@
+<section class="velora-section">
+  <div class="velora-container">
+    <div class="velora-sec-head">
+      <div>
+        <div class="velora-kicker">{{ section.settings.kicker | escape }}</div>
+        <h2>{{ section.settings.heading | escape }}</h2>
+      </div>
+      <button type="button" class="velora-btn velora-btn-gold" id="veloraShopifyFullLookBtn">Add Full Look to Bag</button>
+    </div>
+
+    <div class="velora-look-grid">
+      <div class="velora-look-canvas">
+        {% if section.settings.look_image != blank %}
+          <img src="{{ section.settings.look_image | image_url: width: 1000 }}" alt="Styled VELORA Look" loading="lazy">
+        {% else %}
+          <img src="{{ 'p04-camel-wrap-coat.jpg' | asset_url }}" alt="Styled VELORA Look" loading="lazy">
+        {% endif %}
+      </div>
+
+      <div class="velora-look-list">
+        {% for block in section.blocks %}
+          {% assign p = all_products[block.settings.product] %}
+          {% if p != blank %}
+            <div class="velora-look-item" data-look-variant="{{ p.selected_or_first_available_variant.id }}" {{ block.shopify_attributes }}>
+              <div>
+                <strong>{{ p.title | escape }}</strong>
+                <div>{{ p.price | money }}</div>
+              </div>
+              <button type="button" class="velora-btn velora-btn-outline" data-shopify-add-variant="{{ p.selected_or_first_available_variant.id }}">Add</button>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Shop the Look",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Kicker", "default": "Styled Together" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop the Look" },
+    { "type": "image_picker", "id": "look_image", "label": "Look Plate Image" }
+  ],
+  "blocks": [
+    {
+      "type": "piece",
+      "name": "Look Piece",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Product" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Shop the Look" }]
+}
+{% endschema %}

@@ -1,0 +1,6 @@
+{
+  "sections": {
+    "main": { "type": "main-lookbook", "settings": {} }
+  },
+  "order": ["main"]
+}

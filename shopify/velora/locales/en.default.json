@@ -1,0 +1,35 @@
+{
+  "general": {
+    "accessibility": {
+      "skip_to_content": "Skip to main content",
+      "close": "Close"
+    },
+    "search": {
+      "placeholder": "Search cashmere, silk, oud, watches…",
+      "no_results": "No pieces matched your search."
+    }
+  },
+  "header": {
+    "search": "Search",
+    "account": "Account",
+    "wishlist": "Wishlist",
+    "bag": "Shopping Bag"
+  },
+  "products": {
+    "add_to_bag": "Add to Bag",
+    "sold_out": "Sold Out",
+    "quick_view": "Quick View",
+    "size_guide": "Size Guide",
+    "low_stock": "Only {{ count }} left in atelier stock",
+    "fit_default": "True to atelier size — inspect Size Guide before ordering."
+  },
+  "cart": {
+    "title": "Your Bag",
+    "empty": "Your bag is currently empty",
+    "continue_shopping": "Continue Shopping",
+    "checkout": "Proceed to Checkout",
+    "free_shipping_unlocked": "You have unlocked complimentary express shipping.",
+    "free_shipping_remaining": "Add {{ amount }} more for complimentary express shipping.",
+    "gift_wrap": "Add Signature Ivory Gift Box (+$8)"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+.previous/
+standalone/db/*.sqlite
+standalone/db/*.sqlite-journal

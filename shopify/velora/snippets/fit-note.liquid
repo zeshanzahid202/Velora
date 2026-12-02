@@ -1,0 +1,10 @@
+<div class="velora-fit-box">
+  <div class="velora-fit-top">
+    <strong>{{ product.metafields.velora.fit_confidence.value | default: 'products.fit_default' | t }}</strong>
+    <button type="button" class="velora-link-btn" data-velora-open="size-guide">{{ 'products.size_guide' | t }}</button>
+    <button type="button" class="velora-link-btn" data-velora-open="fit-finder">Fit Finder</button>
+  </div>
+  {% if product.metafields.velora.fit_note != blank %}
+    <span class="velora-muted">{{ product.metafields.velora.fit_note.value }}</span>
+  {% endif %}
+</div>

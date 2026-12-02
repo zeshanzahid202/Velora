@@ -1,0 +1,38 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "VELORA",
+    "theme_version": "4.0.0",
+    "theme_author": "VELORA Studio",
+    "theme_documentation_url": "https://velora.example",
+    "theme_support_url": "https://velora.example"
+  },
+  {
+    "name": "VELORA Palette (Locked Ivory)",
+    "settings": [
+      { "type": "header", "content": "Locked Ivory Palette" },
+      { "type": "color", "id": "color_ivory", "label": "Ivory Background", "default": "#FAF7F2" },
+      { "type": "color", "id": "color_ink", "label": "Ink Text & Footer", "default": "#131109" },
+      { "type": "color", "id": "color_gold", "label": "Gold Primary Accent", "default": "#A9853F" },
+      { "type": "color", "id": "color_gold_bright", "label": "Gold Bright Hover", "default": "#C9A86A" },
+      { "type": "color", "id": "color_blush", "label": "Blush Soft Accent & Sale", "default": "#E8CFC4" },
+      { "type": "color", "id": "color_champagne", "label": "Champagne Hairlines", "default": "#E9DCC0" },
+      { "type": "color", "id": "color_card", "label": "Card Surface", "default": "#FFFFFF" }
+    ]
+  },
+  {
+    "name": "VELORA Typography",
+    "settings": [
+      { "type": "text", "id": "font_display", "label": "Display / Headings Font", "default": "Marcellus" },
+      { "type": "text", "id": "font_editorial", "label": "Editorial Serif Font", "default": "Cormorant Garamond" },
+      { "type": "text", "id": "font_sans", "label": "Body & UI Font", "default": "Jost" }
+    ]
+  },
+  {
+    "name": "Storefront Preferences",
+    "settings": [
+      { "type": "number", "id": "free_shipping_threshold", "label": "Free Shipping Threshold (USD)", "default": 150 },
+      { "type": "checkbox", "id": "live_activity_enabled", "label": "Show subtle client activity notices", "default": true }
+    ]
+  }
+]

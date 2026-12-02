@@ -1,0 +1,27 @@
+{% comment %} Original VELORA Shopify Product Card Snippet {% endcomment %}
+<article class="velora-card" data-product-handle="{{ product.handle }}">
+  <div class="velora-card-media">
+    <a href="{{ product.url }}" aria-label="{{ product.title | escape }}">
+      {% if product.featured_image %}
+        <img class="velora-img-primary" src="{{ product.featured_image | image_url: width: 720 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="lazy" width="600" height="800">
+      {% endif %}
+      {% if product.images.size > 1 %}
+        <img class="velora-img-hover" src="{{ product.images[1] | image_url: width: 720 }}" alt="{{ product.title | escape }}" loading="lazy" width="600" height="800">
+      {% endif %}
+    </a>
+    {% if product.compare_at_price > product.price %}
+      {% assign pct = product.compare_at_price | minus: product.price | times: 100 | divided_by: product.compare_at_price %}
+      <span class="velora-badge velora-badge-sale">-{{ pct }}%</span>
+    {% endif %}
+    <button type="button" class="velora-wish-btn" data-velora-wish="{{ product.id }}" aria-label="Save {{ product.title | escape }}">♡</button>
+  </div>
+  <div class="velora-card-body">
+    <div class="velora-card-cat">{{ product.type | default: product.collections.first.title }}</div>
+    <h3 class="velora-card-title"><a href="{{ product.url }}">{{ product.title | escape }}</a></h3>
+    {% render 'swatches', product: product %}
+    <div class="velora-card-foot">
+      {% render 'price', product: product %}
+      {% render 'rating-stars', product: product %}
+    </div>
+  </div>
+</article>

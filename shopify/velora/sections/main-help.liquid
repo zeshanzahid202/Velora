@@ -1,0 +1,51 @@
+<section class="velora-section">
+  <div class="velora-container">
+    <div class="velora-sec-head">
+      <div>
+        <div class="velora-kicker">Client Care</div>
+        <h1>Help, Sizing &amp; Order Support</h1>
+      </div>
+      <div>
+        <button type="button" class="velora-btn velora-btn-outline" data-velora-open="size-guide">Size Guide</button>
+        <button type="button" class="velora-btn velora-btn-outline" data-velora-open="fit-finder">Fit Finder</button>
+      </div>
+    </div>
+
+    <div class="velora-help-grid">
+      <div class="velora-box">
+        <h2>Shipping &amp; 30-Day Returns</h2>
+        <p class="velora-muted">Orders over $150 qualify for complimentary express shipping. Unworn items with tags return within 30 days.</p>
+        <p class="velora-muted">To inspect your order status and tracking links, sign in to your <a href="{{ routes.account_url }}" style="text-decoration:underline">Client Account</a>.</p>
+      </div>
+      <div class="velora-box">
+        <h2>Flagship &amp; Concierge</h2>
+        <p class="velora-muted">Flagship Address: [Store Address — To Be Provided]</p>
+        <p class="velora-muted">Contact Email: [Contact Email — To Be Provided]</p>
+        <p class="velora-muted">Telephone: [Phone Number — To Be Provided]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How fast is VELORA shipping?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Orders over $150 qualify for complimentary express shipping within 48 hours." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the return policy?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Unworn pieces with original tags return easily within 30 days." }
+    }
+  ]
+}
+</script>
+
+{% schema %}
+{ "name": "Help & FAQ", "settings": [] }
+{% endschema %}

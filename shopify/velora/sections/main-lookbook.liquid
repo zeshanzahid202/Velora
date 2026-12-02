@@ -1,0 +1,52 @@
+<section class="velora-section">
+  <div class="velora-container">
+    <div class="velora-sec-head">
+      <div>
+        <div class="velora-kicker">Autumn / Winter 2026</div>
+        <h1>AW26 Editorial Lookbook</h1>
+      </div>
+    </div>
+    <div class="velora-lookbook-grid">
+      {% for block in section.blocks %}
+        <article class="velora-lookbook-card" {{ block.shopify_attributes }}>
+          {% if block.settings.image != blank %}
+            <img src="{{ block.settings.image | image_url: width: 1000 }}" alt="{{ block.settings.title | escape }}" loading="lazy">
+          {% else %}
+            <img src="{{ block.settings.fallback_asset | asset_url }}" alt="{{ block.settings.title | escape }}" loading="lazy">
+          {% endif %}
+          <div class="velora-lookbook-body">
+            <h2>{{ block.settings.title | escape }}</h2>
+            <p class="velora-muted">{{ block.settings.copy | escape }}</p>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Lookbook AW26",
+  "blocks": [
+    {
+      "type": "chapter",
+      "name": "Lookbook Plate",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "textarea", "id": "copy", "label": "Caption" },
+        { "type": "image_picker", "id": "image", "label": "Plate Image" },
+        { "type": "text", "id": "fallback_asset", "label": "Bundled Asset", "default": "hero-velora.jpg" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Lookbook AW26",
+      "blocks": [
+        { "type": "chapter", "settings": { "title": "Chapter I · Ivory Architecture", "copy": "Cashmere coats and fluid mulberry silk cut for winter daylight.", "fallback_asset": "hero-velora.jpg" } },
+        { "type": "chapter", "settings": { "title": "Chapter II · Midnight Tailoring", "copy": "Half-canvassed charcoal wool and Swiss dress horology.", "fallback_asset": "editorial-men.jpg" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

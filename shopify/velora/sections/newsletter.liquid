@@ -1,0 +1,29 @@
+<section class="velora-section">
+  <div class="velora-container">
+    <div class="velora-box" style="text-align:center;padding:2.5rem;background:#F3EDE2">
+      <div class="velora-kicker">Private Invitations</div>
+      <h2>{{ section.settings.heading | escape }}</h2>
+      <p class="velora-muted">{{ section.settings.copy | escape }}</p>
+      {% form 'customer', class: 'velora-news-form' %}
+        {% if form.posted_successfully? %}
+          <p><strong>Welcome to VELORA — subscribed successfully.</strong></p>
+        {% endif %}
+        {{ form.errors | default_errors }}
+        <input type="hidden" name="contact[tags]" value="newsletter">
+        <input type="email" name="contact[email]" required placeholder="Enter your email address" aria-label="Newsletter email">
+        <button type="submit" class="velora-btn velora-btn-primary">Subscribe</button>
+      {% endform %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Newsletter",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Friday Drops & Archive Previews" },
+    { "type": "text", "id": "copy", "label": "Subcopy", "default": "Receive early access to small-batch capsules and private archive pricing." }
+  ],
+  "presets": [{ "name": "Newsletter" }]
+}
+{% endschema %}

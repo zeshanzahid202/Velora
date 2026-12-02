@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "hero": { "type": "hero", "settings": {} },
+    "circular_categories": { "type": "circular-categories", "settings": {} },
+    "new_arrivals": { "type": "featured-collection", "settings": { "heading": "New Arrivals", "limit": 8 } },
+    "perfume_spotlight": { "type": "perfume-spotlight", "settings": {} },
+    "bestsellers": { "type": "bestsellers", "settings": {} },
+    "watches_spotlight": { "type": "watches-spotlight", "settings": {} },
+    "private_sale": { "type": "private-sale", "settings": {} },
+    "shop_the_look": { "type": "shop-the-look", "settings": {} },
+    "reviews_wall": { "type": "reviews-wall", "settings": {} },
+    "newsletter": { "type": "newsletter", "settings": {} }
+  },
+  "order": [
+    "hero",
+    "circular_categories",
+    "new_arrivals",
+    "perfume_spotlight",
+    "bestsellers",
+    "watches_spotlight",
+    "private_sale",
+    "shop_the_look",
+    "reviews_wall",
+    "newsletter"
+  ]
+}

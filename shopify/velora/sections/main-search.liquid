@@ -1,0 +1,30 @@
+<section class="velora-section">
+  <div class="velora-container">
+    <h1>Search VELORA</h1>
+    <form action="{{ routes.search_url }}" method="get" class="velora-news-form" style="margin-bottom:2rem">
+      <input type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ 'general.search.placeholder' | t }}" aria-label="Search">
+      <button type="submit" class="velora-btn velora-btn-primary">Search</button>
+    </form>
+
+    {% if search.performed %}
+      {% if search.results_count == 0 %}
+        <p class="velora-muted">{{ 'general.search.no_results' | t }}</p>
+      {% else %}
+        <div class="velora-product-grid">
+          {% for item in search.results %}
+            {% if item.object_type == 'product' %}
+              {% render 'product-card', product: item %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Main Search",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — Luxury Fashion, Fragrance &amp; Fine Timepieces</title>
+  <meta name="description" content="Architectural tailoring, mulberry silk, Grasse extraits and Swiss dress watches — fitted with certainty before you pay.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A9853F' stroke-width='1.8'%3E%3Cpolygon points='12 2 22 12 12 22 2 12'/%3E%3Cpath d='M8 9l4 7 4-7'/%3E%3C/svg%3E">
+
+  <!-- Locked Fonts: Marcellus, Cormorant Garamond, Jost -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500;1,600&family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheets -->
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/views.css">
+
+  <script id="dynamicJsonLd" type="application/ld+json">{}</script>
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <!-- Scrolling Announcement Marquee (28-32px, Ink bg, Ivory text, pauses on hover) -->
+  <div class="marquee-bar" aria-label="Store announcements">
+    <div class="marquee-track">
+      <div class="marquee-item">
+        <span>Free shipping over $150</span><span class="marquee-sep" aria-hidden="true">◆</span>
+        <span>Easy 30-day returns</span><span class="marquee-sep" aria-hidden="true">◆</span>
+        <span>Authenticity guaranteed</span><span class="marquee-sep" aria-hidden="true">◆</span>
+        <span>New drops every Friday</span><span class="marquee-sep" aria-hidden="true">◆</span>
+        <span>Free shipping over $150</span><span class="marquee-sep" aria-hidden="true">◆</span>
+        <span>Easy 30-day returns</span><span class="marquee-sep" aria-hidden="true">◆</span>
+        <span>Authenticity guaranteed</span><span class="marquee-sep" aria-hidden="true">◆</span>
+        <span>New drops every Friday</span><span class="marquee-sep" aria-hidden="true">◆</span>
+      </div>
+      <div class="marquee-item" aria-hidden="true">
+        <span>Free shipping over $150</span><span class="marquee-sep">◆</span>
+        <span>Easy 30-day returns</span><span class="marquee-sep">◆</span>
+        <span>Authenticity guaranteed</span><span class="marquee-sep">◆</span>
+        <span>New drops every Friday</span><span class="marquee-sep">◆</span>
+        <span>Free shipping over $150</span><span class="marquee-sep">◆</span>
+        <span>Easy 30-day returns</span><span class="marquee-sep">◆</span>
+        <span>Authenticity guaranteed</span><span class="marquee-sep">◆</span>
+        <span>New drops every Friday</span><span class="marquee-sep">◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slim Sticky Header: 64px desktop, 56px mobile -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn menu-toggle" id="openMenuBtn" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h14"/></svg>
+        </button>
+        <nav class="nav-primary" aria-label="Primary navigation">
+          <div class="nav-item"><a href="#/shop" class="nav-link" data-nav="shop" data-cat="all" data-sort="newest">New In</a></div>
+          <div class="nav-item has-mega">
+            <a href="#/shop?cat=women" class="nav-link" data-nav="shop" data-cat="women" aria-haspopup="true">Women</a>
+            <div class="mega-menu" id="megaMenu-women" role="region" aria-label="Women Mega Menu"></div>
+          </div>
+          <div class="nav-item has-mega">
+            <a href="#/shop?cat=men" class="nav-link" data-nav="shop" data-cat="men" aria-haspopup="true">Men</a>
+            <div class="mega-menu" id="megaMenu-men" role="region" aria-label="Men Mega Menu"></div>
+          </div>
+          <div class="nav-item"><a href="#/shop?cat=perfume" class="nav-link" data-nav="shop" data-cat="perfume">Perfume</a></div>
+          <div class="nav-item"><a href="#/shop?cat=watches" class="nav-link" data-nav="shop" data-cat="watches">Watches</a></div>
+        </nav>
+      </div>
+
+      <div class="header-center">
+        <a href="#/home" class="wordmark" data-nav="home" aria-label="VELORA Home">
+          <svg class="wordmark-mark" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 22 12 12 22 2 12"/><path d="M8 9l4 7 4-7"/></svg>
+          <span>VELORA</span>
+        </a>
+      </div>
+
+      <div class="header-right">
+        <nav class="nav-secondary" aria-label="Editorial navigation">
+          <div class="nav-item"><a href="#/lookbook" class="nav-link" data-nav="lookbook">Lookbook</a></div>
+          <div class="nav-item"><a href="#/atelier" class="nav-link" data-nav="atelier">Atelier</a></div>
+          <div class="nav-item"><a href="#/help" class="nav-link" data-nav="help">Help</a></div>
+        </nav>
+
+        <div class="header-actions">
+          <label for="currencySelect" class="sr-only">Select currency</label>
+          <select id="currencySelect" class="currency-select" aria-label="Currency selector">
+            <option value="USD">USD $</option>
+            <option value="PKR">PKR Rs</option>
+            <option value="EUR">EUR €</option>
+            <option value="GBP">GBP £</option>
+          </select>
+
+          <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Search store">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </button>
+
+          <button type="button" class="icon-btn" data-nav="account" aria-label="Account">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+          </button>
+
+          <button type="button" class="icon-btn" data-nav="wishlist" aria-label="Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.2-9C1 8.5 3.3 5 6.8 5c2 0 3.7 1.1 5.2 2.8C13.5 6.1 15.2 5 17.2 5 20.7 5 23 8.5 21.2 12 19 16.5 12 21 12 21z"/></svg>
+            <span class="count-pill" id="headerWishCount" hidden>0</span>
+          </button>
+
+          <button type="button" class="icon-btn" id="openCartBtn" aria-label="Shopping bag">
+            <svg viewBox="0 0 24 24"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+            <span class="count-pill" id="headerCartCount" hidden>0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer-head">
+      <span class="wordmark">VELORA</span>
+      <button type="button" class="icon-btn" id="closeMenuBtn" aria-label="Close navigation menu">✕</button>
+    </div>
+    <nav class="mobile-drawer-list">
+      <button type="button" class="mobile-drawer-link" data-nav="shop" data-cat="all">Shop All (50) <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="shop" data-cat="women">Women <span>→</span></button>
+      <div class="mobile-drawer-sub">
+        <button type="button" data-nav="shop" data-cat="women" data-sub="Outerwear">Outerwear</button>
+        <button type="button" data-nav="shop" data-cat="women" data-sub="Dresses">Dresses</button>
+        <button type="button" data-nav="shop" data-cat="women" data-sub="Knitwear">Knitwear</button>
+        <button type="button" data-nav="shop" data-cat="women" data-sub="Tailoring">Tailoring</button>
+      </div>
+      <button type="button" class="mobile-drawer-link" data-nav="shop" data-cat="men">Men <span>→</span></button>
+      <div class="mobile-drawer-sub">
+        <button type="button" data-nav="shop" data-cat="men" data-sub="Tailoring">Tailoring</button>
+        <button type="button" data-nav="shop" data-cat="men" data-sub="Outerwear">Outerwear</button>
+        <button type="button" data-nav="shop" data-cat="men" data-sub="Knitwear">Knitwear</button>
+      </div>
+      <button type="button" class="mobile-drawer-link" data-nav="shop" data-cat="perfume">Perfume <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="shop" data-cat="watches">Watches <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="shop" data-cat="shoes">Shoes <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="shop" data-cat="bags">Bags <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="shop" data-cat="jewelry">Jewelry <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="lookbook">Lookbook AW26 <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="atelier">Atelier <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="help">Help &amp; Order Tracking <span>→</span></button>
+      <button type="button" class="mobile-drawer-link" data-nav="account">Account <span>→</span></button>
+    </nav>
+    <div style="margin-top:auto;padding-top:1rem;border-top:1px solid var(--champagne);display:flex;justify-content:space-between;align-items:center">
+      <label for="mobileCurrencySelect" style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.12em">Currency</label>
+      <select id="mobileCurrencySelect" class="currency-select" style="display:inline-block">
+        <option value="USD">USD $</option>
+        <option value="PKR">PKR Rs</option>
+        <option value="EUR">EUR €</option>
+        <option value="GBP">GBP £</option>
+      </select>
+    </div>
+  </aside>
+
+  <!-- 11 Distinct Views -->
+  <main id="mainContent">
+    <section id="view-home" class="view-panel is-active"></section>
+    <section id="view-shop" class="view-panel"></section>
+    <section id="view-product" class="view-panel"></section>
+    <section id="view-cart" class="view-panel"></section>
+    <section id="view-checkout" class="view-panel"></section>
+    <section id="view-wishlist" class="view-panel"></section>
+    <section id="view-compare" class="view-panel"></section>
+    <section id="view-lookbook" class="view-panel"></section>
+    <section id="view-atelier" class="view-panel"></section>
+    <section id="view-help" class="view-panel"></section>
+    <section id="view-account" class="view-panel"></section>
+  </main>
+
+  <!-- Sticky Add-to-Bag Bar (Product View) -->
+  <div class="sticky-atb" id="stickyAtbBar" aria-label="Quick add to bag bar"></div>
+
+  <!-- Luxury Mega Footer on Ink -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-crest-wrap">
+        <div class="footer-crest-rules">
+          <svg class="footer-crest-svg" viewBox="0 0 36 36" aria-hidden="true">
+            <polygon points="18 2 34 18 18 34 2 18"/>
+            <polygon points="18 7 29 18 18 29 7 18" stroke-opacity="0.5"/>
+            <path d="M13 14l5 9 5-9"/>
+          </svg>
+        </div>
+        <div class="footer-wordmark" aria-hidden="true">VELORA</div>
+        <p class="footer-tagline">Atelier Collection &middot; Fitted, Not Guessed</p>
+      </div>
+
+      <div class="footer-promise-band">
+        <div class="footer-brand">
+          <div class="kicker" style="color:var(--gold-bright)">Private Client Invitations</div>
+          <p>Receive early invitations to Friday capsule drops, seasonal lookbooks and private archive events.</p>
+          <form class="footer-news-form" id="footerNewsForm">
+            <input type="email" name="email" placeholder="Enter your email address" required aria-label="Footer newsletter email">
+            <button type="submit">Join List</button>
+          </form>
+          <div class="form-msg" id="footerNewsMsg"></div>
+        </div>
+
+        <div class="footer-assurances" aria-label="VELORA client assurances">
+          <div class="footer-assurance-pill">
+            <strong>Free Express Over $150</strong>
+            <span>Garment-bag courier dispatch within 48h</span>
+          </div>
+          <div class="footer-assurance-pill">
+            <strong>Easy 30-Day Returns</strong>
+            <span>Try pieces in your own lighting</span>
+          </div>
+          <div class="footer-assurance-pill">
+            <strong>Authenticity Guaranteed</strong>
+            <span>Traceable SKU &amp; atelier provenance</span>
+          </div>
+          <div class="footer-assurance-pill">
+            <strong>Certain Fit Before Paying</strong>
+            <span>Fit Finder &amp; live variant stock</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="kicker" style="color:var(--gold-bright)">The House Promise</div>
+          <p>Curated looks, honest stock, easy returns — luxury that fits, arrives and feels certain before you pay.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Shop</h3>
+          <ul>
+            <li><button type="button" data-nav="shop" data-cat="all">All 50 Pieces</button></li>
+            <li><button type="button" data-nav="shop" data-cat="all" data-sort="newest">New Arrivals</button></li>
+            <li><button type="button" data-nav="shop" data-cat="all" data-sale="true">Private Sale</button></li>
+            <li><button type="button" data-nav="lookbook">Lookbook AW26</button></li>
+            <li><button type="button" data-open-giftcard>Digital Gift Cards</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Help &amp; Company</h3>
+          <ul>
+            <li><button type="button" data-nav="help">Order Tracking</button></li>
+            <li><button type="button" data-nav="help">Shipping &amp; 30-Day Returns</button></li>
+            <li><button type="button" data-nav="atelier">The Atelier Story</button></li>
+            <li><button type="button" data-nav="account">Client Account</button></li>
+            <li><button type="button" data-nav="compare">Compare Pieces</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Client Concierge</h3>
+          <ul>
+            <li class="blank-notice">Email: [Contact Email — To Be Provided]</li>
+            <li class="blank-notice">Salon: [Store Address — To Be Provided]</li>
+            <li class="blank-notice">Telephone: [Phone Number — To Be Provided]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-categories">
+        <div class="footer-cat-title">Explore All Seven Houses</div>
+        <div class="footer-cat-grid" id="footerCategoryGrid"></div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VELORA. All rights reserved.</span>
+        <div class="payment-marks" aria-label="Accepted payment marks">
+          <span class="payment-badge">Visa</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Amex</span>
+          <span class="payment-badge">PayPal</span>
+          <span class="payment-badge">COD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Overlays, Drawers & Modals -->
+  <div class="backdrop" id="modalBackdrop"></div>
+
+  <!-- Mini Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag drawer">
+    <div class="drawer-head">
+      <h2>Your Bag</h2>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Close shopping bag">✕</button>
+    </div>
+    <div class="ship-meter">
+      <div id="drawerShipMsg">Add $150 for complimentary express shipping.</div>
+      <div class="ship-bar"><div class="ship-fill" id="drawerShipFill"></div></div>
+    </div>
+    <div class="drawer-items" id="drawerItems"></div>
+    <div class="drawer-foot" id="drawerFoot"></div>
+  </aside>
+
+  <!-- Full-Screen Search Overlay -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search VELORA" aria-hidden="true">
+    <div class="container">
+      <div class="search-bar-wrap">
+        <input type="search" id="searchOverlayInput" placeholder="Search cashmere, silk, oud, watches…" aria-label="Search products">
+        <button type="button" class="btn btn-outline btn-sm" id="closeSearchBtn">Close</button>
+      </div>
+      <div class="kicker">Trending Searches</div>
+      <div class="chip-row" id="trendingSearchChips"></div>
+      <div class="kicker">Recent Searches</div>
+      <div class="chip-row" id="recentSearchChips"></div>
+      <div class="product-grid" id="searchResultsGrid"></div>
+    </div>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-label="Product quick view" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-overlays aria-label="Close quick view">✕</button>
+      <div id="quickViewBody"></div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal (#27) -->
+  <div class="modal" id="sizeGuideModal" role="dialog" aria-modal="true" aria-label="Size guide and international conversions" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-overlays aria-label="Close size guide">✕</button>
+      <div class="kicker">Precision Sizing</div>
+      <h2 class="display-title" style="margin-bottom:1rem">Atelier Size Guide &amp; International Conversion</h2>
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>VELORA</th>
+              <th>US</th>
+              <th>UK / AU</th>
+              <th>EU / IT</th>
+              <th>Chest (cm)</th>
+              <th>Waist (cm)</th>
+              <th>Hip (cm)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>XS</strong></td><td>2</td><td>6</td><td>34 / 38</td><td>80–84</td><td>62–66</td><td>88–92</td></tr>
+            <tr><td><strong>S</strong></td><td>4–6</td><td>8–10</td><td>36–38 / 40–42</td><td>85–89</td><td>67–71</td><td>93–97</td></tr>
+            <tr><td><strong>M</strong></td><td>8–10</td><td>12</td><td>40 / 44</td><td>90–95</td><td>72–77</td><td>98–103</td></tr>
+            <tr><td><strong>L</strong></td><td>12</td><td>14</td><td>42 / 46</td><td>96–102</td><td>78–84</td><td>104–110</td></tr>
+            <tr><td><strong>XL</strong></td><td>14–16</td><td>16–18</td><td>44 / 48</td><td>103–110</td><td>85–92</td><td>111–118</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:1rem;font-size:0.88rem">Footwear follows EU 36–41 sizing (36 = US 6 / UK 3, 38 = US 8 / UK 5, 40 = US 10 / UK 7). Watches are measured by case diameter (38mm / 40mm).</p>
+    </div>
+  </div>
+
+  <!-- Fit Finder Modal (#28) -->
+  <div class="modal" id="fitFinderModal" role="dialog" aria-modal="true" aria-label="Fit Finder recommendation tool" aria-hidden="true">
+    <div class="modal-card modal-narrow">
+      <button type="button" class="modal-close" data-close-overlays aria-label="Close fit finder">✕</button>
+      <div class="kicker">Certain Fit</div>
+      <h2 class="display-title" style="margin-bottom:0.5rem">VELORA Fit Finder</h2>
+      <p class="muted" style="margin-top:0">Answer three quick details for an atelier size recommendation.</p>
+      <form id="fitFinderForm" style="display:grid;gap:0.85rem">
+        <div class="field"><label for="ffHeight">Height (cm)</label><input id="ffHeight" name="heightCm" type="number" min="140" max="210" value="172" required></div>
+        <div class="field"><label for="ffWeight">Weight (kg)</label><input id="ffWeight" name="weightKg" type="number" min="40" max="150" value="64" required></div>
+        <div class="field">
+          <label for="ffPref">Fit Preference</label>
+          <select id="ffPref" name="fitPref">
+            <option value="true">True to tailored block</option>
+            <option value="tailored">Close / sculpted fit</option>
+            <option value="relaxed">Relaxed for layering over knits</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Calculate My Size</button>
+      </form>
+      <div id="fitFinderResult"></div>
+    </div>
+  </div>
+
+  <!-- Gift Card Modal (#51) -->
+  <div class="modal" id="giftCardModal" role="dialog" aria-modal="true" aria-label="Purchase a VELORA Gift Card" aria-hidden="true">
+    <div class="modal-card modal-narrow">
+      <button type="button" class="modal-close" data-close-overlays aria-label="Close gift card dialog">✕</button>
+      <div class="kicker">Gifting</div>
+      <h2 class="display-title" style="margin-bottom:0.5rem">Digital Atelier Gift Card (Demo)</h2>
+      <p class="muted" style="margin-top:0">Choose an amount and recipient to preview a digital gift voucher code.</p>
+      <form id="giftCardForm" style="display:grid;gap:0.85rem">
+        <div class="field">
+          <label for="gcAmount">Amount (USD)</label>
+          <select id="gcAmount" name="amount">
+            <option value="100">$100</option>
+            <option value="250" selected>$250</option>
+            <option value="500">$500</option>
+            <option value="1000">$1,000</option>
+          </select>
+        </div>
+        <div class="field"><label for="gcName">Recipient Name</label><input id="gcName" name="recipientName" required placeholder="Recipient full name"></div>
+        <div class="field"><label for="gcEmail">Recipient Email</label><input id="gcEmail" name="recipientEmail" type="email" required placeholder="recipient@example.com"></div>
+        <button type="submit" class="btn btn-gold">Generate Demo Gift Card</button>
+        <div class="form-msg" id="giftCardMsg"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating Compare Tray, Live Activity & Toasts -->
+  <div class="compare-tray" id="compareTray" aria-live="polite"></div>
+  <div class="live-popup" id="liveActivityPopup" aria-live="polite"></div>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <!-- External ES6 Module Entry -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<section class="velora-section">
+  <div class="velora-container">
+    <h1>Client Account — {{ customer.name | escape }}</h1>
+    <p class="velora-muted">{{ customer.email | escape }} · <a href="{{ routes.account_logout_url }}" style="text-decoration:underline">Sign Out</a></p>
+    <h2>Order History</h2>
+    {% if customer.orders.size > 0 %}
+      <table class="velora-table">
+        <thead><tr><th>Order</th><th>Date</th><th>Status</th><th>Total</th></tr></thead>
+        <tbody>
+          {% for order in customer.orders %}
+            <tr>
+              <td><a href="{{ order.customer_url }}">{{ order.name }}</a></td>
+              <td>{{ order.created_at | date: '%b %d, %Y' }}</td>
+              <td>{{ order.fulfillment_status_label }}</td>
+              <td>{{ order.total_price | money }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <p class="velora-muted">You have not placed any orders yet.</p>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Customer Account", "settings": [] }
+{% endschema %}

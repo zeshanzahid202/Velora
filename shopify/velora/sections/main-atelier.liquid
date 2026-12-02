@@ -1,0 +1,25 @@
+<section class="velora-section">
+  <div class="velora-container">
+    <div class="velora-spotlight">
+      <div class="velora-spotlight-media">
+        <img src="{{ 'p04-camel-wrap-coat.jpg' | asset_url }}" alt="VELORA Atelier Tailoring" loading="lazy">
+      </div>
+      <div class="velora-spotlight-body">
+        <div class="velora-kicker">The House of VELORA</div>
+        <h1>{{ section.settings.heading | escape }}</h1>
+        <p class="velora-muted">{{ section.settings.copy | escape }}</p>
+        <a href="{{ routes.all_products_collection_url }}" class="velora-btn velora-btn-primary">Explore the Atelier</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Atelier Story",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Luxury without guesswork." },
+    { "type": "textarea", "id": "copy", "label": "Story", "default": "Every batch is produced in small runs across Porto, Biella, Tuscany and Grasse with transparent sizing, live variant inventory and 30-day returns." }
+  ]
+}
+{% endschema %}

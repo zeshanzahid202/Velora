@@ -1,0 +1,20 @@
+/*
+Theme Name: VELORA
+Theme URI: https://velora.example
+Author: VELORA Studio
+Author URI: https://velora.example
+Description: Quiet luxury fashion, fragrance, and horology storefront theme built for WooCommerce. Locked Ivory palette, Marcellus + Cormorant Garamond + Jost typography, 100% original code.
+Version: 4.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.0
+WC requires at least: 8.5
+WC tested up to: 9.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: velora
+Tags: e-commerce, fashion, luxury, woocommerce, custom-colors, custom-menu, block-patterns
+*/
+
+/* Base tokens are output dynamically from Customizer via velora_customizer_css() in inc/customizer.php,
+   backed by the stylesheet in assets/css/velora-wp.css. */

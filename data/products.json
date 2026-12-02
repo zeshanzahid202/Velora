@@ -1,0 +1,6864 @@
+[
+  {
+    "id": 1,
+    "sku": "VLR-W-001",
+    "slug": "belted-wool-coat",
+    "name": "Belted Wool Coat",
+    "category": "women",
+    "categoryLabel": "Women · Outerwear",
+    "subcategory": "Outerwear",
+    "price": 289,
+    "wasPrice": 360,
+    "discountPercent": 20,
+    "badge": "-20%",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-001-CAM-XS",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XS",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-001-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-W-001-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-001-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-001-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-001-INK-XS",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XS",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-001-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-W-001-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-W-001-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-001-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-001-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-001-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-001-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-001-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-001-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 136,
+    "rating": 4.9,
+    "reviewCount": 212,
+    "fitNote": "Model is 177cm / 5'10\" and wears size S",
+    "fitConfidence": "True to size — tailored shoulder with adjustable waist tie",
+    "image": "assets/images/v3/p01-belted-wool-coat.jpg",
+    "hoverImage": "assets/images/v3/p04-camel-wrap-coat.jpg",
+    "gallery": [
+      "assets/images/v3/p01-belted-wool-coat.jpg",
+      "assets/images/v3/p04-camel-wrap-coat.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Model wearing a belted camel double-faced wool coat",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Double-faced Italian wool with a sculpted lapel, self belt and hand-finished seams. The signature coat of the season.",
+    "details": "78% virgin wool, 22% recycled cashmere. Lined in breathable cupro. Hand-finished buttonholes, corozo buttons, interior security pocket. Dry clean only. Crafted in Porto."
+  },
+  {
+    "id": 2,
+    "sku": "VLR-W-002",
+    "slug": "champagne-silk-slip-dress",
+    "name": "Champagne Silk Slip Dress",
+    "category": "women",
+    "categoryLabel": "Women · Dresses",
+    "subcategory": "Dresses",
+    "price": 189,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "blush",
+        "name": "Blush",
+        "hex": "#E8CFC4"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-002-CHA-XS",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-W-002-CHA-S",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-002-CHA-M",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-002-CHA-L",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-002-CHA-XL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-002-INK-XS",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-002-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-W-002-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-W-002-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-002-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-002-BLU-XS",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "XS",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-002-BLU-S",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-002-BLU-M",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-002-BLU-L",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-002-BLU-XL",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 138,
+    "rating": 4.8,
+    "reviewCount": 96,
+    "fitNote": "Model is 175cm / 5'9\" and wears size S",
+    "fitConfidence": "True to size — bias cut skims the body without clinging",
+    "image": "assets/images/v3/p02-champagne-silk-slip-dress.webp",
+    "hoverImage": "assets/images/editorial/editorial-women.jpg",
+    "gallery": [
+      "assets/images/v3/p02-champagne-silk-slip-dress.webp",
+      "assets/images/editorial/editorial-women.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Woman in a bias-cut floor-length champagne silk slip dress",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Bias-cut sandwashed silk that moves like liquid light. Fine adjustable straps and a sweeping hemline for evening or effortless layering.",
+    "details": "100% Grade-6A mulberry silk, 22 momme sandwashed finish. Internal French seams, micro-rouleau straps. Dry clean only."
+  },
+  {
+    "id": 3,
+    "sku": "VLR-W-003",
+    "slug": "cloud-oversized-knit",
+    "name": "Cloud Oversized Knit",
+    "category": "women",
+    "categoryLabel": "Women · Knitwear",
+    "subcategory": "Knitwear",
+    "price": 129,
+    "wasPrice": 160,
+    "discountPercent": 19,
+    "badge": "-19%",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "blush",
+        "name": "Blush",
+        "hex": "#E8CFC4"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-003-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-003-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-003-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-003-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-003-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-W-003-CAM-XS",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XS",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-003-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-W-003-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-W-003-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-003-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-003-BLU-XS",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "XS",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-003-BLU-S",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-003-BLU-M",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-003-BLU-L",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-003-BLU-XL",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 139,
+    "rating": 4.7,
+    "reviewCount": 154,
+    "fitNote": "Model is 176cm / 5'9\" and wears size S",
+    "fitConfidence": "Relaxed oversized fit — take your usual size or size down for closer drape",
+    "image": "assets/images/v3/p03-cloud-oversized-knit.jpg",
+    "hoverImage": "assets/images/v3/p05-tonal-ensemble-tote-set.jpg",
+    "gallery": [
+      "assets/images/v3/p03-cloud-oversized-knit.jpg",
+      "assets/images/v3/p05-tonal-ensemble-tote-set.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Woman wearing an oversized ivory brushed alpaca turtleneck sweater",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "A cocoon of brushed baby alpaca and merino yarn. Generous drop shoulders balanced by a ribbed roll neck and clean cuffs.",
+    "details": "52% baby alpaca, 34% extra-fine merino wool, 14% recycled polyamide. Brushed for a cloud-soft halo. Hand wash cold, dry flat."
+  },
+  {
+    "id": 4,
+    "sku": "VLR-W-004",
+    "slug": "camel-wrap-coat",
+    "name": "Camel Wrap Coat",
+    "category": "women",
+    "categoryLabel": "Women · Outerwear",
+    "subcategory": "Outerwear",
+    "price": 310,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Editorial",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-004-CAM-XS",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-004-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-004-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-004-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-004-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-004-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-004-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-W-004-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-W-004-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-004-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-004-ESP-XS",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XS",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-004-ESP-S",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-004-ESP-M",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-004-ESP-L",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-004-ESP-XL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 140,
+    "rating": 5,
+    "reviewCount": 88,
+    "fitNote": "Model is 179cm / 5'10.5\" and wears size S",
+    "fitConfidence": "True to size — generous wrap front layers easily over knitwear",
+    "image": "assets/images/v3/p04-camel-wrap-coat.jpg",
+    "hoverImage": "assets/images/v3/p01-belted-wool-coat.jpg",
+    "gallery": [
+      "assets/images/v3/p04-camel-wrap-coat.jpg",
+      "assets/images/v3/p01-belted-wool-coat.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Model in a long brushed camel hair wrap coat",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Floor-sweeping wrap silhouette in brushed camel hair. Cut with an architectural shawl collar for unhurried movement.",
+    "details": "70% camel hair, 30% virgin wool. Interior grosgrain tie, deep welt pockets, unlined hand-split seams. Dry clean only."
+  },
+  {
+    "id": 5,
+    "sku": "VLR-W-005",
+    "slug": "tonal-ensemble-tote-set",
+    "name": "Tonal Ensemble & Tote Set",
+    "category": "women",
+    "categoryLabel": "Women · Sets",
+    "subcategory": "Sets",
+    "price": 245,
+    "wasPrice": 320,
+    "discountPercent": 23,
+    "badge": "-23%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-005-CHA-XS",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XS",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-005-CHA-S",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-W-005-CHA-M",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-005-CHA-L",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-005-CHA-XL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-005-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-005-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-W-005-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-W-005-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-005-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-005-CAM-XS",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XS",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-005-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-005-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-005-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-005-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 136,
+    "rating": 4.8,
+    "reviewCount": 61,
+    "fitNote": "Model is 175cm / 5'9\" and wears size S",
+    "fitConfidence": "True to size — tailored coat paired with structured everyday tote",
+    "image": "assets/images/v3/p05-tonal-ensemble-tote-set.jpg",
+    "hoverImage": "assets/images/v3/p07-milano-leather-tote.jpg",
+    "gallery": [
+      "assets/images/v3/p05-tonal-ensemble-tote-set.jpg",
+      "assets/images/v3/p07-milano-leather-tote.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Model in a beige belted coat carrying a matching structured tote",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "A matched tonal pairing: our wool-twill belted coat alongside a full-grain leather day tote in one cohesive palette.",
+    "details": "Coat: virgin wool-blend twill with self belt. Tote: full-grain calfskin, suede-lined interior, magnetic tab closure."
+  },
+  {
+    "id": 6,
+    "sku": "VLR-W-006",
+    "slug": "atelier-wool-silk-blazer",
+    "name": "Atelier Wool-Silk Blazer",
+    "category": "women",
+    "categoryLabel": "Women · Tailoring",
+    "subcategory": "Tailoring",
+    "price": 295,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-006-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-006-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-006-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-006-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-006-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-W-006-INK-XS",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-006-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-W-006-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-W-006-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-006-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-006-CAM-XS",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XS",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-006-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-006-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-006-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-006-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 125,
+    "rating": 4.9,
+    "reviewCount": 72,
+    "fitNote": "Model is 178cm / 5'10\" and wears size S",
+    "fitConfidence": "True to size — gently padded shoulder with fluid waist",
+    "image": "assets/images/editorial/editorial-women.jpg",
+    "hoverImage": "assets/images/editorial/hero-velora.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-women.jpg",
+      "assets/images/editorial/hero-velora.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Model in an ivory tailored wool-silk single-breasted blazer",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Single-breasted atelier tailoring woven in breathable wool-silk barathea. Sharp enough for gallery evenings, soft enough for daily wear.",
+    "details": "65% virgin wool, 35% mulberry silk. Half-canvas chest, horn buttons, internal breast pocket. Dry clean only."
+  },
+  {
+    "id": 7,
+    "sku": "VLR-W-007",
+    "slug": "ivory-cashmere-trench",
+    "name": "Ivory Cashmere Trench",
+    "category": "women",
+    "categoryLabel": "Women · Outerwear",
+    "subcategory": "Outerwear",
+    "price": 390,
+    "wasPrice": 460,
+    "discountPercent": 15,
+    "badge": "-15%",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-007-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-W-007-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-007-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-007-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-007-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-007-CHA-XS",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XS",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-007-CHA-S",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-W-007-CHA-M",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-W-007-CHA-L",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-007-CHA-XL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-007-CAM-XS",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XS",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-007-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-007-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-007-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-007-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 138,
+    "rating": 4.9,
+    "reviewCount": 47,
+    "fitNote": "Model is 178cm / 5'10\" and wears size S",
+    "fitConfidence": "True to size — relaxed A-line drape through the hem",
+    "image": "assets/images/editorial/hero-velora.jpg",
+    "hoverImage": "assets/images/editorial/editorial-women.jpg",
+    "gallery": [
+      "assets/images/editorial/hero-velora.jpg",
+      "assets/images/editorial/editorial-women.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Model wearing an architectural ivory cashmere trench coat",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Our flagship ivory cashmere trench with storm flap, Raglan sleeves and horn-buckle cuff straps. Quiet presence from every angle.",
+    "details": "85% Mongolian cashmere, 15% virgin wool. Cupro twill lining, genuine horn hardware. Made in Italy."
+  },
+  {
+    "id": 8,
+    "sku": "VLR-W-008",
+    "slug": "pleated-champagne-trousers",
+    "name": "Pleated Champagne Trousers",
+    "category": "women",
+    "categoryLabel": "Women · Tailoring",
+    "subcategory": "Tailoring",
+    "price": 175,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": null,
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-008-CHA-XS",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-008-CHA-S",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-008-CHA-M",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-008-CHA-L",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-008-CHA-XL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-008-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-008-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-W-008-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-W-008-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-008-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-008-INK-XS",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XS",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-008-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-008-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-008-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-008-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 140,
+    "rating": 4.7,
+    "reviewCount": 64,
+    "fitNote": "Model is 178cm / 5'10\" and wears size S (32\" inseam)",
+    "fitConfidence": "True to size — high-rise tailored waistband, wide fluid leg",
+    "image": "assets/images/editorial/editorial-women.jpg",
+    "hoverImage": "assets/images/v3/p02-champagne-silk-slip-dress.webp",
+    "gallery": [
+      "assets/images/editorial/editorial-women.jpg",
+      "assets/images/v3/p02-champagne-silk-slip-dress.webp"
+    ],
+    "videoUrl": null,
+    "alt": "Tailored wide-leg champagne wool trousers with double pleats",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Double-pleated wide-leg trousers in fluid tropical wool that lengthen the silhouette with every stride.",
+    "details": "100% superfine merino wool. Extended tab waistband, silk-lined to the knee, concealed side pockets. Dry clean only."
+  },
+  {
+    "id": 9,
+    "sku": "VLR-W-009",
+    "slug": "mulberry-silk-column-gown",
+    "name": "Mulberry Silk Column Gown",
+    "category": "women",
+    "categoryLabel": "Women · Dresses",
+    "subcategory": "Dresses",
+    "price": 340,
+    "wasPrice": 425,
+    "discountPercent": 20,
+    "badge": "-20%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "blush",
+        "name": "Blush",
+        "hex": "#E8CFC4"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-009-BLU-XS",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "XS",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-009-BLU-S",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-W-009-BLU-M",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-009-BLU-L",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-009-BLU-XL",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-W-009-CHA-XS",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XS",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-009-CHA-S",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-W-009-CHA-M",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-W-009-CHA-L",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-009-CHA-XL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-009-INK-XS",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XS",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-009-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-009-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-009-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-009-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 128,
+    "rating": 4.9,
+    "reviewCount": 53,
+    "fitNote": "Model is 177cm / 5'10\" and wears size S",
+    "fitConfidence": "True to size — internal waist stay keeps the drape anchored",
+    "image": "assets/images/v3/p02-champagne-silk-slip-dress.webp",
+    "hoverImage": "assets/images/v3/p04-camel-wrap-coat.jpg",
+    "gallery": [
+      "assets/images/v3/p02-champagne-silk-slip-dress.webp",
+      "assets/images/v3/p04-camel-wrap-coat.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Floor-length draped mulberry silk evening column dress",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "An evening column dress with a subtle cowl neckline and floor-skimming bias fall. Designed to pack flat and emerge crease-free.",
+    "details": "100% heavy 25-momme mulberry silk charmeuse. Invisible side zip, French seams throughout. Dry clean only."
+  },
+  {
+    "id": 10,
+    "sku": "VLR-W-010",
+    "slug": "merino-ribbed-cardigan",
+    "name": "Merino Ribbed Cardigan",
+    "category": "women",
+    "categoryLabel": "Women · Knitwear",
+    "subcategory": "Knitwear",
+    "price": 155,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      },
+      {
+        "code": "blush",
+        "name": "Blush",
+        "hex": "#E8CFC4"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-010-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-010-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-010-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-010-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-010-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-010-ESP-XS",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-010-ESP-S",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-W-010-ESP-M",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-W-010-ESP-L",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-010-ESP-XL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-010-BLU-XS",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "XS",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-010-BLU-S",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-010-BLU-M",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-010-BLU-L",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-010-BLU-XL",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 140,
+    "rating": 4.8,
+    "reviewCount": 81,
+    "fitNote": "Model is 174cm / 5'8.5\" and wears size S",
+    "fitConfidence": "Fitted silhouette — size up for a looser layering look",
+    "image": "assets/images/v3/p03-cloud-oversized-knit.jpg",
+    "hoverImage": "assets/images/v3/p01-belted-wool-coat.jpg",
+    "gallery": [
+      "assets/images/v3/p03-cloud-oversized-knit.jpg",
+      "assets/images/v3/p01-belted-wool-coat.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Fine-ribbed ivory merino wool cardigan with gold-rimmed buttons",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Sculpted fisherman-rib cardigan spun from extra-fine Australian merino with mother-of-pearl buttons.",
+    "details": "100% extra-fine merino wool, 12-gauge rib knit. Mother-of-pearl closures. Hand wash cold, reshape and dry flat."
+  },
+  {
+    "id": 11,
+    "sku": "VLR-W-011",
+    "slug": "cashmere-polo-knit",
+    "name": "Cashmere Polo Knit",
+    "category": "women",
+    "categoryLabel": "Women · Knitwear",
+    "subcategory": "Knitwear",
+    "price": 195,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Bestseller",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-011-CAM-XS",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XS",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-011-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-011-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-011-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-011-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-011-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-011-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-W-011-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-W-011-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-W-011-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-011-INK-XS",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XS",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-011-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-011-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-011-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-W-011-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 147,
+    "rating": 4.9,
+    "reviewCount": 118,
+    "fitNote": "Model is 176cm / 5'9\" and wears size S",
+    "fitConfidence": "True to size — effortless drape through shoulder and sleeve",
+    "image": "assets/images/v3/p05-tonal-ensemble-tote-set.jpg",
+    "hoverImage": "assets/images/v3/p03-cloud-oversized-knit.jpg",
+    "gallery": [
+      "assets/images/v3/p05-tonal-ensemble-tote-set.jpg",
+      "assets/images/v3/p03-cloud-oversized-knit.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Relaxed camel cashmere open-collar polo sweater",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Featherweight 2-ply cashmere polo with an open Johnny collar and clean tubular hems.",
+    "details": "100% Grade-A cashmere, 2-ply 12gg knit. Hand wash cold with mild wool wash, dry flat."
+  },
+  {
+    "id": 12,
+    "sku": "VLR-W-012",
+    "slug": "sculpted-poplin-shirt-dress",
+    "name": "Sculpted Poplin Shirt Dress",
+    "category": "women",
+    "categoryLabel": "Women · Dresses",
+    "subcategory": "Dresses",
+    "price": 165,
+    "wasPrice": 210,
+    "discountPercent": 21,
+    "badge": "-21%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-W-012-IVO-XS",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-W-012-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-012-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-W-012-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-W-012-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-W-012-INK-XS",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-012-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-W-012-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-W-012-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-W-012-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-W-012-CHA-XS",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XS",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-W-012-CHA-S",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-W-012-CHA-M",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-W-012-CHA-L",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-W-012-CHA-XL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 123,
+    "rating": 4.6,
+    "reviewCount": 49,
+    "fitNote": "Model is 175cm / 5'9\" and wears size S",
+    "fitConfidence": "True to size — cinchable waist sash adjusts fit cleanly",
+    "image": "assets/images/editorial/hero-velora.jpg",
+    "hoverImage": "assets/images/v3/p05-tonal-ensemble-tote-set.jpg",
+    "gallery": [
+      "assets/images/editorial/hero-velora.jpg",
+      "assets/images/v3/p05-tonal-ensemble-tote-set.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Crisp ivory organic cotton poplin midi shirt dress",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Architectural crisp cotton poplin tailored with dropped pleats, concealed placket and an elongated belt.",
+    "details": "100% Egyptian long-staple cotton poplin. Concealed mother-of-pearl placket, side seam pockets. Machine wash gentle."
+  },
+  {
+    "id": 13,
+    "sku": "VLR-M-001",
+    "slug": "shawl-lapel-evening-suit",
+    "name": "Shawl-Lapel Evening Suit",
+    "category": "men",
+    "categoryLabel": "Men · Tailoring",
+    "subcategory": "Tailoring",
+    "price": 420,
+    "wasPrice": 520,
+    "discountPercent": 19,
+    "badge": "-19%",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "slate",
+        "name": "Slate",
+        "hex": "#434340"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-001-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-001-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-M-001-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-001-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-001-INK-XXL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XXL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-001-SLA-S",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-001-SLA-M",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-M-001-SLA-L",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-M-001-SLA-XL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-001-SLA-XXL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XXL",
+        "stock": 13
+      }
+    ],
+    "totalStock": 90,
+    "rating": 4.9,
+    "reviewCount": 143,
+    "fitNote": "Model is 186cm / 6'1\" and wears size L (EU 50)",
+    "fitConfidence": "Tailored modern cut — true to chest size",
+    "image": "assets/images/v3/p06-shawl-lapel-evening-suit.jpg",
+    "hoverImage": "assets/images/editorial/editorial-men.jpg",
+    "gallery": [
+      "assets/images/v3/p06-shawl-lapel-evening-suit.jpg",
+      "assets/images/editorial/editorial-men.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Man wearing a tailored black evening suit with satin shawl lapels",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Half-canvassed evening tailoring with a pure silk satin shawl lapel, single-button closure and crisp natural shoulder.",
+    "details": "Super 120s merino wool with silk satin facing. Half-canvas construction, functioning surgeon cuffs, trouser waist adjusters. Dry clean only."
+  },
+  {
+    "id": 14,
+    "sku": "VLR-M-002",
+    "slug": "charcoal-cashmere-overcoat",
+    "name": "Charcoal Cashmere Overcoat",
+    "category": "men",
+    "categoryLabel": "Men · Outerwear",
+    "subcategory": "Outerwear",
+    "price": 460,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "slate",
+        "name": "Slate",
+        "hex": "#434340"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-002-SLA-S",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-002-SLA-M",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-002-SLA-L",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-002-SLA-XL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-002-SLA-XXL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XXL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-002-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-002-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-M-002-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-M-002-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-002-INK-XXL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-002-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-002-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-002-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-002-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-002-CAM-XXL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 140,
+    "rating": 5,
+    "reviewCount": 68,
+    "fitNote": "Model is 187cm / 6'1.5\" and wears size M (EU 48)",
+    "fitConfidence": "True to size — proportioned to layer cleanly over suiting",
+    "image": "assets/images/editorial/editorial-men.jpg",
+    "hoverImage": "assets/images/v3/p06-shawl-lapel-evening-suit.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-men.jpg",
+      "assets/images/v3/p06-shawl-lapel-evening-suit.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Double-breasted charcoal wool-cashmere overcoat layered over ivory knit",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Double-breasted architectural overcoat cut from dense charcoal wool-cashmere twill with hand-picked lapel edges.",
+    "details": "80% virgin wool, 20% cashmere. Bemberg cupro full lining, horn buttons, dual interior document pockets. Dry clean only."
+  },
+  {
+    "id": 15,
+    "sku": "VLR-M-003",
+    "slug": "ivory-fine-gauge-turtleneck",
+    "name": "Ivory Fine-Gauge Turtleneck",
+    "category": "men",
+    "categoryLabel": "Men · Knitwear",
+    "subcategory": "Knitwear",
+    "price": 165,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Bestseller",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-003-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-003-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-003-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-003-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-003-IVO-XXL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-M-003-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-003-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-M-003-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-M-003-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-003-INK-XXL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XXL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-003-ESP-S",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-003-ESP-M",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-003-ESP-L",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-003-ESP-XL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-003-ESP-XXL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XXL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 139,
+    "rating": 4.8,
+    "reviewCount": 109,
+    "fitNote": "Model is 185cm / 6'1\" and wears size M",
+    "fitConfidence": "True to size — slim enough under a blazer, soft on its own",
+    "image": "assets/images/editorial/editorial-men.jpg",
+    "hoverImage": "assets/images/v3/p03-cloud-oversized-knit.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-men.jpg",
+      "assets/images/v3/p03-cloud-oversized-knit.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Fine-gauge ivory cashmere-merino turtleneck sweater",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Second-skin 18-gauge cashmere and merino knit designed to frame tailoring without bulk.",
+    "details": "70% extra-fine merino, 30% Mongolian cashmere. Seamless ribbed collar, linked shoulders. Hand wash cold."
+  },
+  {
+    "id": 16,
+    "sku": "VLR-M-004",
+    "slug": "camel-single-breasted-coat",
+    "name": "Camel Single-Breasted Coat",
+    "category": "men",
+    "categoryLabel": "Men · Outerwear",
+    "subcategory": "Outerwear",
+    "price": 385,
+    "wasPrice": 480,
+    "discountPercent": 20,
+    "badge": "-20%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-004-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-004-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-004-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-004-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-004-CAM-XXL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XXL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-004-ESP-S",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-004-ESP-M",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-M-004-ESP-L",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "L",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-M-004-ESP-XL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-004-ESP-XXL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-004-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-004-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-004-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-004-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-004-INK-XXL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 140,
+    "rating": 4.8,
+    "reviewCount": 54,
+    "fitNote": "Model is 186cm / 6'1\" and wears size L",
+    "fitConfidence": "True to size — clean straight drape to mid-thigh",
+    "image": "assets/images/v3/p01-belted-wool-coat.jpg",
+    "hoverImage": "assets/images/editorial/editorial-men.jpg",
+    "gallery": [
+      "assets/images/v3/p01-belted-wool-coat.jpg",
+      "assets/images/editorial/editorial-men.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Structured camel wool overcoat with notch lapels",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Uncluttered three-button camel overcoat with clean welt pockets and a vented back for effortless travel.",
+    "details": "100% double-faced Italian virgin wool. Half-lined in cupro, horn buttons. Dry clean only."
+  },
+  {
+    "id": 17,
+    "sku": "VLR-M-005",
+    "slug": "pleated-barathea-trousers",
+    "name": "Pleated Barathea Trousers",
+    "category": "men",
+    "categoryLabel": "Men · Trousers",
+    "subcategory": "Trousers",
+    "price": 195,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": null,
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "slate",
+        "name": "Slate",
+        "hex": "#434340"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-005-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-M-005-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-M-005-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-005-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-005-INK-XXL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XXL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-005-SLA-S",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-005-SLA-M",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-M-005-SLA-L",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-M-005-SLA-XL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-005-SLA-XXL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XXL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-005-ESP-S",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-005-ESP-M",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-005-ESP-L",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-005-ESP-XL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-005-ESP-XXL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XXL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 127,
+    "rating": 4.7,
+    "reviewCount": 62,
+    "fitNote": "Model is 185cm / 6'1\" and wears size M (32\" waist)",
+    "fitConfidence": "True to waist — side tabs offer 2cm adjustment",
+    "image": "assets/images/v3/p06-shawl-lapel-evening-suit.jpg",
+    "hoverImage": "assets/images/editorial/editorial-men.jpg",
+    "gallery": [
+      "assets/images/v3/p06-shawl-lapel-evening-suit.jpg",
+      "assets/images/editorial/editorial-men.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Men's tailored charcoal pleated dress trousers",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Single-pleat tailored trousers in crisp wool barathea with metal side-tab adjusters and a clean tapered hem.",
+    "details": "100% Super 120s Australian merino wool. Horn closure, half-lined front, unfinished 34\" hem ready for custom tailoring."
+  },
+  {
+    "id": 18,
+    "sku": "VLR-M-006",
+    "slug": "sea-island-cotton-dress-shirt",
+    "name": "Sea Island Cotton Dress Shirt",
+    "category": "men",
+    "categoryLabel": "Men · Shirts",
+    "subcategory": "Shirts",
+    "price": 145,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "pearl",
+        "name": "Pearl",
+        "hex": "#F5F1E8"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-006-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-006-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-006-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-006-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-006-IVO-XXL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-M-006-PEA-S",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-006-PEA-M",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-M-006-PEA-L",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "L",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-M-006-PEA-XL",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-006-PEA-XXL",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-006-CHA-S",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-006-CHA-M",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-006-CHA-L",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-006-CHA-XL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-006-CHA-XXL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 125,
+    "rating": 4.9,
+    "reviewCount": 84,
+    "fitNote": "Model is 186cm / 6'1\" and wears size M",
+    "fitConfidence": "Tailored regular fit — comfortable through chest and shoulder",
+    "image": "assets/images/editorial/editorial-men.jpg",
+    "hoverImage": "assets/images/v3/p06-shawl-lapel-evening-suit.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-men.jpg",
+      "assets/images/v3/p06-shawl-lapel-evening-suit.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Tailored ivory Sea Island cotton poplin dress shirt",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Lustrous two-fold poplin shirt finished with hand-sewn single-needle seams and Australian mother-of-pearl buttons.",
+    "details": "100% West Indian Sea Island cotton. Removable collar stays, gusseted side hems. Machine wash cold, warm iron."
+  },
+  {
+    "id": 19,
+    "sku": "VLR-M-007",
+    "slug": "espresso-suede-overshirt",
+    "name": "Espresso Suede Overshirt",
+    "category": "men",
+    "categoryLabel": "Men · Outerwear",
+    "subcategory": "Outerwear",
+    "price": 350,
+    "wasPrice": 430,
+    "discountPercent": 19,
+    "badge": "-19%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-007-ESP-S",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-007-ESP-M",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "M",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-007-ESP-L",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-007-ESP-XL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-007-ESP-XXL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XXL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-007-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-007-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-M-007-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-M-007-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-007-CAM-XXL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XXL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-007-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-007-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-007-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-007-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-007-INK-XXL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XXL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 147,
+    "rating": 4.8,
+    "reviewCount": 39,
+    "fitNote": "Model is 184cm / 6'0.5\" and wears size M",
+    "fitConfidence": "True to size — boxy luxury shacket cut",
+    "image": "assets/images/editorial/editorial-men.jpg",
+    "hoverImage": "assets/images/v3/p04-camel-wrap-coat.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-men.jpg",
+      "assets/images/v3/p04-camel-wrap-coat.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Supple espresso suede button-front overshirt jacket",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Velvety split-calfskin suede cut with the ease of a shirt and the presence of a tailored jacket.",
+    "details": "100% Italian vegetable-tanned goat suede. Satin-lined sleeves, matte horn buttons, twin chest pockets. Specialist leather clean."
+  },
+  {
+    "id": 20,
+    "sku": "VLR-M-008",
+    "slug": "double-breasted-peak-blazer",
+    "name": "Double-Breasted Peak Blazer",
+    "category": "men",
+    "categoryLabel": "Men · Tailoring",
+    "subcategory": "Tailoring",
+    "price": 360,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Editorial",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "slate",
+        "name": "Slate",
+        "hex": "#434340"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-008-INK-S",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-008-INK-M",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-008-INK-L",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-008-INK-XL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-008-INK-XXL",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "XXL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-008-SLA-S",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-008-SLA-M",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-M-008-SLA-L",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "L",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-M-008-SLA-XL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-008-SLA-XXL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-008-ESP-S",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-008-ESP-M",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-008-ESP-L",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-008-ESP-XL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-008-ESP-XXL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 140,
+    "rating": 4.9,
+    "reviewCount": 51,
+    "fitNote": "Model is 187cm / 6'1.5\" and wears size L",
+    "fitConfidence": "Structured tailored fit — crisp roped shoulder",
+    "image": "assets/images/v3/p06-shawl-lapel-evening-suit.jpg",
+    "hoverImage": "assets/images/editorial/editorial-men.jpg",
+    "gallery": [
+      "assets/images/v3/p06-shawl-lapel-evening-suit.jpg",
+      "assets/images/editorial/editorial-men.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Men's double-breasted charcoal wool blazer with peak lapels",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Six-on-two double-breasted blazer with sweeping peak lapels and soft internal canvas that moulds to your frame.",
+    "details": "100% Vitale Barberis wool flannel. Full cupro lining, dual back vents, horn buttons. Dry clean only."
+  },
+  {
+    "id": 21,
+    "sku": "VLR-M-009",
+    "slug": "cashmere-crewneck-pullover",
+    "name": "Cashmere Crewneck Pullover",
+    "category": "men",
+    "categoryLabel": "Men · Knitwear",
+    "subcategory": "Knitwear",
+    "price": 210,
+    "wasPrice": 260,
+    "discountPercent": 19,
+    "badge": "-19%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "slate",
+        "name": "Slate",
+        "hex": "#434340"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-009-CAM-S",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-009-CAM-M",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-M-009-CAM-L",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-009-CAM-XL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-009-CAM-XXL",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-M-009-SLA-S",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-009-SLA-M",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-M-009-SLA-L",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-M-009-SLA-XL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-M-009-SLA-XXL",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "XXL",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-009-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-009-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-009-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-009-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-009-IVO-XXL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XXL",
+        "stock": 4
+      }
+    ],
+    "totalStock": 128,
+    "rating": 4.8,
+    "reviewCount": 93,
+    "fitNote": "Model is 185cm / 6'1\" and wears size M",
+    "fitConfidence": "True to size — classic shoulder seam",
+    "image": "assets/images/v3/p03-cloud-oversized-knit.jpg",
+    "hoverImage": "assets/images/editorial/editorial-men.jpg",
+    "gallery": [
+      "assets/images/v3/p03-cloud-oversized-knit.jpg",
+      "assets/images/editorial/editorial-men.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Men's camel pure cashmere crewneck knit sweater",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Substantial 4-ply cashmere crewneck knitted in Biella for enduring warmth and zero pilling.",
+    "details": "100% Scottish-spun Grade-A cashmere. Saddle shoulder, fine ribbed trim. Hand wash cold, dry flat."
+  },
+  {
+    "id": 22,
+    "sku": "VLR-M-010",
+    "slug": "silk-linen-resort-shirt",
+    "name": "Silk-Linen Resort Shirt",
+    "category": "men",
+    "categoryLabel": "Men · Shirts",
+    "subcategory": "Shirts",
+    "price": 155,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": null,
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-M-010-CHA-S",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-M-010-CHA-M",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-010-CHA-L",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-M-010-CHA-XL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-M-010-CHA-XXL",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "XXL",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-M-010-IVO-S",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-010-IVO-M",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-M-010-IVO-L",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "L",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-M-010-IVO-XL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-M-010-IVO-XXL",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-M-010-ESP-S",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-M-010-ESP-M",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-M-010-ESP-L",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-M-010-ESP-XL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-M-010-ESP-XXL",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "totalStock": 138,
+    "rating": 4.7,
+    "reviewCount": 44,
+    "fitNote": "Model is 185cm / 6'1\" and wears size M",
+    "fitConfidence": "Relaxed drape — wear open or buttoned",
+    "image": "assets/images/editorial/editorial-men.jpg",
+    "hoverImage": "assets/images/v3/p05-tonal-ensemble-tote-set.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-men.jpg",
+      "assets/images/v3/p05-tonal-ensemble-tote-set.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Champagne silk-linen blend camp-collar shirt",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Sun-warmed silk and Belgian linen woven together for crisp structure with natural breathability.",
+    "details": "55% mulberry silk, 45% Belgian flax linen. Camp collar, smoked mother-of-pearl buttons. Dry clean or gentle cold wash."
+  },
+  {
+    "id": 23,
+    "sku": "VLR-P-001",
+    "slug": "noir-oud-eau-de-parfum",
+    "name": "Noir Oud Eau de Parfum",
+    "category": "perfume",
+    "categoryLabel": "Perfume · Eau de Parfum",
+    "subcategory": "Eau de Parfum",
+    "price": 185,
+    "wasPrice": 240,
+    "discountPercent": 23,
+    "badge": "-23%",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-P-001-GOL-50ml",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "50ml",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-P-001-GOL-100ml",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "100ml",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-P-001-INK-50ml",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "50ml",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-P-001-INK-100ml",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "100ml",
+        "stock": 4
+      }
+    ],
+    "totalStock": 42,
+    "rating": 5,
+    "reviewCount": 268,
+    "fitNote": "Concentration: 22% Eau de Parfum · 10–12h skin longevity",
+    "fitConfidence": "Warm woody-amber trail — unisex evening signature",
+    "image": "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+    "hoverImage": "assets/images/editorial/editorial-perfume.jpg",
+    "gallery": [
+      "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+      "assets/images/editorial/editorial-perfume.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Golden oud perfume flacon catching warm spotlight",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Smoked oud, golden amber resin and Madagascar vanilla bean housed in cut crystal. Quietly magnetic from dawn past midnight.",
+    "details": "22% parfum oil concentration. Top: saffron, bergamot. Heart: smoked agarwood, rosewood. Base: amber resin, vanilla bean. Cruelty-free, lacquered coffret."
+  },
+  {
+    "id": 24,
+    "sku": "VLR-P-002",
+    "slug": "ambre-solaire-extrait",
+    "name": "Ambre Solaire Extrait",
+    "category": "perfume",
+    "categoryLabel": "Perfume · Extrait",
+    "subcategory": "Extrait",
+    "price": 220,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      }
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-P-002-GOL-50ml",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "50ml",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-P-002-GOL-100ml",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "100ml",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-P-002-CHA-50ml",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "50ml",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-P-002-CHA-100ml",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "100ml",
+        "stock": 11
+      }
+    ],
+    "totalStock": 22,
+    "rating": 4.9,
+    "reviewCount": 112,
+    "fitNote": "Concentration: 30% Extrait de Parfum · 12h+ skin longevity",
+    "fitConfidence": "Sunlit resinous warmth — layers effortlessly with Santal Ivoire",
+    "image": "assets/images/editorial/editorial-perfume.jpg",
+    "hoverImage": "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-perfume.jpg",
+      "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Faceted amber glass extrait bottle with brushed gold cap on travertine",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Liquid sunlight captured in labdanum, warm benzoin and white iris butter. Rich, luminous, never overpowering.",
+    "details": "30% extrait concentration aged 8 weeks in Grasse. Notes: Florentine iris, labdanum, benzoin, creamy sandalwood."
+  },
+  {
+    "id": 25,
+    "sku": "VLR-P-003",
+    "slug": "santal-ivoire-eau-de-parfum",
+    "name": "Santal Ivoire Eau de Parfum",
+    "category": "perfume",
+    "categoryLabel": "Perfume · Eau de Parfum",
+    "subcategory": "Eau de Parfum",
+    "price": 175,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Bestseller",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      }
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-P-003-IVO-50ml",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "50ml",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-P-003-IVO-100ml",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "100ml",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-P-003-GOL-50ml",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "50ml",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-P-003-GOL-100ml",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "100ml",
+        "stock": 4
+      }
+    ],
+    "totalStock": 31,
+    "rating": 4.8,
+    "reviewCount": 164,
+    "fitNote": "Concentration: 20% Eau de Parfum · 8–10h skin longevity",
+    "fitConfidence": "Clean creamy skin scent — ideal daily signature",
+    "image": "assets/images/editorial/editorial-perfume.jpg",
+    "hoverImage": "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-perfume.jpg",
+      "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Sculptural ivory-toned fragrance bottle on sunlit limestone",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Mysore sandalwood whipped with steamed rice, white cardamom and clean cashmere musk. Intimate, airy and serene.",
+    "details": "20% concentration. Notes: green cardamom, steamed rice accord, Australian sandalwood, ambrette seed. Vegan formula."
+  },
+  {
+    "id": 26,
+    "sku": "VLR-P-004",
+    "slug": "rose-de-cuir-eau-de-parfum",
+    "name": "Rose de Cuir Eau de Parfum",
+    "category": "perfume",
+    "categoryLabel": "Perfume · Eau de Parfum",
+    "subcategory": "Eau de Parfum",
+    "price": 190,
+    "wasPrice": 235,
+    "discountPercent": 19,
+    "badge": "-19%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "blush",
+        "name": "Blush",
+        "hex": "#E8CFC4"
+      },
+      {
+        "code": "bordeaux",
+        "name": "Bordeaux",
+        "hex": "#5E2129"
+      }
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-P-004-BLU-50ml",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "50ml",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-P-004-BLU-100ml",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "100ml",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-P-004-BOR-50ml",
+        "color": "bordeaux",
+        "colorName": "Bordeaux",
+        "colorHex": "#5E2129",
+        "size": "50ml",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-P-004-BOR-100ml",
+        "color": "bordeaux",
+        "colorName": "Bordeaux",
+        "colorHex": "#5E2129",
+        "size": "100ml",
+        "stock": 11
+      }
+    ],
+    "totalStock": 28,
+    "rating": 4.8,
+    "reviewCount": 91,
+    "fitNote": "Concentration: 22% Eau de Parfum · 9–11h longevity",
+    "fitConfidence": "Velvet floral-suede — bold yet poised",
+    "image": "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+    "hoverImage": "assets/images/editorial/editorial-perfume.jpg",
+    "gallery": [
+      "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+      "assets/images/editorial/editorial-perfume.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Amber and blush crystal perfume bottle",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Damask rose petals pressed against supple Tuscan suede and pink peppercorn. Romantic without sweetness.",
+    "details": "22% concentration. Notes: pink pepper, Turkish rose absolute, suede accord, white patchouli."
+  },
+  {
+    "id": 27,
+    "sku": "VLR-P-005",
+    "slug": "bergamote-blanche-cologne",
+    "name": "Bergamote Blanche Cologne",
+    "category": "perfume",
+    "categoryLabel": "Perfume · Cologne",
+    "subcategory": "Cologne",
+    "price": 145,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": null,
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      }
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-P-005-CHA-50ml",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "50ml",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-P-005-CHA-100ml",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "100ml",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-P-005-IVO-50ml",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "50ml",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-P-005-IVO-100ml",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "100ml",
+        "stock": 4
+      }
+    ],
+    "totalStock": 20,
+    "rating": 4.7,
+    "reviewCount": 78,
+    "fitNote": "Concentration: 15% Cologne Intense · 6–8h longevity",
+    "fitConfidence": "Crisp citrus-neroli — vibrant morning clarity",
+    "image": "assets/images/editorial/editorial-perfume.jpg",
+    "hoverImage": "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-perfume.jpg",
+      "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Glass fragrance flacon beside travertine shadow",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Calabrian bergamot peel, crushed petitgrain and white tea anchored by sheer vetiver.",
+    "details": "15% concentration. Cold-pressed Calabrian bergamot, Tunisian neroli, white tea, Haitian vetiver."
+  },
+  {
+    "id": 28,
+    "sku": "VLR-P-006",
+    "slug": "velvet-iris-extrait",
+    "name": "Velvet Iris Extrait",
+    "category": "perfume",
+    "categoryLabel": "Perfume · Extrait",
+    "subcategory": "Extrait",
+    "price": 240,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Editorial",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      }
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-P-006-GOL-50ml",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "50ml",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-P-006-GOL-100ml",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "100ml",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-P-006-ESP-50ml",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "50ml",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-P-006-ESP-100ml",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "100ml",
+        "stock": 11
+      }
+    ],
+    "totalStock": 28,
+    "rating": 5,
+    "reviewCount": 52,
+    "fitNote": "Concentration: 32% Extrait de Parfum · 14h longevity",
+    "fitConfidence": "Powdery-woody couture extrait — collector batch",
+    "image": "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+    "hoverImage": "assets/images/editorial/editorial-perfume.jpg",
+    "gallery": [
+      "assets/images/v3/p10-noir-oud-eau-de-parfum.jpg",
+      "assets/images/editorial/editorial-perfume.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Crystal parfum extrait flacon with golden reflections",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Three-year aged orris butter folded into smoked cedarwood and tonka bean. Tailored elegance in scent form.",
+    "details": "32% extrait. Florentine iris pallida, Atlas cedar, roasted tonka, musk ambrette. Hand-numbered batch."
+  },
+  {
+    "id": 29,
+    "sku": "VLR-T-001",
+    "slug": "sovereign-gold-watch",
+    "name": "Sovereign Gold Watch",
+    "category": "watches",
+    "categoryLabel": "Watches · Automatic",
+    "subcategory": "Automatic",
+    "price": 890,
+    "wasPrice": 1150,
+    "discountPercent": 23,
+    "badge": "-23%",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      }
+    ],
+    "sizes": [
+      "38mm",
+      "40mm"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-T-001-GOL-38mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "38mm",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-T-001-GOL-40mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "40mm",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-T-001-CHA-38mm",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "38mm",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-T-001-CHA-40mm",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "40mm",
+        "stock": 4
+      }
+    ],
+    "totalStock": 31,
+    "rating": 5,
+    "reviewCount": 57,
+    "fitNote": "Case: 38mm or 40mm · 7.8mm slim dress profile",
+    "fitConfidence": "Balanced unisex wrist presence — fits seamlessly under a shirt cuff",
+    "image": "assets/images/v3/p11-sovereign-gold-watch.jpg",
+    "hoverImage": "assets/images/editorial/editorial-watches.jpg",
+    "gallery": [
+      "assets/images/v3/p11-sovereign-gold-watch.jpg",
+      "assets/images/editorial/editorial-watches.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Gold automatic dress watch with champagne sunburst dial",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "A diamond-set bezel on a 18k gold PVD steel case, champagne sunburst dial and Swiss automatic calibre.",
+    "details": "316L stainless steel with 18k gold finish, 0.42 ct bezel stones, Miyota/Swiss automatic 38h reserve, sapphire crystal, 5 ATM, 2-year warranty."
+  },
+  {
+    "id": 30,
+    "sku": "VLR-T-002",
+    "slug": "atelier-dress-automatic",
+    "name": "Atelier Dress Automatic",
+    "category": "watches",
+    "categoryLabel": "Watches · Automatic",
+    "subcategory": "Automatic",
+    "price": 780,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      },
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "38mm",
+      "40mm"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-T-002-ESP-38mm",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "38mm",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-T-002-ESP-40mm",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "40mm",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-T-002-GOL-38mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "38mm",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-T-002-GOL-40mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "40mm",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-T-002-INK-38mm",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "38mm",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-T-002-INK-40mm",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "40mm",
+        "stock": 16
+      }
+    ],
+    "totalStock": 51,
+    "rating": 4.9,
+    "reviewCount": 41,
+    "fitNote": "Case: 38mm or 40mm · 8.2mm profile",
+    "fitConfidence": "Classic dress proportions — quick-release Italian strap",
+    "image": "assets/images/editorial/editorial-watches.jpg",
+    "hoverImage": "assets/images/v3/p11-sovereign-gold-watch.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-watches.jpg",
+      "assets/images/v3/p11-sovereign-gold-watch.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Minimalist champagne-dial gold automatic watch with espresso alligator strap",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Champagne sunray dial with applied baton indices, slim gold bezel and hand-stitched espresso leather strap.",
+    "details": "Automatic 28,800 vph movement, exhibition sapphire caseback, anti-reflective dome sapphire, 5 ATM water resistance."
+  },
+  {
+    "id": 31,
+    "sku": "VLR-T-003",
+    "slug": "chronographe-champagne",
+    "name": "Chronographe Champagne",
+    "category": "watches",
+    "categoryLabel": "Watches · Chronograph",
+    "subcategory": "Chronograph",
+    "price": 940,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Editorial",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      }
+    ],
+    "sizes": [
+      "38mm",
+      "40mm"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-T-003-CHA-38mm",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "38mm",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-T-003-CHA-40mm",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "40mm",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-T-003-INK-38mm",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "38mm",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-T-003-INK-40mm",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "40mm",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-T-003-GOL-38mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "38mm",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-T-003-GOL-40mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "40mm",
+        "stock": 9
+      }
+    ],
+    "totalStock": 57,
+    "rating": 4.9,
+    "reviewCount": 34,
+    "fitNote": "Case: 40mm · 10.4mm profile",
+    "fitConfidence": "Architectural 40mm case — crisp dual sub-dials",
+    "image": "assets/images/editorial/editorial-watches.jpg",
+    "hoverImage": "assets/images/v3/p11-sovereign-gold-watch.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-watches.jpg",
+      "assets/images/v3/p11-sovereign-gold-watch.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Luxury champagne dial mechanical chronograph wristwatch",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Twin-register mechanical chronograph balancing heritage precision with our warm champagne-and-ink palette.",
+    "details": "Mechanical bi-compax movement, sapphire front and back, Italian calfskin strap with deployant clasp, 5 ATM."
+  },
+  {
+    "id": 32,
+    "sku": "VLR-T-004",
+    "slug": "nocturne-ink-tank-watch",
+    "name": "Nocturne Ink Tank Watch",
+    "category": "watches",
+    "categoryLabel": "Watches · Dress",
+    "subcategory": "Dress",
+    "price": 690,
+    "wasPrice": 820,
+    "discountPercent": 16,
+    "badge": "-16%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      }
+    ],
+    "sizes": [
+      "38mm",
+      "40mm"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-T-004-INK-38mm",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "38mm",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-T-004-INK-40mm",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "40mm",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-T-004-GOL-38mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "38mm",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-T-004-GOL-40mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "40mm",
+        "stock": 11
+      }
+    ],
+    "totalStock": 26,
+    "rating": 4.8,
+    "reviewCount": 46,
+    "fitNote": "Case: 38mm equivalent · ultra-slim 6.5mm profile",
+    "fitConfidence": "Slender rectangular silhouette — suits smaller and classic wrists alike",
+    "image": "assets/images/v3/p11-sovereign-gold-watch.jpg",
+    "hoverImage": "assets/images/editorial/editorial-watches.jpg",
+    "gallery": [
+      "assets/images/v3/p11-sovereign-gold-watch.jpg",
+      "assets/images/editorial/editorial-watches.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Rectangular dress timepiece in gold and ink black leather",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Inspired by 1930s architectural geometry: stepped bezel, onyx cabochon crown and glossy black lacquer dial.",
+    "details": "Swiss high-precision calibre, sapphire crystal, hand-finished black box-calf strap, 3 ATM."
+  },
+  {
+    "id": 33,
+    "sku": "VLR-T-005",
+    "slug": "meridian-dual-time",
+    "name": "Meridian Dual-Time",
+    "category": "watches",
+    "categoryLabel": "Watches · GMT",
+    "subcategory": "GMT",
+    "price": 840,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": null,
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "slate",
+        "name": "Slate",
+        "hex": "#434340"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      },
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      }
+    ],
+    "sizes": [
+      "38mm",
+      "40mm"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-T-005-SLA-38mm",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "38mm",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-T-005-SLA-40mm",
+        "color": "slate",
+        "colorName": "Slate",
+        "colorHex": "#434340",
+        "size": "40mm",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-T-005-ESP-38mm",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "38mm",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-T-005-ESP-40mm",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "40mm",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-T-005-GOL-38mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "38mm",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-T-005-GOL-40mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "40mm",
+        "stock": 9
+      }
+    ],
+    "totalStock": 46,
+    "rating": 4.9,
+    "reviewCount": 29,
+    "fitNote": "Case: 40mm · 9.6mm profile",
+    "fitConfidence": "True travel GMT — independent local hour hand",
+    "image": "assets/images/editorial/editorial-watches.jpg",
+    "hoverImage": "assets/images/v3/p11-sovereign-gold-watch.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-watches.jpg",
+      "assets/images/v3/p11-sovereign-gold-watch.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Dual-time luxury travel timepiece on limestone",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Track home and destination effortlessly with a discreet 24-hour gold inner ring and luminous dauphine hands.",
+    "details": "Automatic GMT calibre (42h reserve), sapphire crystal, interchangeable espresso leather strap, 10 ATM."
+  },
+  {
+    "id": 34,
+    "sku": "VLR-T-006",
+    "slug": "petite-lumi-re-bracelet-watch",
+    "name": "Petite Lumière Bracelet Watch",
+    "category": "watches",
+    "categoryLabel": "Watches · Dress",
+    "subcategory": "Dress",
+    "price": 720,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "pearl",
+        "name": "Pearl",
+        "hex": "#F5F1E8"
+      }
+    ],
+    "sizes": [
+      "38mm",
+      "40mm"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-T-006-GOL-38mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "38mm",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-T-006-GOL-40mm",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "40mm",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-T-006-PEA-38mm",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "38mm",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-T-006-PEA-40mm",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "40mm",
+        "stock": 11
+      }
+    ],
+    "totalStock": 28,
+    "rating": 4.8,
+    "reviewCount": 38,
+    "fitNote": "Case: 38mm / 40mm · articulated 5-link bracelet",
+    "fitConfidence": "Jewellery-smooth bracelet with butterfly clasp",
+    "image": "assets/images/v3/p11-sovereign-gold-watch.jpg",
+    "hoverImage": "assets/images/editorial/editorial-watches.jpg",
+    "gallery": [
+      "assets/images/v3/p11-sovereign-gold-watch.jpg",
+      "assets/images/editorial/editorial-watches.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Slim gold bracelet watch with mother-of-pearl dial",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "A whisper-thin mother-of-pearl dial framed in brushed gold links that wear like a tailored bracelet.",
+    "details": "Brushed 18k gold PVD steel, natural pearl dial, sapphire glass, 5 ATM, 2-year international warranty."
+  },
+  {
+    "id": 35,
+    "sku": "VLR-S-001",
+    "slug": "blush-pointed-pumps",
+    "name": "Blush Pointed Pumps",
+    "category": "shoes",
+    "categoryLabel": "Shoes · Heels",
+    "subcategory": "Heels",
+    "price": 140,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "blush",
+        "name": "Blush",
+        "hex": "#E8CFC4"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-S-001-BLU-36",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "36",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-S-001-BLU-37",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "37",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-S-001-BLU-38",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "38",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-S-001-BLU-39",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-S-001-BLU-40",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-001-BLU-41",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "41",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-S-001-INK-36",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "36",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-S-001-INK-37",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "37",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-S-001-INK-38",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "38",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-S-001-INK-39",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "39",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-S-001-INK-40",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "40",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-S-001-INK-41",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "41",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-S-001-IVO-36",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "36",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-S-001-IVO-37",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "37",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-S-001-IVO-38",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "38",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-S-001-IVO-39",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "39",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-S-001-IVO-40",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-S-001-IVO-41",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "41",
+        "stock": 7
+      }
+    ],
+    "totalStock": 181,
+    "rating": 4.6,
+    "reviewCount": 74,
+    "fitNote": "Heel height: 70mm · Cushioned memory-foam footbed",
+    "fitConfidence": "True to EU size — narrow toe box, size up half if wide",
+    "image": "assets/images/v3/p09-blush-pointed-pumps.webp",
+    "hoverImage": "assets/images/editorial/editorial-shoes.jpg",
+    "gallery": [
+      "assets/images/v3/p09-blush-pointed-pumps.webp",
+      "assets/images/editorial/editorial-shoes.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Pair of blush nappa leather pointed-toe 70mm pumps",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Razor-sharp pointed toe on a balanced 70mm kitten-stiletto heel, crafted in butter-soft blush Italian nappa.",
+    "details": "100% Italian nappa leather upper and lining, leather outsole with anti-slip forepart. Handcrafted in Elda, Spain."
+  },
+  {
+    "id": 36,
+    "sku": "VLR-S-002",
+    "slug": "espresso-suede-penny-loafers",
+    "name": "Espresso Suede Penny Loafers",
+    "category": "shoes",
+    "categoryLabel": "Shoes · Loafers",
+    "subcategory": "Loafers",
+    "price": 225,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Bestseller",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-S-002-ESP-36",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "36",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-S-002-ESP-37",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "37",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-S-002-ESP-38",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "38",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-S-002-ESP-39",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "39",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-S-002-ESP-40",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "40",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-S-002-ESP-41",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-S-002-CAM-36",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "36",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-002-CAM-37",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "37",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-S-002-CAM-38",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "38",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-S-002-CAM-39",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-S-002-CAM-40",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-S-002-CAM-41",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "41",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-S-002-INK-36",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "36",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-S-002-INK-37",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "37",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-S-002-INK-38",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-S-002-INK-39",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "39",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-002-INK-40",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-S-002-INK-41",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "41",
+        "stock": 14
+      }
+    ],
+    "totalStock": 163,
+    "rating": 4.9,
+    "reviewCount": 132,
+    "fitNote": "Unlined water-repellent suede · Blake-stitched leather sole",
+    "fitConfidence": "True to EU size — moulds to the foot within two wears",
+    "image": "assets/images/editorial/editorial-shoes.jpg",
+    "hoverImage": "assets/images/v3/p09-blush-pointed-pumps.webp",
+    "gallery": [
+      "assets/images/editorial/editorial-shoes.jpg",
+      "assets/images/v3/p09-blush-pointed-pumps.webp"
+    ],
+    "videoUrl": null,
+    "alt": "Handcrafted espresso suede penny loafers on ivory plinth",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Unlined espresso suede loafers with hand-sewn apron stitching and a supple Blake-welted sole for all-day ease.",
+    "details": "Italian hydrophobic calf suede, full calfskin footbed, stacked heel. Made in Tuscany."
+  },
+  {
+    "id": 37,
+    "sku": "VLR-S-003",
+    "slug": "champagne-satin-slingbacks",
+    "name": "Champagne Satin Slingbacks",
+    "category": "shoes",
+    "categoryLabel": "Shoes · Heels",
+    "subcategory": "Heels",
+    "price": 185,
+    "wasPrice": 230,
+    "discountPercent": 20,
+    "badge": "-20%",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-S-003-CHA-36",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "36",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-S-003-CHA-37",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "37",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-S-003-CHA-38",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "38",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-S-003-CHA-39",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-S-003-CHA-40",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-003-CHA-41",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "41",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-S-003-IVO-36",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "36",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-S-003-IVO-37",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "37",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-S-003-IVO-38",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "38",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-S-003-IVO-39",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "39",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-S-003-IVO-40",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "40",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-S-003-IVO-41",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "41",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-S-003-INK-36",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "36",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-S-003-INK-37",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "37",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-S-003-INK-38",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "38",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-S-003-INK-39",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "39",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-S-003-INK-40",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-S-003-INK-41",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "41",
+        "stock": 7
+      }
+    ],
+    "totalStock": 161,
+    "rating": 4.8,
+    "reviewCount": 65,
+    "fitNote": "Heel height: 55mm · Elasticated heel strap",
+    "fitConfidence": "True to size — gentle elasticated sling stays secure without pinching",
+    "image": "assets/images/editorial/editorial-shoes.jpg",
+    "hoverImage": "assets/images/v3/p09-blush-pointed-pumps.webp",
+    "gallery": [
+      "assets/images/editorial/editorial-shoes.jpg",
+      "assets/images/v3/p09-blush-pointed-pumps.webp"
+    ],
+    "videoUrl": null,
+    "alt": "Champagne silk-satin slingback heels with sculpted 55mm heel",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Silk-satin evening slingbacks finished with a delicate gold buckle and an architectural 55mm heel.",
+    "details": "Italian silk satin upper, kidskin lining, buffed leather sole. Made in Spain."
+  },
+  {
+    "id": 38,
+    "sku": "VLR-S-004",
+    "slug": "ivory-nappa-ballet-flats",
+    "name": "Ivory Nappa Ballet Flats",
+    "category": "shoes",
+    "categoryLabel": "Shoes · Flats",
+    "subcategory": "Flats",
+    "price": 160,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": null,
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "blush",
+        "name": "Blush",
+        "hex": "#E8CFC4"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-S-004-IVO-36",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "36",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-S-004-IVO-37",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "37",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-S-004-IVO-38",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "38",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-S-004-IVO-39",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "39",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-S-004-IVO-40",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "40",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-S-004-IVO-41",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-S-004-BLU-36",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "36",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-004-BLU-37",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "37",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-S-004-BLU-38",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "38",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-S-004-BLU-39",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-S-004-BLU-40",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-S-004-BLU-41",
+        "color": "blush",
+        "colorName": "Blush",
+        "colorHex": "#E8CFC4",
+        "size": "41",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-S-004-INK-36",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "36",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-S-004-INK-37",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "37",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-S-004-INK-38",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-S-004-INK-39",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "39",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-004-INK-40",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-S-004-INK-41",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "41",
+        "stock": 14
+      }
+    ],
+    "totalStock": 167,
+    "rating": 4.8,
+    "reviewCount": 98,
+    "fitNote": "Sacchetto construction · 10mm stacked heel",
+    "fitConfidence": "True to size — glove-like leather softens immediately",
+    "image": "assets/images/v3/p09-blush-pointed-pumps.webp",
+    "hoverImage": "assets/images/editorial/editorial-shoes.jpg",
+    "gallery": [
+      "assets/images/v3/p09-blush-pointed-pumps.webp",
+      "assets/images/editorial/editorial-shoes.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Minimalist almond-toe ivory nappa leather ballet flats",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Sacchetto-constructed almond-toe flats with zero stiff counter — folds effortlessly into carry-on luggage.",
+    "details": "100% lambskin upper and lining, cushioned leather insole, flexible rubber-injected leather sole."
+  },
+  {
+    "id": 39,
+    "sku": "VLR-S-005",
+    "slug": "milano-calfskin-chelsea-boots",
+    "name": "Milano Calfskin Chelsea Boots",
+    "category": "shoes",
+    "categoryLabel": "Shoes · Boots",
+    "subcategory": "Boots",
+    "price": 275,
+    "wasPrice": 340,
+    "discountPercent": 19,
+    "badge": "-19%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-S-005-INK-36",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "36",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-S-005-INK-37",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "37",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-S-005-INK-38",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "38",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-S-005-INK-39",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-S-005-INK-40",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-005-INK-41",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-S-005-ESP-36",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "36",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-S-005-ESP-37",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "37",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-S-005-ESP-38",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "38",
+        "stock": 7
+      },
+      {
+        "sku": "VLR-S-005-ESP-39",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "39",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-S-005-ESP-40",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "40",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-S-005-ESP-41",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "41",
+        "stock": 16
+      }
+    ],
+    "totalStock": 117,
+    "rating": 4.9,
+    "reviewCount": 83,
+    "fitNote": "Whole-cut calfskin · Goodyear-welted storm sole",
+    "fitConfidence": "True to size — room for medium winter socks",
+    "image": "assets/images/editorial/editorial-shoes.jpg",
+    "hoverImage": "assets/images/v3/p09-blush-pointed-pumps.webp",
+    "gallery": [
+      "assets/images/editorial/editorial-shoes.jpg",
+      "assets/images/v3/p09-blush-pointed-pumps.webp"
+    ],
+    "videoUrl": null,
+    "alt": "Polished calfskin ankle Chelsea boots with storm welt",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Whole-cut box-calf Chelsea boots sculpted on a sleek chisel last with subtle elastic gussets.",
+    "details": "Full-grain French box calfskin, Goodyear welt, Vibram dress-lug outsole. Resoleable construction."
+  },
+  {
+    "id": 40,
+    "sku": "VLR-S-006",
+    "slug": "sculpted-mule-sandals",
+    "name": "Sculpted Mule Sandals",
+    "category": "shoes",
+    "categoryLabel": "Shoes · Heels",
+    "subcategory": "Heels",
+    "price": 170,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-S-006-CAM-36",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "36",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-S-006-CAM-37",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "37",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-S-006-CAM-38",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "38",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-S-006-CAM-39",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "39",
+        "stock": 12
+      },
+      {
+        "sku": "VLR-S-006-CAM-40",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "40",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-S-006-CAM-41",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "VLR-S-006-IVO-36",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "36",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-006-IVO-37",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "37",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-S-006-IVO-38",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "38",
+        "stock": 14
+      },
+      {
+        "sku": "VLR-S-006-IVO-39",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-S-006-IVO-40",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-S-006-IVO-41",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "41",
+        "stock": 9
+      },
+      {
+        "sku": "VLR-S-006-GOL-36",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "36",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-S-006-GOL-37",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "37",
+        "stock": 16
+      },
+      {
+        "sku": "VLR-S-006-GOL-38",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "sku": "VLR-S-006-GOL-39",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "39",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-S-006-GOL-40",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "VLR-S-006-GOL-41",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "41",
+        "stock": 14
+      }
+    ],
+    "totalStock": 167,
+    "rating": 4.7,
+    "reviewCount": 45,
+    "fitNote": "Heel height: 60mm flared block heel",
+    "fitConfidence": "True to size — wide crossover strap holds the foot steady",
+    "image": "assets/images/v3/p09-blush-pointed-pumps.webp",
+    "hoverImage": "assets/images/editorial/editorial-shoes.jpg",
+    "gallery": [
+      "assets/images/v3/p09-blush-pointed-pumps.webp",
+      "assets/images/editorial/editorial-shoes.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Minimalist leather heeled mule sandals in warm camel",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Clean-lined square-toe leather mules set on a flared 60mm architectural heel for gallery-to-dinner poise.",
+    "details": "Vegetable-tanned Italian calfskin, padded leather footbed, natural leather sole."
+  },
+  {
+    "id": 41,
+    "sku": "VLR-B-001",
+    "slug": "milano-leather-tote",
+    "name": "Milano Leather Tote",
+    "category": "bags",
+    "categoryLabel": "Bags · Totes",
+    "subcategory": "Totes",
+    "price": 260,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Bestseller",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "bordeaux",
+        "name": "Bordeaux",
+        "hex": "#5E2129"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-B-001-BOR-OneSize",
+        "color": "bordeaux",
+        "colorName": "Bordeaux",
+        "colorHex": "#5E2129",
+        "size": "One Size",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-B-001-INK-OneSize",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "One Size",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-B-001-CAM-OneSize",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "One Size",
+        "stock": 6
+      }
+    ],
+    "totalStock": 31,
+    "rating": 4.9,
+    "reviewCount": 327,
+    "fitNote": "34cm × 26cm × 13cm · Fits a 13–14\" laptop comfortably",
+    "fitConfidence": "Structured stand-upright silhouette with detachable pouch",
+    "image": "assets/images/v3/p07-milano-leather-tote.jpg",
+    "hoverImage": "assets/images/editorial/editorial-bags.jpg",
+    "gallery": [
+      "assets/images/v3/p07-milano-leather-tote.jpg",
+      "assets/images/editorial/editorial-bags.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Structured Bordeaux Tuscan leather tote with signature gold turn-lock",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Full-grain Tuscan leather with hand-lacquered edges and our signature brushed gold turn-lock.",
+    "details": "Full-grain vegetable-tanned Tuscan leather, tonal microsuede lining, removable zip pouch, gold-plated brass feet."
+  },
+  {
+    "id": 42,
+    "sku": "VLR-B-002",
+    "slug": "palazzo-architectural-shoulder-bag",
+    "name": "Palazzo Architectural Shoulder Bag",
+    "category": "bags",
+    "categoryLabel": "Bags · Shoulder Bags",
+    "subcategory": "Shoulder Bags",
+    "price": 295,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-B-002-IVO-OneSize",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "One Size",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-B-002-CAM-OneSize",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "One Size",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-B-002-INK-OneSize",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "One Size",
+        "stock": 13
+      }
+    ],
+    "totalStock": 22,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "fitNote": "26cm × 17cm × 8cm · Adjustable shoulder and crossbody strap",
+    "fitConfidence": "Two internal gussets keep essentials organised without bulk",
+    "image": "assets/images/editorial/editorial-bags.jpg",
+    "hoverImage": "assets/images/v3/p07-milano-leather-tote.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-bags.jpg",
+      "assets/images/v3/p07-milano-leather-tote.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Architectural ivory and cognac calfskin shoulder bag with gold clasp",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Contrast ivory smooth calfskin framed by warm cognac piping and a jewel-like brushed gold clasp.",
+    "details": "French box calfskin, lambskin-lined interior, dual-length strap, brass hardware."
+  },
+  {
+    "id": 43,
+    "sku": "VLR-B-003",
+    "slug": "atelier-soft-bucket-bag",
+    "name": "Atelier Soft Bucket Bag",
+    "category": "bags",
+    "categoryLabel": "Bags · Crossbody",
+    "subcategory": "Crossbody",
+    "price": 240,
+    "wasPrice": 300,
+    "discountPercent": 20,
+    "badge": "-20%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      },
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-B-003-CAM-OneSize",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "One Size",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-B-003-ESP-OneSize",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "One Size",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-B-003-IVO-OneSize",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "One Size",
+        "stock": 6
+      }
+    ],
+    "totalStock": 31,
+    "rating": 4.8,
+    "reviewCount": 74,
+    "fitNote": "24cm × 25cm × 15cm · Weight 480g",
+    "fitConfidence": "Featherweight soft structure — fits phone, notebook, fragrance & sunglasses",
+    "image": "assets/images/editorial/editorial-bags.jpg",
+    "hoverImage": "assets/images/v3/p05-tonal-ensemble-tote-set.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-bags.jpg",
+      "assets/images/v3/p05-tonal-ensemble-tote-set.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Supple pebbled camel leather drawstring bucket bag",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Supple pebbled leather gathered by a braided leather drawstring and suspended from a wide, weight-distributing strap.",
+    "details": "Pebbled Tuscan calfskin, cotton-linen herringbone lining, internal slip pocket, dust bag included."
+  },
+  {
+    "id": 44,
+    "sku": "VLR-B-004",
+    "slug": "nocturne-envelope-clutch",
+    "name": "Nocturne Envelope Clutch",
+    "category": "bags",
+    "categoryLabel": "Bags · Clutches",
+    "subcategory": "Clutches",
+    "price": 180,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": null,
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      },
+      {
+        "code": "bordeaux",
+        "name": "Bordeaux",
+        "hex": "#5E2129"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-B-004-INK-OneSize",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "One Size",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-B-004-CHA-OneSize",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "One Size",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-B-004-BOR-OneSize",
+        "color": "bordeaux",
+        "colorName": "Bordeaux",
+        "colorHex": "#5E2129",
+        "size": "One Size",
+        "stock": 13
+      }
+    ],
+    "totalStock": 24,
+    "rating": 4.7,
+    "reviewCount": 56,
+    "fitNote": "23cm × 13cm × 4cm · Concealed detachable snake chain",
+    "fitConfidence": "Fits large smartphone, cardholder and lipstick cleanly",
+    "image": "assets/images/v3/p07-milano-leather-tote.jpg",
+    "hoverImage": "assets/images/editorial/editorial-bags.jpg",
+    "gallery": [
+      "assets/images/v3/p07-milano-leather-tote.jpg",
+      "assets/images/editorial/editorial-bags.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Sleek evening envelope clutch with concealed gold chain",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Razor-clean envelope evening clutch in satin-finish calfskin with a tuck-away gold chain.",
+    "details": "Smooth French calfskin, concealed magnetic closure, 6 card slots, detachable 110cm chain."
+  },
+  {
+    "id": 45,
+    "sku": "VLR-B-005",
+    "slug": "voyage-weekender-holdall",
+    "name": "Voyage Weekender Holdall",
+    "category": "bags",
+    "categoryLabel": "Bags · Travel",
+    "subcategory": "Travel",
+    "price": 410,
+    "wasPrice": 495,
+    "discountPercent": 17,
+    "badge": "-17%",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "espresso",
+        "name": "Espresso",
+        "hex": "#3D2B1F"
+      },
+      {
+        "code": "ink",
+        "name": "Ink Black",
+        "hex": "#131109"
+      },
+      {
+        "code": "camel",
+        "name": "Camel",
+        "hex": "#B98A4E"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-B-005-ESP-OneSize",
+        "color": "espresso",
+        "colorName": "Espresso",
+        "colorHex": "#3D2B1F",
+        "size": "One Size",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-B-005-INK-OneSize",
+        "color": "ink",
+        "colorName": "Ink Black",
+        "colorHex": "#131109",
+        "size": "One Size",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-B-005-CAM-OneSize",
+        "color": "camel",
+        "colorName": "Camel",
+        "colorHex": "#B98A4E",
+        "size": "One Size",
+        "stock": 6
+      }
+    ],
+    "totalStock": 21,
+    "rating": 5,
+    "reviewCount": 43,
+    "fitNote": "48cm × 28cm × 22cm · Overhead cabin compliant",
+    "fitConfidence": "Fits 3–4 days of tailored travel essentials",
+    "image": "assets/images/editorial/editorial-bags.jpg",
+    "hoverImage": "assets/images/v3/p07-milano-leather-tote.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-bags.jpg",
+      "assets/images/v3/p07-milano-leather-tote.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Structured espresso full-grain leather cabin weekender bag",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Hand-stitched full-grain cabin holdall with reinforced rolled handles, padded laptop sleeve and luggage-handle pass-through.",
+    "details": "Vegetable-tanned bridle leather, solid brass two-way zip, organic canvas lining, detachable shoulder strap."
+  },
+  {
+    "id": 46,
+    "sku": "VLR-J-001",
+    "slug": "gold-bar-link-necklace",
+    "name": "Gold Bar-Link Necklace",
+    "category": "jewelry",
+    "categoryLabel": "Jewelry · Necklaces",
+    "subcategory": "Necklaces",
+    "price": 150,
+    "wasPrice": 190,
+    "discountPercent": 21,
+    "badge": "-21%",
+    "isNew": false,
+    "isBestseller": true,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      }
+    ],
+    "sizes": [
+      "S/M",
+      "M/L"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-J-001-GOL-SM",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "S/M",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-J-001-GOL-ML",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "M/L",
+        "stock": 6
+      }
+    ],
+    "totalStock": 9,
+    "rating": 4.8,
+    "reviewCount": 119,
+    "fitNote": "S/M: 42cm choker-collar · M/L: 48cm collarbone drape",
+    "fitConfidence": "Adjustable clasp lets you layer at two lengths",
+    "image": "assets/images/v3/p08-gold-bar-link-necklace.jpg",
+    "hoverImage": "assets/images/editorial/editorial-jewelry.jpg",
+    "gallery": [
+      "assets/images/v3/p08-gold-bar-link-necklace.jpg",
+      "assets/images/editorial/editorial-jewelry.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "18k gold vermeil hand-assembled bar-link necklace",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Hand-assembled elongated bar links in 2.5-micron 18k gold vermeil. Luminous alone or layered with fine chains.",
+    "details": "18k gold vermeil (2.5 microns) over 100% recycled 925 sterling silver. Nickel-free, hypoallergenic, tarnish-resistant. Gift box included."
+  },
+  {
+    "id": 47,
+    "sku": "VLR-J-002",
+    "slug": "sculpted-gold-cuff-bracelet",
+    "name": "Sculpted Gold Cuff Bracelet",
+    "category": "jewelry",
+    "categoryLabel": "Jewelry · Bracelets",
+    "subcategory": "Bracelets",
+    "price": 165,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "New",
+    "isNew": true,
+    "isBestseller": true,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      }
+    ],
+    "sizes": [
+      "S/M",
+      "M/L"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-J-002-GOL-SM",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "S/M",
+        "stock": 1
+      },
+      {
+        "sku": "VLR-J-002-GOL-ML",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "M/L",
+        "stock": 13
+      },
+      {
+        "sku": "VLR-J-002-CHA-SM",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S/M",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-J-002-CHA-ML",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M/L",
+        "stock": 4
+      }
+    ],
+    "totalStock": 33,
+    "rating": 4.9,
+    "reviewCount": 84,
+    "fitNote": "S/M: 15–16.5cm wrist · M/L: 17–19cm wrist",
+    "fitConfidence": "Hinged oval profile hugs the wrist without twisting",
+    "image": "assets/images/editorial/editorial-jewelry.jpg",
+    "hoverImage": "assets/images/v3/p08-gold-bar-link-necklace.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-jewelry.jpg",
+      "assets/images/v3/p08-gold-bar-link-necklace.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Sculpted brushed 18k gold vermeil cuff bracelet on raw ivory silk",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Liquid-metal curves cast in heavy 18k gold vermeil with a soft satin-brushed inner finish.",
+    "details": "2.5-micron 18k gold over recycled sterling silver. Concealed spring hinge, 34g substantial feel."
+  },
+  {
+    "id": 48,
+    "sku": "VLR-J-003",
+    "slug": "pearl-drop-hoop-earrings",
+    "name": "Pearl-Drop Hoop Earrings",
+    "category": "jewelry",
+    "categoryLabel": "Jewelry · Earrings",
+    "subcategory": "Earrings",
+    "price": 135,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": "Editorial",
+    "isNew": true,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "pearl",
+        "name": "Pearl",
+        "hex": "#F5F1E8"
+      }
+    ],
+    "sizes": [
+      "S/M",
+      "M/L"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-J-003-GOL-SM",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "S/M",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-J-003-GOL-ML",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "M/L",
+        "stock": 0
+      },
+      {
+        "sku": "VLR-J-003-PEA-SM",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "S/M",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-J-003-PEA-ML",
+        "color": "pearl",
+        "colorName": "Pearl",
+        "colorHex": "#F5F1E8",
+        "size": "M/L",
+        "stock": 11
+      }
+    ],
+    "totalStock": 22,
+    "rating": 4.9,
+    "reviewCount": 97,
+    "fitNote": "Drop length: 24mm · Featherlight 3.2g per earring",
+    "fitConfidence": "Removable pearl charm — wear as classic gold huggies or full drops",
+    "image": "assets/images/editorial/editorial-jewelry.jpg",
+    "hoverImage": "assets/images/v3/p08-gold-bar-link-necklace.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-jewelry.jpg",
+      "assets/images/v3/p08-gold-bar-link-necklace.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "18k gold hoops with detachable freshwater pearl drops",
+    "imageSource": "VELORA Original AI Studio Generation (2026)",
+    "description": "Natural baroque freshwater pearls suspended from sculpted gold huggies for two looks in one heirloom pair.",
+    "details": "18k gold vermeil over sterling silver, AAA freshwater cultured pearls, click-hinge post closure."
+  },
+  {
+    "id": 49,
+    "sku": "VLR-J-004",
+    "slug": "signet-oval-ring",
+    "name": "Signet Oval Ring",
+    "category": "jewelry",
+    "categoryLabel": "Jewelry · Rings",
+    "subcategory": "Rings",
+    "price": 115,
+    "wasPrice": 145,
+    "discountPercent": 21,
+    "badge": "-21%",
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": true,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "ivory",
+        "name": "Ivory",
+        "hex": "#EFE6D4"
+      }
+    ],
+    "sizes": [
+      "S/M",
+      "M/L"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-J-004-GOL-SM",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "S/M",
+        "stock": 10
+      },
+      {
+        "sku": "VLR-J-004-GOL-ML",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "M/L",
+        "stock": 2
+      },
+      {
+        "sku": "VLR-J-004-IVO-SM",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "S/M",
+        "stock": 15
+      },
+      {
+        "sku": "VLR-J-004-IVO-ML",
+        "color": "ivory",
+        "colorName": "Ivory",
+        "colorHex": "#EFE6D4",
+        "size": "M/L",
+        "stock": 4
+      }
+    ],
+    "totalStock": 31,
+    "rating": 4.8,
+    "reviewCount": 68,
+    "fitNote": "S/M: EU 52–54 · M/L: EU 56–58",
+    "fitConfidence": "Comfort-fit rounded interior band",
+    "image": "assets/images/editorial/editorial-jewelry.jpg",
+    "hoverImage": "assets/images/v3/p08-gold-bar-link-necklace.jpg",
+    "gallery": [
+      "assets/images/editorial/editorial-jewelry.jpg",
+      "assets/images/v3/p08-gold-bar-link-necklace.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Brushed gold oval signet ring on cream marble",
+    "imageSource": "VELORA V3 Archive Asset / Original Studio Pairing (2026)",
+    "description": "A quiet modern heirloom: softly domed oval face in satin-brushed 18k gold vermeil.",
+    "details": "Solid recycled sterling silver core plated in 2.5-micron 18k gold. Engraving-ready mirror-polished face."
+  },
+  {
+    "id": 50,
+    "sku": "VLR-J-005",
+    "slug": "herringbone-silk-chain",
+    "name": "Herringbone Silk Chain",
+    "category": "jewelry",
+    "categoryLabel": "Jewelry · Necklaces",
+    "subcategory": "Necklaces",
+    "price": 140,
+    "wasPrice": null,
+    "discountPercent": 0,
+    "badge": null,
+    "isNew": false,
+    "isBestseller": false,
+    "isPrivateSale": false,
+    "colors": [
+      {
+        "code": "gold",
+        "name": "Burnished Gold",
+        "hex": "#A9853F"
+      },
+      {
+        "code": "champagne",
+        "name": "Champagne",
+        "hex": "#D9C6A5"
+      }
+    ],
+    "sizes": [
+      "S/M",
+      "M/L"
+    ],
+    "variants": [
+      {
+        "sku": "VLR-J-005-GOL-SM",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "S/M",
+        "stock": 3
+      },
+      {
+        "sku": "VLR-J-005-GOL-ML",
+        "color": "gold",
+        "colorName": "Burnished Gold",
+        "colorHex": "#A9853F",
+        "size": "M/L",
+        "stock": 6
+      },
+      {
+        "sku": "VLR-J-005-CHA-SM",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "S/M",
+        "stock": 8
+      },
+      {
+        "sku": "VLR-J-005-CHA-ML",
+        "color": "champagne",
+        "colorName": "Champagne",
+        "colorHex": "#D9C6A5",
+        "size": "M/L",
+        "stock": 11
+      }
+    ],
+    "totalStock": 28,
+    "rating": 4.7,
+    "reviewCount": 59,
+    "fitNote": "S/M: 40cm · M/L: 45cm · Width 4mm",
+    "fitConfidence": "Lies flat against the collarbone like woven ribbon",
+    "image": "assets/images/v3/p08-gold-bar-link-necklace.jpg",
+    "hoverImage": "assets/images/editorial/editorial-jewelry.jpg",
+    "gallery": [
+      "assets/images/v3/p08-gold-bar-link-necklace.jpg",
+      "assets/images/editorial/editorial-jewelry.jpg"
+    ],
+    "videoUrl": null,
+    "alt": "Flat liquid-gold herringbone chain necklace",
+    "imageSource": "VELORA V3 Archive Asset (extracted from index.html)",
+    "description": "Italian-woven flat herringbone links that catch warm candlelight as effortlessly as silk charmeuse.",
+    "details": "18k gold vermeil over sterling silver, crafted in Vicenza, Italy. Lobster clasp with VELORA tag."
+  }
+]

@@ -1,0 +1,22 @@
+<section class="velora-section">
+  <div class="velora-container">
+    <h1>Compare Pieces</h1>
+    <table class="velora-table">
+      <thead><tr><th>Piece</th><th>Price</th><th>Availability</th><th>Action</th></tr></thead>
+      <tbody>
+        {% for product in collections.all.products limit: 3 %}
+          <tr>
+            <td><a href="{{ product.url }}">{{ product.title | escape }}</a></td>
+            <td>{{ product.price | money }}</td>
+            <td>{% if product.available %}In Stock{% else %}Sold Out{% endif %}</td>
+            <td><button type="button" class="velora-btn velora-btn-primary" data-shopify-add-variant="{{ product.selected_or_first_available_variant.id }}">Add to Bag</button></td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Compare Pieces", "settings": [] }
+{% endschema %}

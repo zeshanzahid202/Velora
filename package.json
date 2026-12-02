@@ -1,0 +1,16 @@
+{
+  "name": "velora",
+  "version": "4.0.0",
+  "description": "VELORA luxury fashion e-commerce — Part A standalone Node/Express/SQLite backend & storefront",
+  "main": "standalone/server.js",
+  "scripts": {
+    "start": "node standalone/server.js",
+    "dev": "node standalone/server.js",
+    "seed": "node standalone/db/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  },
+  "license": "UNLICENSED"
+}

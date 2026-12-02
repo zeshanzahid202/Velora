@@ -1,0 +1,50 @@
+<section class="velora-section velora-usp-band">
+  <div class="velora-container">
+    <div class="velora-sec-head">
+      <div>
+        <div class="velora-kicker">Client Notes</div>
+        <h2>{{ section.settings.heading | escape }}</h2>
+      </div>
+    </div>
+    <div class="velora-reviews-grid">
+      {% for block in section.blocks %}
+        <article class="velora-review-card" {{ block.shopify_attributes }}>
+          <div class="velora-stars">★★★★★</div>
+          <h3>{{ block.settings.title | escape }}</h3>
+          <p class="velora-muted">“{{ block.settings.quote | escape }}”</p>
+          <strong>{{ block.settings.author | escape }}</strong>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Reviews Wall",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Verified Wardrobe Reviews" }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review Card",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "Tailoring perfection" },
+        { "type": "textarea", "id": "quote", "label": "Quote", "default": "The fit verdict matched my measurements cleanly." },
+        { "type": "text", "id": "author", "label": "Author", "default": "A. Lindqvist" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Reviews Wall",
+      "blocks": [
+        { "type": "review", "settings": { "title": "Exact drape and hand-feel", "quote": "The fit note was spot on. Arrived pressed with zero guesswork.", "author": "A. Lindqvist" } },
+        { "type": "review", "settings": { "title": "Quiet luxury done properly", "quote": "Weight, stitching and lining feel exceptional.", "author": "S. Moreau" } },
+        { "type": "review", "settings": { "title": "Honest sizing", "quote": "Used the Fit Finder and the recommended size sits cleanly.", "author": "K. Takahashi" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,85 @@
+{% assign current_variant = product.selected_or_first_available_variant %}
+<section class="velora-section">
+  <div class="velora-container">
+    <div class="velora-pdp-grid">
+      <div class="velora-pdp-gallery">
+        <div class="velora-pdp-main">
+          {% if product.featured_image %}
+            <img id="veloraShopifyMainImg" src="{{ product.featured_image | image_url: width: 1200 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}">
+          {% endif %}
+        </div>
+        <div class="velora-pdp-thumbs">
+          {% for image in product.images %}
+            <button type="button" class="velora-pdp-thumb" data-pdp-swap="{{ image | image_url: width: 1200 }}">
+              <img src="{{ image | image_url: width: 240 }}" alt="{{ image.alt | default: product.title | escape }}" loading="lazy">
+            </button>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="velora-pdp-buybox">
+        <div class="velora-kicker">{{ product.type | escape }} · SKU {{ current_variant.sku | escape }}</div>
+        <h1>{{ product.title | escape }}</h1>
+
+        <div class="velora-trust-strip">
+          <span>Secure Shopify Checkout</span>
+          <span>Easy 30-Day Returns</span>
+          <span>Authenticity Guaranteed</span>
+        </div>
+
+        {% render 'price', product: product %}
+        {% render 'fit-note', product: product %}
+
+        {% if current_variant.inventory_management == 'shopify' and current_variant.inventory_quantity > 0 and current_variant.inventory_quantity <= 3 %}
+          <div class="velora-low-stock">{{ 'products.low_stock' | t: count: current_variant.inventory_quantity }}</div>
+        {% endif %}
+
+        {% form 'product', product, id: 'veloraShopifyProductForm' %}
+          <input type="hidden" name="id" value="{{ current_variant.id }}">
+          {% unless product.has_only_default_variant %}
+            {% for option in product.options_with_values %}
+              <div class="velora-opt-group">
+                <label>{{ option.name | escape }}</label>
+                <select class="velora-opt-select" data-option-index="{{ forloop.index0 }}">
+                  {% for value in option.values %}
+                    <option value="{{ value | escape }}" {% if option.selected_value == value %}selected{% endif %}>{{ value | escape }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+            {% endfor %}
+          {% endunless %}
+
+          <button type="submit" name="add" class="velora-btn velora-btn-primary" {% unless current_variant.available %}disabled{% endunless %}>
+            {% if current_variant.available %}{{ 'products.add_to_bag' | t }}{% else %}{{ 'products.sold_out' | t }}{% endif %}
+          </button>
+        {% endform %}
+
+        <div class="velora-pdp-desc">{{ product.description }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": {{ product.title | json }},
+  "sku": {{ current_variant.sku | json }},
+  "description": {{ product.description | strip_html | json }},
+  "brand": { "@type": "Brand", "name": "VELORA" },
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": {{ cart.currency.iso_code | json }},
+    "price": {{ current_variant.price | divided_by: 100.0 | json }},
+    "availability": "{% if current_variant.available %}https://schema.org/InStock{% else %}https://schema.org/OutOfStock{% endif %}"
+  }
+}
+</script>
+
+{% schema %}
+{
+  "name": "Main Product",
+  "settings": []
+}
+{% endschema %}

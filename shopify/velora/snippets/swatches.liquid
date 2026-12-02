@@ -1,0 +1,8 @@
+{% assign color_opt = product.options_with_values | where: 'name', 'Color' | first %}
+{% if color_opt %}
+  <div class="velora-swatch-dots" aria-label="Available colours">
+    {% for val in color_opt.values limit: 4 %}
+      <span class="velora-dot" title="{{ val | escape }}" data-color-name="{{ val | handle }}"></span>
+    {% endfor %}
+  </div>
+{% endif %}

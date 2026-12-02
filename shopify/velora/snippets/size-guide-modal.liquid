@@ -1,0 +1,38 @@
+<div class="velora-modal" id="veloraSizeGuideModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="velora-modal-card">
+    <button type="button" class="velora-modal-close" data-velora-close aria-label="{{ 'general.accessibility.close' | t }}">✕</button>
+    <div class="velora-kicker">Precision Sizing</div>
+    <h2>Atelier Size Guide &amp; International Conversion</h2>
+    <table class="velora-table">
+      <thead><tr><th>VELORA</th><th>US</th><th>UK</th><th>EU</th><th>Chest (cm)</th></tr></thead>
+      <tbody>
+        <tr><td>XS</td><td>2</td><td>6</td><td>34</td><td>80–84</td></tr>
+        <tr><td>S</td><td>4–6</td><td>8–10</td><td>36–38</td><td>85–89</td></tr>
+        <tr><td>M</td><td>8–10</td><td>12</td><td>40</td><td>90–95</td></tr>
+        <tr><td>L</td><td>12</td><td>14</td><td>42</td><td>96–102</td></tr>
+        <tr><td>XL</td><td>14–16</td><td>16–18</td><td>44</td><td>103–110</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="velora-modal" id="veloraFitFinderModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="velora-modal-card">
+    <button type="button" class="velora-modal-close" data-velora-close aria-label="{{ 'general.accessibility.close' | t }}">✕</button>
+    <div class="velora-kicker">Certain Fit</div>
+    <h2>VELORA Fit Finder</h2>
+    <form id="veloraShopifyFitForm" class="velora-fit-form">
+      <label>Height (cm)<input type="number" name="height" value="172" min="140" max="210" required></label>
+      <label>Weight (kg)<input type="number" name="weight" value="64" min="40" max="150" required></label>
+      <label>Fit Preference
+        <select name="pref">
+          <option value="true">True to block</option>
+          <option value="tailored">Close tailored fit</option>
+          <option value="relaxed">Relaxed layering</option>
+        </select>
+      </label>
+      <button type="submit" class="velora-btn velora-btn-primary">Recommend Size</button>
+      <div id="veloraShopifyFitOut"></div>
+    </form>
+  </div>
+</div>

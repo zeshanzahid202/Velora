@@ -1,0 +1,56 @@
+{% assign featured = all_products[section.settings.featured_product] %}
+<section class="velora-hero" aria-label="Featured seasonal editorial">
+  <div class="velora-hero-media">
+    {% if section.settings.hero_image != blank %}
+      <img src="{{ section.settings.hero_image | image_url: width: 1800 }}" alt="{{ section.settings.hero_image.alt | default: 'VELORA AW26 Hero' | escape }}">
+    {% else %}
+      <img src="{{ 'hero-velora.jpg' | asset_url }}" alt="Editorial model wearing an architectural ivory cashmere trench coat">
+    {% endif %}
+    <div class="velora-hero-scrim" aria-hidden="true"></div>
+  </div>
+
+  <div class="velora-container velora-hero-inner">
+    <div class="velora-hero-copy">
+      <div class="velora-kicker">{{ section.settings.kicker | escape }}</div>
+      <h1 class="velora-hero-headline">
+        <span>{{ section.settings.headline_prefix | escape }}</span>
+        <span><em class="velora-hero-accent">{{ section.settings.headline_accent | escape }}</em></span>
+      </h1>
+      <span class="velora-hero-rule" aria-hidden="true"></span>
+      <p>{{ section.settings.subtext | escape }}</p>
+      <a href="{{ section.settings.cta_link | default: routes.all_products_collection_url }}" class="velora-btn velora-btn-primary">
+        {{ section.settings.cta_label | escape }}
+      </a>
+    </div>
+
+    {% if featured != blank %}
+      <aside class="velora-hero-glass">
+        <span class="velora-kicker">Featured Piece</span>
+        <h2>{{ featured.title | escape }}</h2>
+        <div class="velora-price-wrap"><strong>{{ featured.price | money }}</strong></div>
+        <button type="button"
+                class="velora-btn velora-btn-gold"
+                data-shopify-add-variant="{{ featured.selected_or_first_available_variant.id }}">
+          {{ 'products.add_to_bag' | t }}
+        </button>
+      </aside>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero (Editorial Ivory)",
+  "settings": [
+    { "type": "image_picker", "id": "hero_image", "label": "Hero Image" },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Autumn / Winter 2026 Atelier" },
+    { "type": "text", "id": "headline_prefix", "label": "Headline Line 1", "default": "Wear the" },
+    { "type": "text", "id": "headline_accent", "label": "Headline Accent (Gold Italic)", "default": "Extraordinary" },
+    { "type": "textarea", "id": "subtext", "label": "Subheadline", "default": "Architectural tailoring, pure mulberry silk, fine extrait and Swiss timepieces — fitted with certainty before you pay." },
+    { "type": "text", "id": "cta_label", "label": "Primary CTA Label", "default": "Shop New Arrivals" },
+    { "type": "url", "id": "cta_link", "label": "Primary CTA Link" },
+    { "type": "product", "id": "featured_product", "label": "Glass Card Featured Product" }
+  ],
+  "presets": [{ "name": "Hero (Editorial Ivory)" }]
+}
+{% endschema %}

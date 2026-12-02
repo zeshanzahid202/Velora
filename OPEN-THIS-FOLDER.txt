@@ -1,0 +1,23 @@
+VELORA - FINAL WORKSPACE - HOW TO OPEN (ChatGPT Desktop)
+
+1. Download Velora_Final_Workspace.zip and save it in Downloads.
+2. Right-click the ZIP > Extract All > Extract.
+   You will get: C:\Users\muhmmad zeshan zahid\Downloads\Velora_Final_Workspace\
+3. Open THAT folder in ChatGPT Desktop as the workspace.
+   Correct path to check: ...\Downloads\Velora_Final_Workspace\index.html  MUST exist.
+   Correct path: ...\Downloads\Velora_Final_Workspace\package.json  MUST exist.
+   Correct path: ...\Downloads\Velora_Final_Workspace\data\products.json  MUST exist.
+
+WHY THE OLD ZIP FAILED:
+- The old Velora_V3_Source.zip had everything nested one level deeper:
+  Velora_V3_Source/v3-source/index.html  (NOT Velora_V3_Source/index.html)
+- And V3 has NO package.json and NO server.js yet - V3 is a single HTML file only.
+  Phase A backend is the FINAL build's job, not something already in V3.
+- If ChatGPT Desktop was still pointing at the old Downloads\Velora_V3_Source
+  folder and that folder was moved / deleted / never extracted, it blocks with
+  "no such directory" - that is a workspace-path problem, not a broken ZIP.
+
+4. In ChatGPT Desktop, paste CHATGPT-DESKTOP-PROMPT.md (in this folder).
+   It will FIRST make a backup copy VELORA-BACKUP-YYYYMMDD-HHMM, verify it,
+   and only then work on a copy called VELORA-FINAL. Original stays safe.
+5. Do NOT open the ZIP file itself as a workspace - always Extract All first.
