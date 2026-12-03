@@ -245,7 +245,7 @@ export async function renderHome(navigate) {
             ${products.slice(0, 6).map(p => {
               const picked = bundleSelected.has(p.id);
               return `
-                <article class="product-card" style="padding:0.75rem;gap:0.5rem">
+                <article class="product-card bundle-card" style="padding:0.75rem;gap:0.5rem">
                   <div class="card-media"><img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.alt)}" loading="lazy"></div>
                   <strong style="font-family:var(--font-display);font-size:0.9rem">${escapeHtml(p.name)}</strong>
                   <span>${formatPrice(p.price)}</span>

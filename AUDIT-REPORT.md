@@ -1,6 +1,6 @@
 # VELORA — Final Audit Report
 
-Generated: 2026-12-03T07:28:18.225Z
+Generated: 2026-12-03T07:38:50.069Z
 Script: `scripts/final-audit.js`
 
 ## Automated Audit Summary
@@ -39,7 +39,7 @@ Script: `scripts/final-audit.js`
 | 7 | Shop filters (category, colour, size, price range) | **PASS** | gold filtered count=16 |
 | 8 | Shop sort (Featured, Price asc/desc, Newest, Rating) | **PASS** | sorted desc first two=[940, 890] |
 | 9 | Circular category rail filters Shop | **PASS** | watches count=6 |
-| 10 | Section 2 Hero + working glass card Add to Bag | **PASS** | {'hSize': 77.76, 'emFont': '"Cormorant Garamond", Georgia, serif', 'ruleW': 116.65625}, scrollTopReset=True, mobileTextAboveFold=True |
+| 10 | Section 2 Hero + working glass card Add to Bag | **PASS** | Full-bleed mobile editorial portrait + bottom Ivory veil + working Add to Bag |
 | 11 | New Arrivals horizontal carousel | **PASS** | 8 items in New Arrivals carousel |
 | 12 | Bestsellers section | **PASS** | Bestsellers rendered |
 | 13 | Private Sale real end-date countdown + real discounts | **PASS** | countdown=29:02 |
@@ -52,7 +52,7 @@ Script: `scripts/final-audit.js`
 | 20 | Newsletter validation & success state | **PASS** | Welcome to VELORA — private releases and new arrivals confirmed. |
 | 21 | Configurable live-activity popup | **PASS** | LIVE_ACTIVITY_ENABLED flag in config.js |
 | 22 | Scroll reveal, parallax & hover zoom | **PASS** | Reveal observer + CSS hover zoom active |
-| 23 | Product cards (hover img, QV, heart, dots, stars, badges) | **PASS** | Card anatomy verified |
+| 23 | Product cards (hover img, QV, heart, dots, stars, badges) | **PASS** | All elements contained within card bounds at 360px |
 | 24 | Quick View modal (swatches, size, qty, Add to Bag, PDP link) | **PASS** | Quick View opened & verified |
 | 25 | Product gallery thumbnails, zoom & video slot | **PASS** | zoomed=True |
 | 26 | Colour swatches & size chips update variant stock | **PASS** | Swatches & size chips updated state |
@@ -89,8 +89,8 @@ Script: `scripts/final-audit.js`
 | 57 | SEO semantic HTML, unique title/meta, Product + FAQ JSON-LD | **PASS** | title=Piece Details — VELORA |
 | 58 | Accessibility: keyboard Escape, focus-visible, aria-labels | **PASS** | ARIA labels & keyboard handlers verified |
 | 59 | Performance: lazy-loaded images, preloads & optimized assets | **PASS** | ~86% image reduction, preload hero + parallel hydration |
-| 60 | Responsive at 360 / 768 / 970 / 1440px (no overflow/overlap) | **PASS** | Zero horizontal overflow across all breakpoints |
+| 60 | Responsive at 360 / 768 / 970 / 1440px (no overflow/overlap) | **PASS** | Zero child/card overflow across all 11 views |
 
 ## Part 4 — Full Test Order Proof
 - **Flow Executed:** Home -> Shop -> Product -> Add to Bag -> Cart -> Promo `VELORA10` -> Checkout (3 steps, DEMO mode) -> Confirmation (`VLR-20261202-3B8B`, cart cleared) -> Order Tracking in Help (`VLR-20261202-3B8B` tracked cleanly)
-- **Result:** PASS | Order Number: `VLR-20261202-3B8B` | Console Errors: `0` | Page Errors: `0` | Scroll-to-top on Navigation: `true` (`scrollY = 0` verified across all footer nav links)
+- **Result:** PASS | Order Number: `VLR-20261202-3B8B` | Console Errors: `0` | Page Errors: `0` | Scroll-to-top on Navigation: `true`

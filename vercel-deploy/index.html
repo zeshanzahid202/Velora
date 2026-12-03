@@ -196,7 +196,7 @@
         </div>
         <div class="footer-wordmark" aria-hidden="true">VELORA</div>
         <p class="footer-tagline">Atelier Collection &middot; Fitted, Not Guessed</p>
-        <button type="button" class="footer-top-btn" data-scroll-top aria-label="Return to top of page">
+        <button type="button" class="footer-top-link" data-scroll-top aria-label="Return to top of page">
           <span>Return to Top</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
         </button>
@@ -215,25 +215,33 @@
         </div>
 
         <div class="footer-assurances" aria-label="VELORA client assurances">
-          <div class="footer-assurance-pill">
+          <div class="footer-assurance-item">
             <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7v-7z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="17.5" cy="18.5" r="1.5"/></svg>
-            <strong>Free Express Over $150</strong>
-            <span>Garment-bag courier in 48h</span>
+            <div>
+              <strong>Free Express Over $150</strong>
+              <span>Garment-bag courier in 48h</span>
+            </div>
           </div>
-          <div class="footer-assurance-pill">
+          <div class="footer-assurance-item">
             <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
-            <strong>Easy 30-Day Returns</strong>
-            <span>Try in your own lighting</span>
+            <div>
+              <strong>Easy 30-Day Returns</strong>
+              <span>Try in your own lighting</span>
+            </div>
           </div>
-          <div class="footer-assurance-pill">
+          <div class="footer-assurance-item">
             <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.2 8.5-7 10-3.8-1.5-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
-            <strong>Authentic Provenance</strong>
-            <span>Traceable SKU per piece</span>
+            <div>
+              <strong>Authentic Provenance</strong>
+              <span>Traceable SKU per piece</span>
+            </div>
           </div>
-          <div class="footer-assurance-pill">
+          <div class="footer-assurance-item">
             <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
-            <strong>Certain Fit Guarantee</strong>
-            <span>Fit Finder &amp; live variant stock</span>
+            <div>
+              <strong>Certain Fit Guarantee</strong>
+              <span>Fit Finder &amp; live stock</span>
+            </div>
           </div>
         </div>
       </div>
@@ -243,9 +251,11 @@
           <div class="kicker" style="color:var(--gold-bright)">The House Standard</div>
           <p>Curated looks, honest stock, easy returns — luxury that fits, arrives and feels certain before you pay.</p>
           <div class="footer-quick-actions">
-            <button type="button" class="footer-pill-link" data-open-fit>Fit Finder</button>
-            <button type="button" class="footer-pill-link" data-open-sizeguide>Size Guide</button>
-            <button type="button" class="footer-pill-link" data-open-giftcard>Gift Cards</button>
+            <button type="button" class="footer-text-action" data-open-fit>Fit Finder</button>
+            <span class="footer-dot" aria-hidden="true">·</span>
+            <button type="button" class="footer-text-action" data-open-sizeguide>Size Guide</button>
+            <span class="footer-dot" aria-hidden="true">·</span>
+            <button type="button" class="footer-text-action" data-open-giftcard>Gift Cards</button>
           </div>
         </div>
 
@@ -293,7 +303,7 @@
       <div class="footer-categories">
         <div class="footer-cat-head">
           <div class="footer-cat-title">Explore All Seven Houses</div>
-          <button type="button" class="footer-pill-link" data-nav="shop" data-cat="all">Browse Full Archive →</button>
+          <button type="button" class="footer-text-action" data-nav="shop" data-cat="all">Browse Full Archive →</button>
         </div>
         <div class="footer-cat-grid" id="footerCategoryGrid"></div>
       </div>

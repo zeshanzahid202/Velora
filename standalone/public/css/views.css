@@ -149,71 +149,83 @@
   font-weight: 500;
 }
 
-/* Mobile Hero — image first, headline + CTA visible above fold on mobile, zero overlap on image */
+/* Mobile Editorial Full-Bleed Hero — model portrait top-right, bottom Ivory veil reveals headline, CTA & sleek glass bar cleanly inside viewport */
 @media (max-width: 767px) {
   .hero-editorial {
-    min-height: auto;
+    min-height: clamp(540px, calc(100svh - var(--header-h) - var(--marquee-h)), 650px);
     display: flex;
     flex-direction: column;
+    justify-content: flex-end;
   }
   .hero-media-wrap {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    max-height: clamp(205px, 34svh, 285px);
+    position: absolute;
+    inset: 0;
   }
   .hero-media-img {
     height: 100%;
-    object-position: center 22%;
+    object-position: 68% 12%;
     transform: none !important;
   }
   .hero-scrim {
-    display: none;
+    display: block;
+    background: linear-gradient(
+      180deg,
+      rgba(250, 247, 242, 0.04) 0%,
+      rgba(250, 247, 242, 0.22) 38%,
+      rgba(250, 247, 242, 0.88) 66%,
+      rgba(250, 247, 242, 0.97) 84%,
+      var(--ivory) 100%
+    );
   }
   .hero-content-wrap {
     flex-direction: column;
     align-items: stretch;
-    padding-block: 1.1rem 1.5rem;
-    gap: 0.95rem;
+    padding-top: 13.5rem;
+    padding-bottom: 1.35rem;
+    gap: 0.9rem;
   }
   .hero-copy .kicker {
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.3rem;
   }
   .hero-headline {
-    font-size: clamp(1.95rem, 8.4vw, 2.45rem);
+    font-size: clamp(2rem, 8.6vw, 2.55rem);
   }
   .hero-rule {
-    margin-block: 0.65rem 0.75rem;
+    margin-block: 0.65rem 0.7rem;
   }
   .hero-subline {
-    font-size: 0.92rem;
-    line-height: 1.48;
-    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    margin-bottom: 0.95rem;
   }
   .hero-cta-wrap .btn {
     width: 100%;
   }
   .hero-glass-card {
     width: 100%;
+    background-color: rgba(250, 247, 242, 0.78);
+    border: 0;
+    border-top: 1px solid rgba(169, 133, 63, 0.45);
+    box-shadow: none;
     grid-template-columns: 1fr auto;
     grid-template-areas:
       "eyebrow eyebrow"
       "title cta"
       "price cta";
     align-items: center;
-    gap: 0.25rem 0.85rem;
-    padding: 0.85rem 1rem;
+    gap: 0.18rem 0.75rem;
+    padding: 0.75rem 0.85rem;
   }
   .hero-glass-eyebrow {
     grid-area: eyebrow;
   }
   .hero-glass-title {
     grid-area: title;
-    font-size: 0.98rem;
+    font-size: 0.95rem;
   }
   .hero-glass-price {
     grid-area: price;
-    font-size: 0.88rem;
+    font-size: 0.86rem;
   }
   .hero-glass-card .btn {
     grid-area: cta;
@@ -506,14 +518,28 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
   }
+  .bundle-card {
+    padding: 0.65rem !important;
+    gap: 0.4rem !important;
+  }
+  .bundle-card .btn {
+    width: 100%;
+    padding: 0.45rem 0.4rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.08em;
+  }
   .look-piece {
-    grid-template-columns: 54px 1fr auto;
-    gap: 0.65rem;
+    grid-template-columns: 52px 1fr auto;
+    gap: 0.6rem;
     padding: 0.6rem;
+    min-width: 0;
+  }
+  .look-piece > div {
+    min-width: 0;
   }
   .look-piece img {
-    width: 54px;
-    height: 70px;
+    width: 52px;
+    height: 68px;
   }
   .cd-unit {
     min-width: 54px;
@@ -942,6 +968,27 @@
 .lookbook-card {
   background-color: var(--card);
   border: 1px solid var(--champagne);
+  min-width: 0;
+  overflow: hidden;
+}
+
+.lookbook-card-body {
+  padding: 1.25rem;
+  min-width: 0;
+}
+
+.lookbook-card-body .btn {
+  white-space: normal;
+  text-align: left;
+  line-height: 1.35;
+}
+
+.review-card,
+.usp-pillar,
+.summary-box,
+.spotlight-grid {
+  min-width: 0;
+  overflow: hidden;
 }
 
 .lookbook-card img {
