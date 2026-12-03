@@ -34,23 +34,31 @@ export async function renderHome(navigate) {
     { slug: "jewelry", name: "Jewelry", img: "assets/images/editorial/editorial-jewelry.jpg" }
   ];
 
-  const reviews = await api.fetchLatestReviews(3);
-  const reviewCards = reviews.length
-    ? reviews
-    : products.slice(0, 3).map(p => ({
-        author_name: "Verified Client",
-        rating: Math.round(p.rating),
-        title: p.name,
-        body: p.fitConfidence,
-        product_name: p.name,
-        product_id: p.id
-      }));
+  const fallbackReviews = products.slice(0, 3).map(p => ({
+    author_name: "Verified Client",
+    rating: Math.round(p.rating),
+    title: p.name,
+    body: p.fitConfidence,
+    product_name: p.name,
+    product_id: p.id
+  }));
+
+  const renderReviewsMarkup = list => list.map(r => `
+    <article class="review-card">
+      <div class="card-stars">${starsHTML(r.rating)}</div>
+      <h3 style="font-family:var(--font-display);font-size:1.05rem;margin:0">${escapeHtml(r.title)}</h3>
+      <p class="muted" style="margin:0;font-size:0.9rem">“${escapeHtml(r.body)}”</p>
+      <div style="font-size:0.78rem;margin-top:auto;padding-top:0.5rem">
+        <strong>${escapeHtml(r.author_name)}</strong> · <button type="button" style="text-decoration:underline;color:var(--gold)" data-open-product="${r.product_id}">${escapeHtml(r.product_name)}</button>
+      </div>
+    </article>
+  `).join("");
 
   root.innerHTML = `
     <!-- SECTION 2 BRAND-NEW HERO -->
     <section class="hero-editorial" aria-label="Featured seasonal editorial">
       <div class="hero-media-wrap">
-        <img class="hero-media-img" id="heroParallaxImg" src="assets/images/editorial/hero-velora.jpg" alt="Editorial model wearing an architectural ivory cashmere trench coat">
+        <img class="hero-media-img" id="heroParallaxImg" src="assets/images/editorial/hero-velora.jpg" alt="Editorial model wearing an architectural ivory cashmere trench coat" fetchpriority="high" decoding="async" width="1376" height="768">
         <div class="hero-scrim" aria-hidden="true"></div>
       </div>
       <div class="container hero-content-wrap">
@@ -233,7 +241,7 @@ export async function renderHome(navigate) {
           </div>
         </div>
         <div class="bundle-grid">
-          <div class="product-grid" style="grid-template-columns:repeat(3,minmax(0,1fr))" id="bundlePickerGrid">
+          <div class="product-grid bundle-picker-grid" id="bundlePickerGrid">
             ${products.slice(0, 6).map(p => {
               const picked = bundleSelected.has(p.id);
               return `
@@ -297,17 +305,8 @@ export async function renderHome(navigate) {
             <h2>Verified Wardrobe Reviews</h2>
           </div>
         </div>
-        <div class="reviews-wall-grid">
-          ${reviewCards.map(r => `
-            <article class="review-card">
-              <div class="card-stars">${starsHTML(r.rating)}</div>
-              <h3 style="font-family:var(--font-display);font-size:1.05rem;margin:0">${escapeHtml(r.title)}</h3>
-              <p class="muted" style="margin:0;font-size:0.9rem">“${escapeHtml(r.body)}”</p>
-              <div style="font-size:0.78rem;margin-top:auto;padding-top:0.5rem">
-                <strong>${escapeHtml(r.author_name)}</strong> · <button type="button" style="text-decoration:underline;color:var(--gold)" data-open-product="${r.product_id}">${escapeHtml(r.product_name)}</button>
-              </div>
-            </article>
-          `).join("")}
+        <div class="reviews-wall-grid" id="reviewsWallGrid">
+          ${renderReviewsMarkup(fallbackReviews)}
         </div>
 
         <div style="height:3.25rem"></div>
@@ -363,6 +362,14 @@ export async function renderHome(navigate) {
     };
     window.addEventListener("scroll", onScroll, { passive: true });
   }
+
+  // Hydrate verified client reviews in the background without blocking Hero LCP
+  api.fetchLatestReviews(3).then(live => {
+    const wall = root.querySelector("#reviewsWallGrid");
+    if (wall && Array.isArray(live) && live.length) {
+      wall.innerHTML = renderReviewsMarkup(live);
+    }
+  }).catch(() => {});
 
   // Wire Private Sale countdown to real fixed date
   startCountdown();

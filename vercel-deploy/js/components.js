@@ -47,8 +47,8 @@ export function productCardHTML(p) {
     <article class="product-card" data-product-id="${p.id}">
       <div class="card-media">
         <a href="#/product/${p.id}" class="card-link" data-open-product="${p.id}" aria-label="View ${escapeHtml(p.name)}">
-          <img class="img-primary" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.alt)}" loading="lazy" width="600" height="800">
-          <img class="img-hover" src="${escapeHtml(p.hoverImage || p.image)}" alt="${escapeHtml(p.name)} alternate view" loading="lazy" width="600" height="800">
+          <img class="img-primary" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.alt)}" loading="lazy" decoding="async" width="600" height="800">
+          <img class="img-hover" src="${escapeHtml(p.hoverImage || p.image)}" alt="${escapeHtml(p.name)} alternate view" loading="lazy" decoding="async" width="600" height="800">
         </a>
         ${p.badge ? `<div class="card-badges"><span class="badge ${badgeCls}">${escapeHtml(p.badge)}</span></div>` : ""}
         <button type="button" class="card-wish-btn${isWished ? " is-active" : ""}" data-wish-toggle="${p.id}" aria-label="Save ${escapeHtml(p.name)} to wishlist" aria-pressed="${isWished}">

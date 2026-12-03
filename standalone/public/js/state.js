@@ -89,38 +89,45 @@ export function notifyState() {
 }
 
 export async function hydrateInitialState() {
-  store.products = await api.loadAllProductsFallback();
+  const [productsRes, cartRes, wishRes] = await Promise.allSettled([
+    api.loadAllProductsFallback(),
+    api.getCart(),
+    api.getWishlist()
+  ]);
+
+  if (productsRes.status === "fulfilled") {
+    store.products = productsRes.value || [];
+  }
 
   // If server cart has items, prefer server; if server empty but localStorage has items, sync them up
-  try {
-    const res = await api.getCart();
-    if (res.cart && res.cart.items.length > 0) {
+  if (cartRes.status === "fulfilled" && cartRes.value?.cart) {
+    const res = cartRes.value;
+    if (res.cart.items.length > 0) {
       store.cart = res.cart;
       writeJson("velora_cart", store.cart);
     } else if (store.cart.items.length > 0) {
-      for (const it of store.cart.items) {
-        await api.addCartItem({ productId: it.productId, color: it.color, size: it.size, quantity: it.quantity });
-      }
-      if (store.cart.promoCode) await api.setCartPromo(store.cart.promoCode).catch(() => {});
-      if (store.cart.giftWrap) await api.setCartGiftWrap(true).catch(() => {});
-      const synced = await api.getCart();
-      if (synced.cart) {
-        store.cart = synced.cart;
-        writeJson("velora_cart", store.cart);
+      try {
+        for (const it of store.cart.items) {
+          await api.addCartItem({ productId: it.productId, color: it.color, size: it.size, quantity: it.quantity });
+        }
+        if (store.cart.promoCode) await api.setCartPromo(store.cart.promoCode).catch(() => {});
+        if (store.cart.giftWrap) await api.setCartGiftWrap(true).catch(() => {});
+        const synced = await api.getCart();
+        if (synced.cart) {
+          store.cart = synced.cart;
+          writeJson("velora_cart", store.cart);
+        }
+      } catch {
+        recomputeLocalCart();
       }
     }
-  } catch {
+  } else {
     recomputeLocalCart();
   }
 
-  try {
-    const wl = await api.getWishlist();
-    if (wl.items && wl.items.length) {
-      store.wishlist = wl.items.map(i => i.productId);
-      writeJson("velora_wishlist", store.wishlist);
-    }
-  } catch {
-    // keep localStorage wishlist
+  if (wishRes.status === "fulfilled" && wishRes.value?.items?.length) {
+    store.wishlist = wishRes.value.items.map(i => i.productId);
+    writeJson("velora_wishlist", store.wishlist);
   }
   notifyState();
 }

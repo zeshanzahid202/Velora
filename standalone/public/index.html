@@ -12,6 +12,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500;1,600&family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
 
+  <!-- Performance Preloads for Immediate First Paint -->
+  <link rel="preload" as="image" href="./assets/images/editorial/hero-velora.jpg" fetchpriority="high">
+  <link rel="modulepreload" href="./js/app.js">
+  <link rel="modulepreload" href="./js/state.js">
+  <link rel="modulepreload" href="./js/views/home.js">
+
   <!-- External Stylesheets -->
   <link rel="stylesheet" href="./css/tokens.css">
   <link rel="stylesheet" href="./css/layout.css">
@@ -189,12 +195,17 @@
         </div>
         <div class="footer-wordmark" aria-hidden="true">VELORA</div>
         <p class="footer-tagline">Atelier Collection &middot; Fitted, Not Guessed</p>
+        <button type="button" class="footer-top-btn" data-scroll-top aria-label="Return to top of page">
+          <span>Return to Top</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </button>
       </div>
 
       <div class="footer-promise-band">
-        <div class="footer-brand">
+        <div class="footer-invite">
           <div class="kicker" style="color:var(--gold-bright)">Private Client Invitations</div>
-          <p>Receive early invitations to Friday capsule drops, seasonal lookbooks and private archive events.</p>
+          <h2 class="footer-invite-title">Friday Capsule Drops &amp; Archive Previews</h2>
+          <p>Receive private invitations to limited small-batch releases, seasonal lookbooks and archive pricing.</p>
           <form class="footer-news-form" id="footerNewsForm">
             <input type="email" name="email" placeholder="Enter your email address" required aria-label="Footer newsletter email">
             <button type="submit">Join List</button>
@@ -204,19 +215,23 @@
 
         <div class="footer-assurances" aria-label="VELORA client assurances">
           <div class="footer-assurance-pill">
+            <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7v-7z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="17.5" cy="18.5" r="1.5"/></svg>
             <strong>Free Express Over $150</strong>
-            <span>Garment-bag courier dispatch within 48h</span>
+            <span>Garment-bag courier in 48h</span>
           </div>
           <div class="footer-assurance-pill">
+            <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
             <strong>Easy 30-Day Returns</strong>
-            <span>Try pieces in your own lighting</span>
+            <span>Try in your own lighting</span>
           </div>
           <div class="footer-assurance-pill">
-            <strong>Authenticity Guaranteed</strong>
-            <span>Traceable SKU &amp; atelier provenance</span>
+            <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.2 8.5-7 10-3.8-1.5-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+            <strong>Authentic Provenance</strong>
+            <span>Traceable SKU per piece</span>
           </div>
           <div class="footer-assurance-pill">
-            <strong>Certain Fit Before Paying</strong>
+            <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+            <strong>Certain Fit Guarantee</strong>
             <span>Fit Finder &amp; live variant stock</span>
           </div>
         </div>
@@ -224,12 +239,20 @@
 
       <div class="footer-main">
         <div class="footer-brand">
-          <div class="kicker" style="color:var(--gold-bright)">The House Promise</div>
+          <div class="kicker" style="color:var(--gold-bright)">The House Standard</div>
           <p>Curated looks, honest stock, easy returns — luxury that fits, arrives and feels certain before you pay.</p>
+          <div class="footer-quick-actions">
+            <button type="button" class="footer-pill-link" data-open-fit>Fit Finder</button>
+            <button type="button" class="footer-pill-link" data-open-sizeguide>Size Guide</button>
+            <button type="button" class="footer-pill-link" data-open-giftcard>Gift Cards</button>
+          </div>
         </div>
 
-        <div class="footer-col">
-          <h3>Shop</h3>
+        <div class="footer-col is-open">
+          <button type="button" class="footer-col-toggle" aria-expanded="true">
+            <span>Shop</span>
+            <span class="footer-acc-icon" aria-hidden="true"></span>
+          </button>
           <ul>
             <li><button type="button" data-nav="shop" data-cat="all">All 50 Pieces</button></li>
             <li><button type="button" data-nav="shop" data-cat="all" data-sort="newest">New Arrivals</button></li>
@@ -240,7 +263,10 @@
         </div>
 
         <div class="footer-col">
-          <h3>Help &amp; Company</h3>
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <span>Help &amp; Company</span>
+            <span class="footer-acc-icon" aria-hidden="true"></span>
+          </button>
           <ul>
             <li><button type="button" data-nav="help">Order Tracking</button></li>
             <li><button type="button" data-nav="help">Shipping &amp; 30-Day Returns</button></li>
@@ -251,7 +277,10 @@
         </div>
 
         <div class="footer-col">
-          <h3>Client Concierge</h3>
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <span>Client Concierge</span>
+            <span class="footer-acc-icon" aria-hidden="true"></span>
+          </button>
           <ul>
             <li class="blank-notice">Email: [Contact Email — To Be Provided]</li>
             <li class="blank-notice">Salon: [Store Address — To Be Provided]</li>
@@ -261,12 +290,19 @@
       </div>
 
       <div class="footer-categories">
-        <div class="footer-cat-title">Explore All Seven Houses</div>
+        <div class="footer-cat-head">
+          <div class="footer-cat-title">Explore All Seven Houses</div>
+          <button type="button" class="footer-pill-link" data-nav="shop" data-cat="all">Browse Full Archive →</button>
+        </div>
         <div class="footer-cat-grid" id="footerCategoryGrid"></div>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 VELORA. All rights reserved.</span>
+        <div class="footer-legal">
+          <span>© 2026 VELORA. All rights reserved.</span>
+          <span class="footer-dot" aria-hidden="true">·</span>
+          <span>USD · PKR · EUR · GBP</span>
+        </div>
         <div class="payment-marks" aria-label="Accepted payment marks">
           <span class="payment-badge">Visa</span>
           <span class="payment-badge">Mastercard</span>

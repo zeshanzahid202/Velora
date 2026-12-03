@@ -46,6 +46,17 @@ const VIEW_META = {
 let currentView = "home";
 let currentParams = {};
 
+if ("scrollRestoration" in window.history) {
+  window.history.scrollRestoration = "manual";
+}
+
+function forceScrollTop() {
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+  window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  document.getElementById("siteHeader")?.classList.toggle("is-scrolled", window.scrollY > 18);
+}
+
 function observeReveals() {
   const els = document.querySelectorAll(".reveal");
   if (!("IntersectionObserver" in window)) {
@@ -96,10 +107,12 @@ export async function navigate(viewName, params = {}, updateHash = true) {
   closeSearchOverlay();
   ["quickViewModal", "sizeGuideModal", "fitFinderModal", "giftCardModal"].forEach(closeModal);
 
+  if (document.activeElement && document.activeElement !== document.body && typeof document.activeElement.blur === "function") {
+    document.activeElement.blur();
+  }
+
   // Always reset scroll immediately so every opened view starts at the top
-  document.documentElement.scrollTop = 0;
-  document.body.scrollTop = 0;
-  window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  forceScrollTop();
 
   if (valid === "home") await renderHome(navigate);
   else if (valid === "shop") await renderShop(params);
@@ -113,10 +126,8 @@ export async function navigate(viewName, params = {}, updateHash = true) {
   else if (valid === "help") renderHelp(params);
   else if (valid === "account") await renderAccount();
 
-  document.documentElement.scrollTop = 0;
-  document.body.scrollTop = 0;
-  window.scrollTo({ top: 0, left: 0, behavior: "auto" });
-  requestAnimationFrame(() => window.scrollTo({ top: 0, left: 0, behavior: "auto" }));
+  forceScrollTop();
+  requestAnimationFrame(forceScrollTop);
   observeReveals();
 }
 
@@ -279,10 +290,27 @@ function wireShellInteractions() {
     gcForm.reset();
   });
 
-  window.addEventListener("popstate", () => {
+  // Footer mobile accordions & Back-to-top
+  document.querySelectorAll(".footer-col-toggle").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (window.innerWidth > 767) return;
+      const col = btn.closest(".footer-col");
+      if (!col) return;
+      const isOpen = col.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", String(isOpen));
+    });
+  });
+
+  document.querySelectorAll("[data-scroll-top]").forEach(btn => {
+    btn.addEventListener("click", () => window.scrollTo({ top: 0, left: 0, behavior: "smooth" }));
+  });
+
+  const handleRouteSync = () => {
     const r = parseRouteFromLocation();
     navigate(r.view, r.params, false);
-  });
+  };
+  window.addEventListener("popstate", handleRouteSync);
+  window.addEventListener("hashchange", handleRouteSync);
 }
 
 async function boot() {

@@ -47,12 +47,13 @@ function createApp() {
   // Serve shared catalogue JSON as static fallback for offline/direct client loading
   const sharedDataDir = path.resolve(__dirname, "../data");
   if (fs.existsSync(sharedDataDir)) {
-    app.use("/data", express.static(sharedDataDir));
+    app.use("/data", express.static(sharedDataDir, { maxAge: "1h" }));
   }
 
-  // Serve Part A static frontend
+  // Serve Part A static frontend with intelligent asset caching
   const publicDir = path.join(__dirname, "public");
-  app.use(express.static(publicDir, { extensions: ["html"] }));
+  app.use("/assets", express.static(path.join(publicDir, "assets"), { maxAge: "7d", immutable: true }));
+  app.use(express.static(publicDir, { extensions: ["html"], maxAge: "1h" }));
 
   // SPA / clean-route fallback to index.html for non-API routes
   app.get("*", (req, res, next) => {

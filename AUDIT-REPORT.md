@@ -1,6 +1,6 @@
 # VELORA — Final Audit Report
 
-Generated: 2026-12-03T07:02:09.455Z
+Generated: 2026-12-03T07:28:18.225Z
 Script: `scripts/final-audit.js`
 
 ## Automated Audit Summary
@@ -39,14 +39,14 @@ Script: `scripts/final-audit.js`
 | 7 | Shop filters (category, colour, size, price range) | **PASS** | gold filtered count=16 |
 | 8 | Shop sort (Featured, Price asc/desc, Newest, Rating) | **PASS** | sorted desc first two=[940, 890] |
 | 9 | Circular category rail filters Shop | **PASS** | watches count=6 |
-| 10 | Section 2 Hero + working glass card Add to Bag | **PASS** | {'hSize': 77.76, 'emFont': '"Cormorant Garamond", Georgia, serif', 'ruleW': 116.65625}, scrollTopReset=True |
+| 10 | Section 2 Hero + working glass card Add to Bag | **PASS** | {'hSize': 77.76, 'emFont': '"Cormorant Garamond", Georgia, serif', 'ruleW': 116.65625}, scrollTopReset=True, mobileTextAboveFold=True |
 | 11 | New Arrivals horizontal carousel | **PASS** | 8 items in New Arrivals carousel |
 | 12 | Bestsellers section | **PASS** | Bestsellers rendered |
 | 13 | Private Sale real end-date countdown + real discounts | **PASS** | countdown=29:02 |
 | 14 | Perfume spotlight banner | **PASS** | Perfume spotlight present |
 | 15 | Watches spotlight banner | **PASS** | Watches spotlight present |
 | 16 | Shop the Look hotspots + Add Full Look | **PASS** | bagCount=5 |
-| 17 | Bundle Builder 3 pieces = 15% off in cart | **PASS** | Bundle summary & 15% active |
+| 17 | Bundle Builder 3 pieces = 15% off in cart | **PASS** | Bundle summary & 15% active, 2-col responsive on mobile |
 | 18 | Shoppable social gallery opens product on tap | **PASS** | 4 interactive social tiles |
 | 19 | Reviews wall from product review data | **PASS** | Reviews wall rendered |
 | 20 | Newsletter validation & success state | **PASS** | Welcome to VELORA — private releases and new arrivals confirmed. |
@@ -88,9 +88,9 @@ Script: `scripts/final-audit.js`
 | 56 | Honest blank-marked contact strip (no fake details) | **PASS** | Marked blanks verified |
 | 57 | SEO semantic HTML, unique title/meta, Product + FAQ JSON-LD | **PASS** | title=Piece Details — VELORA |
 | 58 | Accessibility: keyboard Escape, focus-visible, aria-labels | **PASS** | ARIA labels & keyboard handlers verified |
-| 59 | Performance: lazy-loaded images & clean asset split | **PASS** | Lazy attributes active |
-| 60 | Responsive at 360 / 768 / 1024 / 1440px (no overflow/overlap) | **PASS** | Zero horizontal overflow across all 4 breakpoints |
+| 59 | Performance: lazy-loaded images, preloads & optimized assets | **PASS** | ~86% image reduction, preload hero + parallel hydration |
+| 60 | Responsive at 360 / 768 / 970 / 1440px (no overflow/overlap) | **PASS** | Zero horizontal overflow across all breakpoints |
 
 ## Part 4 — Full Test Order Proof
 - **Flow Executed:** Home -> Shop -> Product -> Add to Bag -> Cart -> Promo `VELORA10` -> Checkout (3 steps, DEMO mode) -> Confirmation (`VLR-20261202-3B8B`, cart cleared) -> Order Tracking in Help (`VLR-20261202-3B8B` tracked cleanly)
-- **Result:** PASS | Order Number: `VLR-20261202-3B8B` | Console Errors: `0` | Page Errors: `0` | Scroll-to-top on Navigation: `true`
+- **Result:** PASS | Order Number: `VLR-20261202-3B8B` | Console Errors: `0` | Page Errors: `0` | Scroll-to-top on Navigation: `true` (`scrollY = 0` verified across all footer nav links)
