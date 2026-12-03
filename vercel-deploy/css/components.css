@@ -669,7 +669,9 @@
   position: fixed;
   left: 50%;
   bottom: 1rem;
-  transform: translateX(-50%) translateY(130%);
+  transform: translateX(-50%) translateY(calc(100% + 2.5rem));
+  visibility: hidden;
+  pointer-events: none;
   z-index: 950;
   background-color: var(--ink);
   color: var(--ivory);
@@ -679,12 +681,14 @@
   align-items: center;
   gap: 1rem;
   box-shadow: var(--shadow-soft);
-  transition: transform 0.28s var(--ease-luxury);
+  transition: transform 0.28s var(--ease-luxury), visibility 0.28s var(--ease-luxury);
   max-width: calc(100vw - 2rem);
 }
 
 .compare-tray.is-open {
   transform: translateX(-50%) translateY(0);
+  visibility: visible;
+  pointer-events: auto;
 }
 
 /* Toast & Live Activity Popup (#21, #52) */
@@ -718,7 +722,7 @@
     right: 0.75rem;
     bottom: 0.75rem;
     max-width: none;
-    transform: translateY(130%);
+    transform: translateY(calc(100% + 2rem));
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 0.5rem;

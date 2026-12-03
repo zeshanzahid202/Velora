@@ -292,19 +292,18 @@ a { color: inherit; text-decoration: none; }
 .velora-ship-fill { height: 100%; background: var(--gold, #A9853F); }
 
 /* Footer */
-.velora-footer { background: var(--ink, #131109); color: var(--ivory, #FAF7F2); padding-block: 4.5rem 2.25rem; border-top: 1px solid var(--gold, #A9853F); }
-.velora-footer-crest { display: grid; justify-items: center; gap: 0.85rem; padding-bottom: 2.5rem; margin-bottom: 2.5rem; border-bottom: 1px solid rgba(233, 220, 192, 0.16); text-align: center; }
-.velora-footer-rules { display: flex; align-items: center; gap: 1rem; width: min(380px, 100%); color: var(--gold-bright, #C9A86A); }
-.velora-footer-rules::before, .velora-footer-rules::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(201, 168, 106, 0.65), transparent); }
-.velora-footer-wordmark { font-family: var(--font-display, "Marcellus", serif); font-size: clamp(2.8rem, 8.5vw, 6.2rem); letter-spacing: 0.38em; text-indent: 0.38em; line-height: 1; margin: 0; }
-.velora-footer-tagline { font-family: var(--font-editorial, "Cormorant Garamond", serif); font-style: italic; color: var(--gold-bright, #C9A86A); font-size: 1.1rem; margin: 0; }
-.velora-footer-main { display: grid; grid-template-columns: 1.3fr repeat(3, 1fr); gap: 2rem; padding-bottom: 2rem; border-bottom: 1px solid rgba(233, 220, 192, 0.2); }
-.velora-footer h3 { font-family: var(--font-display, "Marcellus", serif); font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-bright, #C9A86A); }
-.velora-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.45rem; font-size: 0.86rem; }
-.velora-footer-cats { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1rem; padding-block: 2rem; border-bottom: 1px solid rgba(233, 220, 192, 0.2); }
-.velora-footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-top: 1.5rem; font-size: 0.82rem; }
-.velora-pay-marks { display: flex; gap: 0.5rem; }
-.velora-pay-marks span { border: 1px solid rgba(233, 220, 192, 0.3); padding: 0.2rem 0.5rem; font-size: 0.7rem; }
+.velora-footer { background: var(--ink, #131109); color: var(--ivory, #FAF7F2); padding: clamp(3.5rem, 6vw, 5rem) 0 clamp(1.75rem, 3vw, 2.25rem); border-top: 1px solid rgba(201, 168, 106, 0.35); }
+.velora-footer-main { display: grid; grid-template-columns: 1.6fr repeat(3, minmax(0, 1fr)); gap: clamp(2.25rem, 4.5vw, 4.5rem); align-items: start; }
+.velora-footer-logo { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--font-display, "Marcellus", serif); font-size: 1.15rem; letter-spacing: 0.22em; text-indent: 0.22em; color: var(--ivory, #FAF7F2); text-decoration: none; margin-bottom: 1.15rem; }
+.velora-footer-mark { width: 20px; height: 20px; stroke: var(--gold-bright, #C9A86A); fill: none; stroke-width: 1.6; flex-shrink: 0; }
+.velora-footer-copy { margin: 0; max-width: 20.5rem; font-size: 0.9rem; line-height: 1.68; color: rgba(250, 247, 242, 0.72); }
+.velora-footer h3 { font-family: var(--font-display, "Marcellus", serif); font-size: 1.2rem; font-weight: 400; color: var(--ivory, #FAF7F2); margin: 0 0 1.2rem; }
+.velora-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.72rem; font-size: 0.92rem; }
+.velora-footer ul a { color: rgba(250, 247, 242, 0.78); text-decoration: none; }
+.velora-footer ul a:hover { color: var(--gold-bright, #C9A86A); }
+.velora-footer-dotted li { display: flex; align-items: center; gap: 0.55rem; }
+.velora-footer-dotted li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: rgba(250, 247, 242, 0.86); flex-shrink: 0; }
+.velora-footer-bottom { margin-top: clamp(2.75rem, 5vw, 4rem); padding-top: 1.5rem; border-top: 1px solid rgba(250, 247, 242, 0.15); text-align: center; font-size: 0.84rem; color: rgba(250, 247, 242, 0.62); }
 
 /* Modals & Search */
 .velora-search-overlay,
@@ -331,8 +330,8 @@ a { color: inherit; text-decoration: none; }
   .velora-nav { display: none; }
   .velora-menu-toggle { display: inline-flex; }
   .velora-product-grid { grid-template-columns: repeat(3, 1fr); }
-  .velora-footer-main { grid-template-columns: repeat(2, 1fr); }
-  .velora-footer-cats { grid-template-columns: repeat(4, 1fr); }
+  .velora-footer-main { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.25rem 2rem; }
+  .velora-footer-brand { grid-column: 1 / -1; max-width: 28rem; }
 }
 
 @media (max-width: 767px) {
@@ -346,7 +345,7 @@ a { color: inherit; text-decoration: none; }
   .velora-hero-glass { width: 100%; }
   .velora-product-grid { grid-template-columns: repeat(2, 1fr); gap: 0.85rem; }
   .velora-circle-rail { grid-template-columns: repeat(3, 1fr); }
-  .velora-spotlight, .velora-usp-grid, .velora-reviews-grid, .velora-lookbook-grid, .velora-help-grid, .velora-footer-main { grid-template-columns: 1fr; }
-  .velora-footer-cats { grid-template-columns: repeat(2, 1fr); gap: 0.65rem; }
-  .velora-footer-cats > div:last-child { grid-column: 1 / -1; }
+  .velora-spotlight, .velora-usp-grid, .velora-reviews-grid, .velora-lookbook-grid, .velora-help-grid { grid-template-columns: 1fr; }
+  .velora-footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+  .velora-footer-brand { grid-column: 1 / -1; }
 }

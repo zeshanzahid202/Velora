@@ -483,6 +483,12 @@ export function wireGlobalComponentHandlers(navigate) {
     if (e.target.closest("[data-open-giftcard]")) {
       openGiftCardModal();
     }
+    if (e.target.closest("[data-open-sizeguide]")) {
+      openSizeGuide();
+    }
+    if (e.target.closest("[data-open-fit]")) {
+      openFitFinder();
+    }
   });
 
   const searchInput = document.getElementById("searchOverlayInput");

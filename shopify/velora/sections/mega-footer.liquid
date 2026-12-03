@@ -1,73 +1,48 @@
 <footer class="velora-footer">
   <div class="velora-container">
     <div class="velora-footer-main">
-      <div>
-        <div class="velora-kicker">Maison VELORA &middot; Private Salon</div>
-        <p>{{ section.settings.usp_line | escape }}</p>
-        {% form 'customer', class: 'velora-news-form' %}
-          <input type="hidden" name="contact[tags]" value="newsletter">
-          <input type="email" name="contact[email]" required placeholder="Email for Friday drops" aria-label="Newsletter email">
-          <button type="submit">Join</button>
-        {% endform %}
+      <div class="velora-footer-brand">
+        <a class="velora-footer-logo" href="{{ routes.root_url }}">
+          <svg class="velora-footer-mark" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 22 12 12 22 2 12"/><path d="M8 9l4 7 4-7"/></svg>
+          <span>{{ shop.name | escape }}</span>
+        </a>
+        <p class="velora-footer-copy">{{ section.settings.usp_line | escape }}</p>
       </div>
 
       <div>
         <h3>Shop</h3>
         <ul>
-          <li><a href="{{ routes.all_products_collection_url }}">All 50 Pieces</a></li>
-          <li><a href="/pages/lookbook">Lookbook AW26</a></li>
+          <li><a href="{{ routes.all_products_collection_url }}">All Pieces</a></li>
+          <li><a href="/collections/women">Women</a></li>
+          <li><a href="/collections/men">Men</a></li>
+          <li><a href="/collections/perfume">Fragrance</a></li>
+          <li><a href="/collections/watches">Timepieces</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Client Care</h3>
+        <ul class="velora-footer-dotted">
+          <li><a href="/pages/help">Track Order</a></li>
+          <li><a href="/pages/help">Size Guide</a></li>
           <li><a href="/pages/wishlist">Wishlist</a></li>
-          <li><a href="/pages/compare">Compare Pieces</a></li>
+          <li><a href="/pages/compare">Compare</a></li>
         </ul>
       </div>
 
       <div>
-        <h3>Help &amp; Company</h3>
-        <ul>
-          <li><a href="/pages/help">Help &amp; FAQ</a></li>
-          <li><a href="/pages/atelier">The Atelier Story</a></li>
-          <li><a href="{{ routes.account_url }}">Client Account</a></li>
+        <h3>Maison</h3>
+        <ul class="velora-footer-dotted">
+          <li><a href="/pages/atelier">Atelier</a></li>
+          <li><a href="/pages/lookbook">Lookbook</a></li>
+          <li><a href="{{ routes.account_url }}">Account</a></li>
+          <li><a href="{{ routes.all_products_collection_url }}">Private Sale</a></li>
         </ul>
       </div>
-
-      <div>
-        <h3>Trust &amp; Concierge</h3>
-        <ul>
-          <li>Free shipping over $150</li>
-          <li>Easy 30-day returns</li>
-          <li>Authenticity guaranteed</li>
-          <li>Email: [Contact Email — To Be Provided]</li>
-          <li>Salon: [Store Address — To Be Provided]</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="velora-footer-cats">
-      <div><h4><a href="/collections/women">Women</a></h4><ul><li><a href="/collections/women">Outerwear</a></li><li><a href="/collections/women">Dresses</a></li><li><a href="/collections/women">Knitwear</a></li></ul></div>
-      <div><h4><a href="/collections/men">Men</a></h4><ul><li><a href="/collections/men">Tailoring</a></li><li><a href="/collections/men">Outerwear</a></li><li><a href="/collections/men">Knitwear</a></li></ul></div>
-      <div><h4><a href="/collections/perfume">Perfume</a></h4><ul><li><a href="/collections/perfume">Eau de Parfum</a></li><li><a href="/collections/perfume">Extrait</a></li></ul></div>
-      <div><h4><a href="/collections/watches">Watches</a></h4><ul><li><a href="/collections/watches">Automatic</a></li><li><a href="/collections/watches">Chronograph</a></li></ul></div>
-      <div><h4><a href="/collections/shoes">Shoes</a></h4><ul><li><a href="/collections/shoes">Heels</a></li><li><a href="/collections/shoes">Loafers</a></li><li><a href="/collections/shoes">Boots</a></li></ul></div>
-      <div><h4><a href="/collections/bags">Bags</a></h4><ul><li><a href="/collections/bags">Totes</a></li><li><a href="/collections/bags">Shoulder Bags</a></li><li><a href="/collections/bags">Travel</a></li></ul></div>
-      <div><h4><a href="/collections/jewelry">Jewelry</a></h4><ul><li><a href="/collections/jewelry">Necklaces</a></li><li><a href="/collections/jewelry">Bracelets</a></li><li><a href="/collections/jewelry">Rings</a></li></ul></div>
-    </div>
-
-    <div class="velora-footer-crest">
-      <div class="velora-footer-rules">
-        <svg viewBox="0 0 36 36" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><polygon points="18 2 34 18 18 34 2 18"/><path d="M13 14l5 9 5-9"/></svg>
-      </div>
-      <div class="velora-footer-wordmark" aria-hidden="true">VELORA</div>
     </div>
 
     <div class="velora-footer-bottom">
       <span>&copy; {{ 'now' | date: '%Y' }} {{ shop.name | escape }}. All rights reserved.</span>
-      <div class="velora-pay-marks">
-        {% for type in shop.enabled_payment_types %}
-          <span>{{ type | replace: '_', ' ' | upcase }}</span>
-        {% else %}
-          <span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>PAYPAL</span>
-        {% endfor %}
-      </div>
     </div>
   </div>
 </footer>
@@ -80,7 +55,7 @@
       "type": "textarea",
       "id": "usp_line",
       "label": "Client Promise Line",
-      "default": "Curated looks, honest stock, easy returns — luxury that fits, arrives and feels certain before you pay."
+      "default": "Architectural tailoring, mulberry silk, Grasse extraits and Swiss timepieces — honest stock, verified sizing and 30-day complimentary returns."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # VELORA — Final Audit Report
 
-Generated: 2026-12-03T07:49:46.430Z
+Generated: 2026-12-03T09:18:29.960Z
 Script: `scripts/final-audit.js`
 
 ## Automated Audit Summary
@@ -56,7 +56,7 @@ Script: `scripts/final-audit.js`
 | 24 | Quick View modal (swatches, size, qty, Add to Bag, PDP link) | **PASS** | Quick View opened & verified |
 | 25 | Product gallery thumbnails, zoom & video slot | **PASS** | zoomed=True |
 | 26 | Colour swatches & size chips update variant stock | **PASS** | Swatches & size chips updated state |
-| 27 | Size Guide modal with international conversions | **PASS** | Size Guide table verified |
+| 27 | Size Guide modal with international conversions | **PASS** | Size Guide opened from footer `[data-open-sizeguide]` & verified |
 | 28 | Fit Finder size recommendation with reason | **PASS** | Recommended Size: M Based on 172cm / 64kg, M matches our true-to-size atelier block. |
 | 29 | Fit confidence note on product page | **PASS** | Fit confidence rendered |
 | 30 | Real low-stock urgency bar (only when stock <= 3) | **PASS** | lowStockVisible=True |
@@ -66,7 +66,7 @@ Script: `scripts/final-audit.js`
 | 34 | Back-in-stock Notify Me form on out-of-stock size | **PASS** | Alert persisted |
 | 35 | Recently Viewed row remembers opened products | **PASS** | Recently Viewed rendered |
 | 36 | Related Products / Complete the Look row | **PASS** | Related row rendered |
-| 37 | Product Compare up to 3 + tray + side-by-side table | **PASS** | Compare table rendered |
+| 37 | Product Compare up to 3 + tray + side-by-side table | **PASS** | Compare tray cleanly hidden off-screen when empty |
 | 38 | Wishlist heart, count, dedicated page & Move to Bag | **PASS** | Moved item from wishlist to bag |
 | 39 | Gift Wrap +$8 included in totals | **PASS** | Gift wrap persisted & calculated |
 | 40 | Loyalty points calculated on product & cart | **PASS** | Loyalty points shown |
@@ -85,11 +85,11 @@ Script: `scripts/final-audit.js`
 | 53 | Empty states with CTA for cart, wishlist, search, compare | **PASS** | Empty state CTA verified |
 | 54 | Loading skeletons for Shop grid | **PASS** | skeletonGridHTML verified in shop.js |
 | 55 | Trust block before price / checkout | **PASS** | 3 trust assurances rendered |
-| 56 | Honest blank-marked contact strip (no fake details) | **PASS** | Marked blanks verified |
+| 56 | Honest blank-marked contact strip (no fake details) | **PASS** | Marked blanks verified in Help/Atelier concierge info |
 | 57 | SEO semantic HTML, unique title/meta, Product + FAQ JSON-LD | **PASS** | title=Piece Details — VELORA |
 | 58 | Accessibility: keyboard Escape, focus-visible, aria-labels | **PASS** | ARIA labels & keyboard handlers verified |
 | 59 | Performance: lazy-loaded images, preloads & optimized assets | **PASS** | ~86% image reduction, preload hero + parallel hydration |
-| 60 | Responsive at 360 / 768 / 970 / 1024 / 1280 / 1440px | **PASS** | Zero child/card overflow across all breakpoints & currencies |
+| 60 | Responsive at 360 / 768 / 970 / 1024 / 1280 / 1440px | **PASS** | Zero child/footer/card overflow across breakpoints |
 
 ## Part 4 — Full Test Order Proof
 - **Flow Executed:** Home -> Shop -> Product -> Add to Bag -> Cart -> Promo `VELORA10` -> Checkout (3 steps, DEMO mode) -> Confirmation (`VLR-20261202-3B8B`, cart cleared) -> Order Tracking in Help (`VLR-20261202-3B8B` tracked cleanly)
