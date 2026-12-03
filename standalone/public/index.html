@@ -19,10 +19,10 @@
   <link rel="modulepreload" href="./js/views/home.js">
 
   <!-- External Stylesheets -->
-  <link rel="stylesheet" href="./css/tokens.css">
-  <link rel="stylesheet" href="./css/layout.css">
-  <link rel="stylesheet" href="./css/components.css">
-  <link rel="stylesheet" href="./css/views.css">
+  <link rel="stylesheet" href="./css/tokens.css?v=4.2">
+  <link rel="stylesheet" href="./css/layout.css?v=4.2">
+  <link rel="stylesheet" href="./css/components.css?v=4.2">
+  <link rel="stylesheet" href="./css/views.css?v=4.2">
 
   <script id="dynamicJsonLd" type="application/ld+json">{}</script>
 </head>
@@ -182,137 +182,101 @@
   <!-- Sticky Add-to-Bag Bar (Product View) -->
   <div class="sticky-atb" id="stickyAtbBar" aria-label="Quick add to bag bar"></div>
 
-  <!-- Luxury Mega Footer on Ink -->
+  <!-- Brand-New Couture Ink Footer -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-crest-wrap">
-        <div class="footer-crest-rules">
-          <svg class="footer-crest-svg" viewBox="0 0 36 36" aria-hidden="true">
-            <polygon points="18 2 34 18 18 34 2 18"/>
-            <polygon points="18 7 29 18 18 29 7 18" stroke-opacity="0.5"/>
-            <path d="M13 14l5 9 5-9"/>
-          </svg>
-        </div>
-        <div class="footer-wordmark" aria-hidden="true">VELORA</div>
-        <p class="footer-tagline">Atelier Collection &middot; Fitted, Not Guessed</p>
-        <button type="button" class="footer-top-link" data-scroll-top aria-label="Return to top of page">
-          <span>Return to Top</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
-        </button>
-      </div>
-
-      <div class="footer-promise-band">
-        <div class="footer-invite">
-          <div class="kicker" style="color:var(--gold-bright)">Private Client Invitations</div>
-          <h2 class="footer-invite-title">Friday Capsule Drops &amp; Archive Previews</h2>
-          <p>Receive private invitations to limited small-batch releases, seasonal lookbooks and archive pricing.</p>
+      <div class="footer-editorial-top">
+        <div class="footer-salon-invite">
+          <div class="kicker" style="color:var(--gold-bright)">Maison VELORA &middot; Private Salon</div>
+          <h2 class="footer-invite-title">Receive Friday capsule drops &amp; <em>archive</em> previews.</h2>
           <form class="footer-news-form" id="footerNewsForm">
             <input type="email" name="email" placeholder="Enter your email address" required aria-label="Footer newsletter email">
-            <button type="submit">Join List</button>
+            <button type="submit">Join &rarr;</button>
           </form>
           <div class="form-msg" id="footerNewsMsg"></div>
-        </div>
-
-        <div class="footer-assurances" aria-label="VELORA client assurances">
-          <div class="footer-assurance-item">
-            <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7v-7z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="17.5" cy="18.5" r="1.5"/></svg>
-            <div>
-              <strong>Free Express Over $150</strong>
-              <span>Garment-bag courier in 48h</span>
-            </div>
-          </div>
-          <div class="footer-assurance-item">
-            <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
-            <div>
-              <strong>Easy 30-Day Returns</strong>
-              <span>Try in your own lighting</span>
-            </div>
-          </div>
-          <div class="footer-assurance-item">
-            <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.2 8.5-7 10-3.8-1.5-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
-            <div>
-              <strong>Authentic Provenance</strong>
-              <span>Traceable SKU per piece</span>
-            </div>
-          </div>
-          <div class="footer-assurance-item">
-            <svg class="footer-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
-            <div>
-              <strong>Certain Fit Guarantee</strong>
-              <span>Fit Finder &amp; live stock</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-main">
-        <div class="footer-brand">
-          <div class="kicker" style="color:var(--gold-bright)">The House Standard</div>
-          <p>Curated looks, honest stock, easy returns — luxury that fits, arrives and feels certain before you pay.</p>
           <div class="footer-quick-actions">
             <button type="button" class="footer-text-action" data-open-fit>Fit Finder</button>
-            <span class="footer-dot" aria-hidden="true">·</span>
+            <span class="footer-dot" aria-hidden="true">&middot;</span>
             <button type="button" class="footer-text-action" data-open-sizeguide>Size Guide</button>
-            <span class="footer-dot" aria-hidden="true">·</span>
+            <span class="footer-dot" aria-hidden="true">&middot;</span>
             <button type="button" class="footer-text-action" data-open-giftcard>Gift Cards</button>
           </div>
         </div>
 
-        <div class="footer-col is-open">
-          <button type="button" class="footer-col-toggle" aria-expanded="true">
-            <span>Shop</span>
-            <span class="footer-acc-icon" aria-hidden="true"></span>
-          </button>
-          <ul>
-            <li><button type="button" data-nav="shop" data-cat="all">All 50 Pieces</button></li>
-            <li><button type="button" data-nav="shop" data-cat="all" data-sort="newest">New Arrivals</button></li>
-            <li><button type="button" data-nav="shop" data-cat="all" data-sale="true">Private Sale</button></li>
-            <li><button type="button" data-nav="lookbook">Lookbook AW26</button></li>
-            <li><button type="button" data-open-giftcard>Digital Gift Cards</button></li>
-          </ul>
-        </div>
+        <div class="footer-nav-deck">
+          <div class="footer-col is-open">
+            <button type="button" class="footer-col-toggle" aria-expanded="true">
+              <span>Shop</span>
+              <span class="footer-acc-icon" aria-hidden="true"></span>
+            </button>
+            <ul>
+              <li><button type="button" data-nav="shop" data-cat="all">All 50 Pieces</button></li>
+              <li><button type="button" data-nav="shop" data-cat="all" data-sort="newest">New Arrivals</button></li>
+              <li><button type="button" data-nav="shop" data-cat="all" data-sale="true">Private Sale</button></li>
+              <li><button type="button" data-nav="lookbook">Lookbook AW26</button></li>
+              <li><button type="button" data-nav="compare">Compare Pieces</button></li>
+            </ul>
+          </div>
 
-        <div class="footer-col">
-          <button type="button" class="footer-col-toggle" aria-expanded="false">
-            <span>Help &amp; Company</span>
-            <span class="footer-acc-icon" aria-hidden="true"></span>
-          </button>
-          <ul>
-            <li><button type="button" data-nav="help">Order Tracking</button></li>
-            <li><button type="button" data-nav="help">Shipping &amp; 30-Day Returns</button></li>
-            <li><button type="button" data-nav="atelier">The Atelier Story</button></li>
-            <li><button type="button" data-nav="account">Client Account</button></li>
-            <li><button type="button" data-nav="compare">Compare Pieces</button></li>
-          </ul>
-        </div>
+          <div class="footer-col">
+            <button type="button" class="footer-col-toggle" aria-expanded="false">
+              <span>Help &amp; Company</span>
+              <span class="footer-acc-icon" aria-hidden="true"></span>
+            </button>
+            <ul>
+              <li><button type="button" data-nav="help">Order Tracking</button></li>
+              <li><button type="button" data-nav="help">Shipping &amp; 30-Day Returns</button></li>
+              <li><button type="button" data-nav="atelier">The Atelier Story</button></li>
+              <li><button type="button" data-nav="account">Client Account</button></li>
+              <li><button type="button" data-open-giftcard>Digital Gift Cards</button></li>
+            </ul>
+          </div>
 
-        <div class="footer-col">
-          <button type="button" class="footer-col-toggle" aria-expanded="false">
-            <span>Client Concierge</span>
-            <span class="footer-acc-icon" aria-hidden="true"></span>
-          </button>
-          <ul>
-            <li class="blank-notice">Email: [Contact Email — To Be Provided]</li>
-            <li class="blank-notice">Salon: [Store Address — To Be Provided]</li>
-            <li class="blank-notice">Telephone: [Phone Number — To Be Provided]</li>
-          </ul>
+          <div class="footer-col">
+            <button type="button" class="footer-col-toggle" aria-expanded="false">
+              <span>Trust &amp; Concierge</span>
+              <span class="footer-acc-icon" aria-hidden="true"></span>
+            </button>
+            <ul>
+              <li>Free express over $150</li>
+              <li>Easy 30-day returns</li>
+              <li>Authentic traceable SKUs</li>
+              <li class="blank-notice">Email: [Contact Email — To Be Provided]</li>
+              <li class="blank-notice">Salon: [Store Address — To Be Provided]</li>
+              <li class="blank-notice">Telephone: [Phone Number — To Be Provided]</li>
+            </ul>
+          </div>
         </div>
       </div>
 
-      <div class="footer-categories">
+      <div class="footer-houses">
         <div class="footer-cat-head">
-          <div class="footer-cat-title">Explore All Seven Houses</div>
-          <button type="button" class="footer-text-action" data-nav="shop" data-cat="all">Browse Full Archive →</button>
+          <div class="footer-cat-title">Seven Houses</div>
+          <button type="button" class="footer-text-action" data-nav="shop" data-cat="all">Browse Full Archive &rarr;</button>
         </div>
         <div class="footer-cat-grid" id="footerCategoryGrid"></div>
       </div>
 
+      <div class="footer-monument">
+        <div class="footer-crest-rules" aria-hidden="true">
+          <svg class="footer-crest-svg" viewBox="0 0 36 36">
+            <polygon points="18 2 34 18 18 34 2 18"/>
+            <path d="M13 14l5 9 5-9"/>
+          </svg>
+        </div>
+        <div class="footer-wordmark" aria-hidden="true">VELORA</div>
+      </div>
+
       <div class="footer-bottom">
         <div class="footer-legal">
-          <span>© 2026 VELORA. All rights reserved.</span>
-          <span class="footer-dot" aria-hidden="true">·</span>
-          <span>USD · PKR · EUR · GBP</span>
+          <span>&copy; 2026 VELORA. All rights reserved.</span>
+          <span class="footer-dot" aria-hidden="true">&middot;</span>
+          <span>Fitted, Not Guessed</span>
         </div>
+        <button type="button" class="footer-top-link" data-scroll-top aria-label="Return to top of page">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </button>
         <div class="payment-marks" aria-label="Accepted payment marks">
           <span class="payment-badge">Visa</span>
           <span class="payment-badge">Mastercard</span>

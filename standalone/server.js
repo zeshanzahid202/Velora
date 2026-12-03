@@ -50,10 +50,17 @@ function createApp() {
     app.use("/data", express.static(sharedDataDir, { maxAge: "1h" }));
   }
 
-  // Serve Part A static frontend with intelligent asset caching
+  // Serve Part A static frontend: cache immutable images long-term, keep CSS/JS/HTML fresh
   const publicDir = path.join(__dirname, "public");
   app.use("/assets", express.static(path.join(publicDir, "assets"), { maxAge: "7d", immutable: true }));
-  app.use(express.static(publicDir, { extensions: ["html"], maxAge: "1h" }));
+  app.use(express.static(publicDir, {
+    extensions: ["html"],
+    setHeaders: (res, filePath) => {
+      if (/\.(css|js|html)$/i.test(filePath)) {
+        res.setHeader("Cache-Control", "no-cache, must-revalidate");
+      }
+    }
+  }));
 
   // SPA / clean-route fallback to index.html for non-API routes
   app.get("*", (req, res, next) => {

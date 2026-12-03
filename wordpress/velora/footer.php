@@ -21,17 +21,9 @@ $velora_categories = array(
 
 <footer class="velora-footer">
 	<div class="velora-container">
-		<div class="velora-footer-crest">
-			<div class="velora-footer-rules">
-				<svg viewBox="0 0 36 36" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><polygon points="18 2 34 18 18 34 2 18"/><polygon points="18 7 29 18 18 29 7 18" stroke-opacity="0.5"/><path d="M13 14l5 9 5-9"/></svg>
-			</div>
-			<div class="velora-footer-wordmark" aria-hidden="true">VELORA</div>
-			<p class="velora-footer-tagline"><?php esc_html_e( 'Atelier Collection · Fitted, Not Guessed', 'velora' ); ?></p>
-		</div>
-
 		<div class="velora-footer-main">
 			<div>
-				<div class="velora-kicker"><?php esc_html_e( 'Fitted, Not Guessed', 'velora' ); ?></div>
+				<div class="velora-kicker"><?php esc_html_e( 'Maison VELORA · Private Salon', 'velora' ); ?></div>
 				<p><?php esc_html_e( 'Curated looks, honest stock, easy returns — luxury that fits, arrives and feels certain before you pay.', 'velora' ); ?></p>
 				<form class="velora-news-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 					<input type="hidden" name="action" value="velora_newsletter_subscribe">
@@ -61,12 +53,11 @@ $velora_categories = array(
 			</div>
 
 			<div>
-				<h3><?php esc_html_e( 'Client Trust', 'velora' ); ?></h3>
+				<h3><?php esc_html_e( 'Trust & Concierge', 'velora' ); ?></h3>
 				<ul>
 					<li><?php esc_html_e( 'Free shipping over $150', 'velora' ); ?></li>
 					<li><?php esc_html_e( 'Easy 30-day returns', 'velora' ); ?></li>
 					<li><?php esc_html_e( 'Authenticity guaranteed', 'velora' ); ?></li>
-					<li><?php esc_html_e( 'Secure WooCommerce checkout', 'velora' ); ?></li>
 					<li><?php esc_html_e( 'Email: [Contact Email — To Be Provided]', 'velora' ); ?></li>
 					<li><?php esc_html_e( 'Salon: [Store Address — To Be Provided]', 'velora' ); ?></li>
 				</ul>
@@ -84,6 +75,13 @@ $velora_categories = array(
 					</ul>
 				</div>
 			<?php endforeach; ?>
+		</div>
+
+		<div class="velora-footer-crest">
+			<div class="velora-footer-rules">
+				<svg viewBox="0 0 36 36" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><polygon points="18 2 34 18 18 34 2 18"/><path d="M13 14l5 9 5-9"/></svg>
+			</div>
+			<div class="velora-footer-wordmark" aria-hidden="true">VELORA</div>
 		</div>
 
 		<div class="velora-footer-bottom">

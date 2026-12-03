@@ -1,6 +1,6 @@
 # VELORA — Final Audit Report
 
-Generated: 2026-12-03T07:38:50.069Z
+Generated: 2026-12-03T07:49:46.430Z
 Script: `scripts/final-audit.js`
 
 ## Automated Audit Summary
@@ -35,11 +35,11 @@ Script: `scripts/final-audit.js`
 | 3 | Mega menu with featured image | **PASS** | visibility=visible, hasImg=True |
 | 4 | Full-screen search overlay with live results | **PASS** | liveResults=6 |
 | 5 | Trending + recent searches in search overlay | **PASS** | trending=6, recent=1 |
-| 6 | Currency switcher USD/PKR/EUR/GBP live conversion | **PASS** | EUR price=€864.80 |
+| 6 | Currency switcher USD/PKR/EUR/GBP live conversion | **PASS** | EUR price=€864.80, PKR cards verified zero overflow |
 | 7 | Shop filters (category, colour, size, price range) | **PASS** | gold filtered count=16 |
 | 8 | Shop sort (Featured, Price asc/desc, Newest, Rating) | **PASS** | sorted desc first two=[940, 890] |
 | 9 | Circular category rail filters Shop | **PASS** | watches count=6 |
-| 10 | Section 2 Hero + working glass card Add to Bag | **PASS** | Full-bleed mobile editorial portrait + bottom Ivory veil + working Add to Bag |
+| 10 | Section 2 Hero + working glass card Add to Bag | **PASS** | Full-bleed mobile portrait hero + bottom Ivory veil + working Add to Bag |
 | 11 | New Arrivals horizontal carousel | **PASS** | 8 items in New Arrivals carousel |
 | 12 | Bestsellers section | **PASS** | Bestsellers rendered |
 | 13 | Private Sale real end-date countdown + real discounts | **PASS** | countdown=29:02 |
@@ -52,7 +52,7 @@ Script: `scripts/final-audit.js`
 | 20 | Newsletter validation & success state | **PASS** | Welcome to VELORA — private releases and new arrivals confirmed. |
 | 21 | Configurable live-activity popup | **PASS** | LIVE_ACTIVITY_ENABLED flag in config.js |
 | 22 | Scroll reveal, parallax & hover zoom | **PASS** | Reveal observer + CSS hover zoom active |
-| 23 | Product cards (hover img, QV, heart, dots, stars, badges) | **PASS** | All elements contained within card bounds at 360px |
+| 23 | Product cards (hover img, QV, heart, dots, stars, badges) | **PASS** | Global stacked card-meta-row (zero border overflow 360px-1440px even in PKR) |
 | 24 | Quick View modal (swatches, size, qty, Add to Bag, PDP link) | **PASS** | Quick View opened & verified |
 | 25 | Product gallery thumbnails, zoom & video slot | **PASS** | zoomed=True |
 | 26 | Colour swatches & size chips update variant stock | **PASS** | Swatches & size chips updated state |
@@ -89,7 +89,7 @@ Script: `scripts/final-audit.js`
 | 57 | SEO semantic HTML, unique title/meta, Product + FAQ JSON-LD | **PASS** | title=Piece Details — VELORA |
 | 58 | Accessibility: keyboard Escape, focus-visible, aria-labels | **PASS** | ARIA labels & keyboard handlers verified |
 | 59 | Performance: lazy-loaded images, preloads & optimized assets | **PASS** | ~86% image reduction, preload hero + parallel hydration |
-| 60 | Responsive at 360 / 768 / 970 / 1440px (no overflow/overlap) | **PASS** | Zero child/card overflow across all 11 views |
+| 60 | Responsive at 360 / 768 / 970 / 1024 / 1280 / 1440px | **PASS** | Zero child/card overflow across all breakpoints & currencies |
 
 ## Part 4 — Full Test Order Proof
 - **Flow Executed:** Home -> Shop -> Product -> Add to Bag -> Cart -> Promo `VELORA10` -> Checkout (3 steps, DEMO mode) -> Confirmation (`VLR-20261202-3B8B`, cart cleared) -> Order Tracking in Help (`VLR-20261202-3B8B` tracked cleanly)
