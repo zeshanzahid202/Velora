@@ -1,6 +1,6 @@
 # VELORA — Final Audit Report
 
-Generated: 2026-12-02T21:24:09.473Z
+Generated: 2026-12-03T07:02:09.455Z
 Script: `scripts/final-audit.js`
 
 ## Automated Audit Summary

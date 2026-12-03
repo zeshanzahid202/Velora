@@ -1,8 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "echo Skipping root install for static vercel-deploy bundle",
-  "buildCommand": "node -e \"const fs=require('fs');fs.mkdirSync('dist',{recursive:true});for(const file of ['index.html','assets','css','data','js'])fs.cpSync('vercel-deploy/'+file,'dist/'+file,{recursive:true})\"",
+  "installCommand": "echo Skipping root install for static VELORA bundle",
+  "buildCommand": "node scripts/build-vercel.js",
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,

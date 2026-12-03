@@ -56,3 +56,5 @@ All changes inside `VELORA-FINAL` are recorded by phase per Safety Rule S8.
 - Prepared `vercel-deploy/` static bundle with `vercel.json`, `.vercelignore`, `./` relative paths, and `velora-api-mode="static"` zero-404 fallback.
 - Refined header responsive breakpoint (`1120px`) and currency selector nowrap so `970px`–`1120px` viewports have zero wordmark overlap.
 - Added root `.gitignore` and root `vercel.json` (`outputDirectory: "vercel-deploy"`) for one-click GitHub → Vercel deployment.
+
+- Replaced inline `node -e` shell command in `vercel.json` with cross-platform `scripts/build-vercel.js` (`outputDirectory: "dist"`), supporting both `vercel-deploy/` and `standalone/public/ + data/products.json` fallback with `velora-api-mode="static"`, and added `dist/` to `.gitignore`.
