@@ -69,7 +69,6 @@
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 1rem;
-  position: relative;
 }
 
 .header-left {
@@ -172,12 +171,16 @@
   transform: scaleX(1);
 }
 
+.nav-item.has-mega {
+  position: static;
+}
+
 /* Mega Menu (Women & Men) */
 .mega-menu {
-  position: fixed;
+  position: absolute;
   left: 0;
   right: 0;
-  top: 80px;
+  top: 100%;
   background-color: var(--ivory);
   border-top: 1px solid var(--champagne);
   border-bottom: 1px solid var(--gold);
